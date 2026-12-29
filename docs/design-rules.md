@@ -1,6 +1,6 @@
 # Design rules
 
-These numbers make all Screwboard parts fit together. In the sources they are in [`scad/lib/system.scad`](../scad/lib/system.scad) and [`scad/lib/board-groove.scad`](../scad/lib/board-groove.scad). Please use them from there, don't type them again. All sizes are in millimetres.
+These numbers make all Screwboard parts fit together. In the sources they are in [`scad/lib/system.scad`](../scad/lib/system.scad) and [`scad/lib/board-groove.scad`](../scad/lib/board-groove.scad). Please use them from there: a number typed twice is sooner or later two numbers. All sizes are in millimetres.
 
 ![Cut through a part, its screw, the plate and a board](images/rules.svg)
 
@@ -33,7 +33,7 @@ A tray is the best way to hold a board you use often. [`tray.scad`](../scad/tray
 
 ![The tray for the Raspberry Pi Zero from above](images/tray.svg)
 
-1. **Look at the board first,** the real one, from above and from below. Mark all sockets, plugs, card slots and pins. Everything below has to stay out of their way.
+1. **Look at the board first,** the real one, from above and from below. Drawings like to forget the solder joints. Mark all sockets, plugs, card slots and pins. Everything below has to stay out of their way.
 2. **Screws:** near two opposite corners, 3.3 to 3.5 outside the edge. Their distance must be a multiple of 8 in both directions, so move them along the edges until it is. The heads reach about 1 over the board and hold it down, so there can't be a socket or a pin below them.
 3. **Pegs:** in the two of the board's own holes that are next to the screws, 0.2 to 0.3 thinner than the hole. They stop the board from sliding. Give them a height a little below the board's upper face: then it comes out with only one screw removed. A board without holes needs walls instead.
 4. **Hooks,** only if an edge has no screw nearby: 1.2 over it, where no socket is.
@@ -47,7 +47,7 @@ The board lies a little higher than the feet round the screws (0.2), so the head
 
 - **The screw holds it, or solid plastic does.** Not friction alone, and not a spring.
 - **Nothing turns or slides once the screw is tight.** A part with one screw needs something that stops it from turning: the board, or a second screw.
-- **Small, seen from above.** Space on the plate is what people run out of.
+- **Small, seen from above.** Space on the plate is what runs out first.
 - **Sockets, pins and buttons stay free,** and a board comes out with one or two screws.
 - **No metal needed.** Metal screws only as a second choice, like the motor brackets.
 - **No feet under the plate.** Wheels and motors go there. Standoffs are the feet.

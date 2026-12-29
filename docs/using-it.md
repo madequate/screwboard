@@ -2,7 +2,7 @@
 
 [The screw](#the-screw) · [Corner piece and wedges](#corner-piece-and-wedges) · [Trays](#trays) · [Bars](#bars) · [Breadboards](#breadboards) · [Feet and levels](#feet-and-levels) · [Servo and gimbal](#servo-stand-and-gimbal) · [Motors](#motors) · [Two plates](#two-plates-side-by-side)
 
-Holes are named by row and hole: rows from the front, holes from the left, both from 1. The small dots in the plate mark every fifth one.
+Holes are named by row and hole: rows from the front, holes from the left, both from 1, because this is hardware. The small dots in the plate mark every fifth one.
 
 ## The screw
 
@@ -82,7 +82,7 @@ A bar is a straight, fixed edge with the groove on both sides. Use it between tw
 
 1. Screw two sticky feet to the plate, facing each other. The table shows the distance of their screws.
 2. Peel the paper off the pad below the breadboard, only at the two ends.
-3. Press the breadboard down on the feet.
+3. Press the breadboard down on the feet. The pad sticks once, so aim first.
 
 From then on the feet stay on the breadboard, and two screws take it off and put it back.
 
@@ -121,7 +121,7 @@ You need two 9 g servos (SG90 or MG90) with the small screws for their shafts, a
 3. Slide the camera holder on from the front, until the round knob of the U sits at the end of its slot. The lower ear of the servo goes into the hook.
 4. Turn in the first short screw beside the upper ear, then put the camera in and turn in the second one.
 
-Before you press a part on a shaft, let the servo go to its middle position.
+Before you press a part on a shaft, let the servo go to its middle position. Everybody forgets this once.
 
 ## Motors
 

@@ -1,14 +1,14 @@
 # Contributing
 
-Thank you for helping. There are three easy ways, and you don't need to draw anything for the first two.
+Three ways to help. The first two need no CAD, only an opinion or a camera.
 
 ## Something doesn't fit?
 
-[Open an issue](https://github.com/madequate/screwboard/issues/new/choose). Useful are: the part, your printer, the material, a photo, and how much is missing or too much.
+[Open an issue](https://github.com/madequate/screwboard/issues/new/choose). "Too tight" is a start. The part, your printer, the material, a photo and the missing tenths of a millimetre are better.
 
 ## You use it?
 
-A photo of what you built helps everybody. Put it in an issue, or post it as a make on Printables.
+Show it. A photo of a real build helps everybody, and the mess around it proves that it's real. Put it in an issue, or post it as a make on Printables.
 
 ## You have a new part?
 
@@ -20,7 +20,7 @@ A photo of what you built helps everybody. Put it in an issue, or post it as a m
 - **Displays:** a stand that tilts
 - **Motors:** 20 mm gearmotor, NEMA 17 and 28BYJ-48 steppers, brushless motors, standard-size servo
 
-Something else is fine too. If it is a large part, open an issue first, then nobody works on the same thing twice.
+Something else is fine too. If it's a large part, open an issue first, so nobody draws the same thing twice.
 
 ### Rules
 

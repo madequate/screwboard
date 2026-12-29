@@ -39,7 +39,7 @@
     },
     {
       "id": "screw", "name": "Screw", "type": "screw",
-      "line": "One size for everything, printed too",
+      "line": "One size for everything. Run out? Print more",
       "text": "Turn it in with two fingers, then do the last bit with a Phillips screwdriver (PH2). Turned through a part once, it hangs in it and can't get lost.",
       "facts": { "Head": "9 mm wide, 7 mm tall", "Weight": "0.8 g" },
       "print": "screws-and-standoffs", "stl": "screw", "scad": "screw.scad", "scene": "starter-set", "guide": "the-screw",
@@ -47,7 +47,7 @@
     },
     {
       "id": "standoff", "name": "Standoff", "type": "standoff",
-      "line": "A foot, or a pillar for a second plate",
+      "line": "A foot from below, a pillar from above",
       "text": "Turned in from below it is a foot. From above it carries the next plate, with a screw in its top. Two on each other give 40 mm of room.",
       "facts": { "Height": "20 mm", "Weight": "2.5 g" },
       "print": "screws-and-standoffs", "stl": "standoff", "scad": "standoff.scad", "scene": "levels", "guide": "feet-and-levels",
@@ -55,7 +55,7 @@
     },
     {
       "id": "standoff-long", "name": "Long standoff", "type": "standoff",
-      "line": "Goes through a plate, for three levels and more",
+      "line": "Goes through a plate, for the third level and up",
       "text": "Turn it through a plate into the standoff below. It holds that plate, and the next level stands on it.",
       "facts": { "Height": "20 mm, and 12 mm of thread", "Weight": "2.6 g" },
       "print": "screws-and-standoffs", "stl": "standoff-long", "scad": "standoff.scad", "scene": "levels", "guide": "feet-and-levels",
@@ -120,7 +120,7 @@
     {
       "id": "sticky-foot", "name": "Sticky foot", "type": "board",
       "line": "Two of them hold a breadboard",
-      "text": "They stick to the pad below the breadboard, and two screws hold them. This is also the way for boards with long pins below, like Nano, Pico and D1 mini: put them into the breadboard.",
+      "text": "The sticky pad below a breadboard works exactly once. Stick it to these, and two screws take the breadboard off as often as you like. Also the way for boards with long pins below, like Nano, Pico and D1 mini: put them into the breadboard.",
       "facts": { "Size": "44 × 23 mm", "Weight": "1.7 g", "Screws": "1 each", "Plate": "S for 170 points, M for 400, L for 830" },
       "print": "breadboard-feet", "stl": "sticky-foot", "scad": "sticky-foot.scad", "scene": "breadboard", "guide": "breadboards",
       "turn": [0, 0, -90, 0, 0, 0], "words": "breadboard mini half full 170 400 830 nano pico esp32 d1 mini esp8266 pins below tape"
@@ -136,7 +136,7 @@
     {
       "id": "gimbal", "name": "Camera gimbal", "type": "servo",
       "line": "Turns and tilts a Raspberry Pi AI Camera",
-      "text": "The U sits on the servo in the servo stand, and the second servo tilts the camera holder.",
+      "text": "The U sits on the servo in the servo stand, and the second servo tilts the camera holder. The camera looks where you want, not where it fell.",
       "facts": { "Weight": "13.7 g, without servos", "Also needed": "servo stand, two 9 g servos (SG90 or MG90)" },
       "print": "servo-stand-and-gimbal", "scene": "gimbal", "guide": "servo-stand-and-gimbal",
       "words": "pan tilt turret camera ai imx500 sg90 mg90 servo raspberry pi",
@@ -166,7 +166,7 @@
     {
       "id": "motor-bracket", "name": "Motor bracket", "type": "motor",
       "line": "Holds a motor by its own metal screws",
-      "text": "First screw the motor to the bracket, then the bracket to the plate. It sits in the same holes as the clamp for this motor.",
+      "text": "Same holes as the clamp for this motor, for people who trust metal more. First screw the motor to the bracket, then the bracket to the plate.",
       "scad": "motor-bracket.scad", "guide": "motors", "words": "gearmotor gear motor dc mount wheel robot pololu",
       "variants": [
         { "name": "Micro", "stl": "motor-bracket-micro", "print": "motor-micro", "scene": "motor-bracket-micro", "turn": [90, 0, 180, 0, -7.9, 0], "words": "n20 micro metal gearmotor",

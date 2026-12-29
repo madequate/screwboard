@@ -2,16 +2,18 @@
   "types": {
     "plate": { "name": "Plate", "colour": "#9fa4a7" },
     "screw": { "name": "Screw", "colour": "#efd006" },
-    "standoff": { "name": "Standoff", "colour": "#9272c1" },
-    "board": { "name": "Holds a board", "colour": "#fe6e31", "build": true },
+    "standoff": { "name": "Feet and joints", "colour": "#9272c1" },
+    "board": { "name": "Holds a board or a screen", "colour": "#fe6e31", "build": true },
     "servo": { "name": "Servo and camera", "colour": "#e6eaed", "build": true },
-    "motor": { "name": "Holds a motor", "colour": "#0682ac", "build": true }
+    "motor": { "name": "Holds a motor", "colour": "#0682ac", "build": true },
+    "wire": { "name": "Wires and power", "colour": "#70a640", "build": true }
   },
   "groups": [
     { "name": "Base", "types": ["plate", "screw", "standoff"] },
     { "name": "Boards", "types": ["board"] },
-    { "name": "Servo and camera", "types": ["servo"] },
-    { "name": "Motors", "types": ["motor"] }
+    { "name": "Servos", "types": ["servo"] },
+    { "name": "Motors", "types": ["motor"] },
+    { "name": "Wires", "types": ["wire"] }
   ],
   "parts": [
     {
@@ -38,6 +40,14 @@
       ]
     },
     {
+      "id": "round-plate", "name": "Round plate", "type": "plate",
+      "line": "For robots that turn on the spot",
+      "text": "Two micro motors go below it and their wheels run in the slots. The rim goes past chair legs instead of catching them. Shown here with plain holes, the print file has the threads.",
+      "facts": { "Size": "144 mm across, 6 mm thick", "Holes": "180", "Weight": "54 g", "Wheels": "32 × 7 mm" },
+      "print": "round-plate", "model": "web/models/round-plate.stl", "scad": "round-plate.scad", "scene": "round-plate", "guide": "round-plate", "turn": [180, 0, 0, 0, 0, 0], "build": true,
+      "words": "round circle disc robot base chassis rover car turntable"
+    },
+    {
       "id": "screw", "name": "Screw", "type": "screw",
       "line": "One size for everything. Run out? Print more",
       "text": "Turn it in with two fingers, then do the last bit with a Phillips screwdriver (PH2). Turned through a part once, it hangs in it and can't get lost.",
@@ -62,12 +72,36 @@
       "turn": [180, 0, 0, 0, 0, 20], "words": "foot feet pillar spacer level tower"
     },
     {
+      "id": "hinge", "name": "Hinge", "type": "standoff",
+      "line": "The upper plate opens like a lid",
+      "text": "Two of them take the place of the two standoffs at the back. Take out the two screws in front, lift the plate, and it stands open by itself while you work below it.",
+      "facts": { "Opens to": "95 degrees", "Screws": "2 each" },
+      "scad": "hinge.scad", "guide": "hinges", "turn": [0, 90, 0, -5.5, 0, 0], "build": true,
+      "words": "hinges fold folding lid flip door open wiring level double decker",
+      "variants": [
+        { "name": "20 mm", "stl": "hinge-20mm", "print": "hinges-20mm", "scene": "hinge-20mm",
+          "facts": { "Between the plates": "20 mm, as one standoff", "Weight": "3.7 g" } },
+        { "name": "40 mm", "stl": "hinge-40mm", "print": "hinges-40mm", "scene": "hinge-40mm",
+          "facts": { "Between the plates": "40 mm, as two standoffs", "Weight": "5.3 g" } },
+        { "name": "60 mm", "stl": "hinge-60mm", "print": "hinges-60mm", "scene": "hinge-60mm",
+          "facts": { "Between the plates": "60 mm, as three standoffs", "Weight": "7.0 g" } }
+      ]
+    },
+    {
+      "id": "angle-piece", "name": "Angle piece", "type": "standoff",
+      "line": "Holds a plate upright on another one",
+      "text": "For a front panel, a wall for sensors, or a box out of plates. One screw goes into each plate, and the thick part between them keeps the angle stiff.",
+      "facts": { "Size": "11 × 21 mm, 23 mm high", "Weight": "2.9 g", "Screws": "2", "You need": "2 for each upright plate" },
+      "print": "angle-pieces", "stl": "angle-piece", "scad": "angle-piece.scad", "scene": "upright-plate", "guide": "an-upright-plate", "turn": [0, 90, 0, -5.5, 0, 0], "build": true,
+      "words": "bracket corner 90 degrees vertical wall front panel box l"
+    },
+    {
       "id": "corner", "name": "Corner piece", "type": "board",
       "line": "Holds one corner of nearly any board",
       "text": "Together with two wedges it holds boards with or without holes. Put it beside the USB socket: then it takes the pull of the cable.",
       "facts": { "Size": "14 × 13 mm", "Weight": "0.6 g", "Screws": "1", "Boards": "1.0 to 1.7 mm thick, 3 mm of room below" },
       "print": "starter-set", "stl": "corner", "scad": "corner.scad", "scene": "starter-set", "guide": "corner-piece-and-wedges",
-      "turn": [0, 0, 135, 0, 0, 0], "words": "esp32 devkit relay module sensor arduino uno pcb clamp holder any"
+      "turn": [0, 0, 135, 0, 0, 0], "words": "esp32 devkit relay module arduino uno pcb clamp holder any"
     },
     {
       "id": "wedge", "name": "Wedge", "type": "board",
@@ -75,7 +109,7 @@
       "text": "Push it along the edge: it comes up to 8 mm closer, presses, and stays when you tighten the screw. Loosen the screw by one turn and the board comes out.",
       "facts": { "Size": "30 × 17 mm", "Weight": "1.9 g", "Screws": "1", "Boards": "1.0 to 1.7 mm thick, 3 mm of room below" },
       "print": "starter-set", "stl": "wedge", "scad": "wedge.scad", "scene": "starter-set", "guide": "corner-piece-and-wedges",
-      "turn": [0, 0, 180, 0, 0, 0], "words": "esp32 devkit relay module sensor arduino uno pcb clamp holder any"
+      "turn": [0, 0, 180, 0, 0, 0], "words": "esp32 devkit relay module arduino uno pcb clamp holder any"
     },
     {
       "id": "tray-pi-3-4-5", "name": "Tray for Raspberry Pi 3, 4 and 5", "type": "board",
@@ -126,12 +160,68 @@
       "turn": [0, 0, -90, 0, 0, 0], "words": "breadboard mini half full 170 400 830 nano pico esp32 d1 mini esp8266 pins below tape"
     },
     {
+      "id": "small-tray", "name": "Small tray", "type": "board",
+      "line": "For sensors and small screens",
+      "text": "The upper edge of the board goes under two lips, and two screws hold its lower corners and the tray. For another board type its width, height and thickness into the source.",
+      "scad": "small-tray.scad", "guide": "small-boards-and-screens",
+      "words": "sensor display breakout module i2c small board",
+      "variants": [
+        { "name": "Qwiic", "stl": "tray-qwiic-25x25", "print": "qwiic-25x25-tray", "scene": "tray-qwiic", "words": "sparkfun qwiic 1 inch",
+          "facts": { "Board": "SparkFun Qwiic, 25.4 × 25.4 mm", "Weight": "2.2 g", "Screws": "2, 32 mm apart", "Place": "flat on the plate" } },
+        { "name": "STEMMA QT", "stl": "tray-stemma-qt-25x18", "print": "stemma-qt-25x18-tray", "scene": "tray-stemma-qt", "words": "adafruit stemma qt",
+          "facts": { "Board": "Adafruit STEMMA QT, 25.4 × 17.8 mm", "Weight": "2.0 g", "Screws": "2, 32 mm apart", "Place": "flat on the plate" } },
+        { "name": "HC-SR04", "stl": "tray-hc-sr04", "print": "hc-sr04-tray", "scene": "distance-sensor", "words": "hcsr04 ultrasonic distance eyes robot",
+          "facts": { "Board": "distance sensor, 45 × 20.5 mm", "Weight": "2.4 g", "Screws": "2, 40 mm apart", "Place": "flat, on tilting feet, or on an upright plate" } },
+        { "name": "OLED 0.96", "stl": "tray-oled-0.96", "print": "oled-0.96-tray", "scene": "tray-oled-0.96", "words": "ssd1306 screen 128x64 0.96 inch",
+          "facts": { "Board": "27.3 × 27.8 mm", "Weight": "2.3 g", "Screws": "2, 32 mm apart", "Place": "on tilting feet or standoffs, its pins are behind it" } },
+        { "name": "OLED 1.3", "stl": "tray-oled-1.3", "print": "oled-1.3-tray", "scene": "tray-oled-1.3", "words": "sh1106 screen 128x64 1.3 inch",
+          "facts": { "Board": "35.4 × 33.5 mm", "Weight": "2.7 g", "Screws": "2, 40 mm apart", "Place": "on tilting feet or standoffs, its pins are behind it" } },
+        { "name": "LCD 1602", "stl": "tray-lcd-1602", "print": "lcd-1602-tray", "scene": "tray-lcd-1602", "words": "16x2 screen hd44780 character",
+          "facts": { "Board": "80 × 36 mm, with or without the I2C board", "Weight": "4.6 g", "Screws": "2, 72 mm apart", "Place": "on tilting feet or standoffs, its pins are behind it" } }
+      ]
+    },
+    {
+      "id": "tilting-foot", "name": "Tilting foot", "type": "standoff",
+      "line": "Tilts a screen by hand, in four steps",
+      "text": "Two of them carry a small tray. Push the screen and it clicks. The pin carries the load, the springy finger only stops the turn, and with one more screw behind the finger nothing turns at all.",
+      "facts": { "Steps": "45, 60, 75 and 90 degrees", "You need": "2 for each screen" },
+      "print": "tilting-feet", "scad": "tilting-foot.scad", "scene": "small-screens", "guide": "tilting-feet", "turn": [0, 90, 0, -5.5, 0, 0], "build": true,
+      "words": "tilt angle stand display screen lcd oled hinge adjustable",
+      "variants": [
+        { "name": "Plain", "stl": "tilting-foot",
+          "facts": { "Weight": "3.3 g", "Screws": "1, and 1 for the tray" } },
+        { "name": "With lock", "stl": "tilting-foot-lock",
+          "facts": { "Weight": "3.8 g", "Screws": "2, and 1 for the tray" } }
+      ]
+    },
+    {
       "id": "servo-stand", "name": "Servo stand", "type": "servo",
       "line": "For a 9 g servo, its shaft pointing up",
       "text": "Two screws hold the stand, two more press on the ears of the servo. The cable leaves through a tunnel.",
       "facts": { "Size": "34 × 42 mm, 21 mm high", "Weight": "6.3 g", "Screws": "4", "Servo": "SG90 or MG90" },
       "print": "servo-stand-and-gimbal", "stl": "servo-stand", "scad": "servo-stand.scad", "scene": "servo", "guide": "servo-stand-and-gimbal",
       "words": "sg90 mg90 mg90s micro servo mount pan"
+    },
+    {
+      "id": "servo-stand-standard", "name": "Standard servo stand", "type": "servo",
+      "line": "For the big ones, shaft pointing up",
+      "text": "The servo drops in from above and hangs by its ears on four posts. A screw beside an ear presses it down: two at opposite corners are enough, a heavy arm gets all four.",
+      "facts": { "Size": "42 × 59 mm, 31 mm high", "Weight": "15.5 g", "Screws": "6 to 8", "Servo": "MG996R, DS3218, S3003 and others of about 40 × 20 mm" },
+      "print": "standard-servo-stand", "stl": "servo-stand-standard", "scad": "servo-stand-standard.scad", "scene": "standard-servo", "guide": "standard-servo",
+      "words": "mg996r mg995 ds3218 ds3235 s3003 fs5106 big large servo mount robot arm"
+    },
+    {
+      "id": "servo-clamp", "name": "Servo clamp", "type": "servo",
+      "line": "Holds a servo on its side",
+      "text": "For wheels, legs and arms. For a wheel take a servo that turns round and round, like the FS90R. A normal one stops after about half a turn, and so does the robot.",
+      "scad": "servo-clamp.scad", "guide": "a-servo-on-its-side",
+      "words": "lying side wheel continuous rotation 360 robot leg mount",
+      "variants": [
+        { "name": "9 g", "stl": "servo-clamp-9g", "print": "lying-servos-9g", "scene": "servo-robot", "turn": [90, 0, 0, 0, 12.7, 0], "words": "fs90r sg90 mg90 mg90s micro",
+          "facts": { "Servo": "FS90R, SG90, MG90S", "Weight": "3.2 g", "Screws": "2, 40 mm apart" } },
+        { "name": "Standard", "stl": "servo-clamp-standard", "print": "lying-servos-standard", "scene": "lying-standard-servo", "turn": [90, 0, 0, 0, 15.6, 0], "words": "fs5106r mg996r big large",
+          "facts": { "Servo": "FS5106R, MG996R", "Weight": "6.3 g", "Screws": "2, 56 mm apart" } }
+      ]
     },
     {
       "id": "gimbal", "name": "Camera gimbal", "type": "servo",
@@ -143,7 +233,7 @@
       "variants": [
         { "name": "U", "stl": "gimbal-u", "scad": "gimbal/u.scad", "turn": [-90, 0, 0, 0, -5, 0] },
         { "name": "Camera holder", "stl": "gimbal-camera-holder", "scad": "gimbal/camera-holder.scad", "turn": [90, 0, 0, 0, 17.8, 0] },
-        { "name": "Short screw", "stl": "gimbal-short-screw", "scad": "gimbal/short-screw.scad", "turn": [180, 0, 0, 0, 0, 2.4] }
+        { "name": "Short screw", "type": "screw", "stl": "gimbal-short-screw", "scad": "gimbal/short-screw.scad", "turn": [180, 0, 0, 0, 0, 2.4] }
       ]
     },
     {
@@ -178,6 +268,59 @@
         { "name": "Yellow TT", "stl": "motor-bracket-yellow-tt", "print": "motor-yellow-tt", "scene": "motor-bracket-yellow-tt", "turn": [90, 0, 180, 0, 7.4, 0], "words": "tt yellow plastic",
           "facts": { "Motor": "yellow TT motor", "Weight": "4.4 g", "Screws": "2, 16 mm apart", "Metal screws": "2 × M3 × 25 or 30, into the plastic" } }
       ]
+    },
+    {
+      "id": "stepper-clamp", "name": "Stepper clamp", "type": "motor",
+      "line": "Holds a stepper without metal screws",
+      "text": "An arch over the motor, and two screws that press it on the plate. It can't turn or slide, solid plastic is in the way. Print it in PETG: steppers get hot even when they stand still.",
+      "facts": { "Metal screws": "none" },
+      "scad": "stepper-clamp.scad", "guide": "steppers",
+      "words": "stepper step motor mount bracket",
+      "variants": [
+        { "name": "28BYJ-48", "stl": "stepper-clamp-28byj-48", "print": "stepper-28byj-48", "scene": "stepper-28byj-48", "turn": [90, 0, 0, 0, 6.1, 0], "words": "28byj48 uln2003 small",
+          "facts": { "Motor": "28BYJ-48, the small one with the blue cable box", "Weight": "4.7 g", "Screws": "2, 40 mm apart" } },
+        { "name": "NEMA 17", "stl": "stepper-clamp-nema17", "print": "stepper-nema17", "scene": "stepper-nema17", "turn": [90, 0, 180, 0, -7.9, 0], "words": "nema17 42mm 17hs",
+          "facts": { "Motor": "NEMA 17, 42 mm wide, any length", "Weight": "9.6 g", "Screws": "2, 56 mm apart", "Also needed": "a wedge behind it" } }
+      ]
+    },
+    {
+      "id": "wago-holder", "name": "WAGO holder", "type": "wire",
+      "line": "Plus and minus for everything, screwed down",
+      "text": "A frame over a WAGO 221 lever connector. The levers stay free, and the connector stays where it is when you pull a lever or a wire. Print one for plus and one for minus.",
+      "scad": "wago-holder.scad", "guide": "lever-connectors",
+      "words": "lever nut connector terminal splice power distribution 221 5v gnd",
+      "variants": [
+        { "name": "5 wires", "stl": "wago-holder-5", "print": "wago-holders-5", "scene": "wago-5", "words": "221-415",
+          "facts": { "Connector": "WAGO 221-415", "Weight": "3.0 g", "Screws": "2, 40 mm apart" } },
+        { "name": "3 wires", "stl": "wago-holder-3", "print": "wago-holders-3", "scene": "wago-3", "words": "221-413",
+          "facts": { "Connector": "WAGO 221-413", "Weight": "2.9 g", "Screws": "2, 32 mm apart" } },
+        { "name": "2 wires", "stl": "wago-holder-2", "print": "wago-holders-2", "scene": "wago-2", "words": "221-412",
+          "facts": { "Connector": "WAGO 221-412", "Weight": "2.5 g", "Screws": "2, 24 mm apart" } }
+      ]
+    },
+    {
+      "id": "wire-hook", "name": "Wire hook", "type": "wire",
+      "line": "Room for thirty jumper wires",
+      "text": "Pull a wire tight, slide it along the plate below the toe, and lift it. Nothing has to be unplugged, and the wire stays in, however you turn the board.",
+      "facts": { "Size": "25 × 9 mm, 14 mm high", "Weight": "1.3 g", "Screws": "1", "Wires": "about 30, up to 2 mm thick" },
+      "print": "wire-hooks-and-cable-clamps", "stl": "wire-hook", "scad": "wire-hook.scad", "scene": "wires-and-power", "guide": "jumper-wires", "turn": [90, 0, 180, 0, -4.7, 0], "build": false,
+      "words": "cable management jumper dupont tidy clip guide"
+    },
+    {
+      "id": "cable-clamp", "name": "Cable clamp", "type": "wire",
+      "line": "Takes the pull, so the plug doesn't have to",
+      "text": "A bar across the USB cable or the one from the power supply. Tighten both screws until the cable can't slide. The bar stands off the plate then, that is right.",
+      "facts": { "Size": "25 × 9 mm", "Weight": "0.8 g", "Screws": "2", "Cable": "3 to 6.5 mm thick" },
+      "print": "wire-hooks-and-cable-clamps", "stl": "cable-clamp", "scad": "cable-clamp.scad", "scene": "wires-and-power", "guide": "cables", "build": false,
+      "words": "strain relief usb cable power cord tidy management"
+    },
+    {
+      "id": "box-clamp", "name": "Box clamp", "type": "wire",
+      "line": "Holds a battery box, or another box",
+      "text": "Two of them, one over each end of the box, and the cells still come out. For another box type its length, width and height into the source. Never use it on a bare LiPo cell: nothing may press on one.",
+      "facts": { "Box": "holder for two 18650 cells, 78 × 41 × 21.5 mm", "Weight": "4.0 g each", "Screws": "2 each", "Plate": "M or larger" },
+      "print": "battery-2x18650", "stl": "box-clamp-2x18650", "scad": "box-clamp.scad", "scene": "battery", "guide": "battery-box", "turn": [90, 0, 180, 0, -5.6, 0],
+      "words": "18650 battery holder aa power bank converter supply"
     }
   ]
 }

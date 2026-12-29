@@ -161,9 +161,9 @@ let now = null, choice = null;                         // the version on the sta
 
 function show(version) {
   now = version;
-  const { name, type, text, facts, print, stl, scad, scene, guide, id, model } = version;
+  const { name, type, text, facts, print, stl, scad, scene, guide, id, model, build = types[type].build } = version;
   const alone = stl ?? model?.match(/([^/]+)\.stl$/)[1];
-  const inUse = Boolean(scene && (!alone || (choice ?? types[type].build)));     // a holder says more with its board or motor
+  const inUse = Boolean(scene && (!alone || (choice ?? build)));     // build: a holder says more with its board or motor
   $("type").replaceChildren(dot(type), types[type].name);
   $("name").textContent = name;
   $("text").textContent = text;

@@ -3,6 +3,7 @@ __pycache__/
 *.gcode
 *.bgcode
 
-# too big: the repository has these two as 3MF only
+# too big: the repository has these as 3MF only
 stl/plate-M.stl
 stl/plate-L.stl
+stl/round-plate.stl

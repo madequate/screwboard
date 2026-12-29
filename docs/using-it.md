@@ -1,6 +1,12 @@
 # Using Screwboard
 
-[The screw](#the-screw) · [Corner piece and wedges](#corner-piece-and-wedges) · [Trays](#trays) · [Bars](#bars) · [Breadboards](#breadboards) · [Feet and levels](#feet-and-levels) · [Servo and gimbal](#servo-stand-and-gimbal) · [Motors](#motors) · [Two plates](#two-plates-side-by-side)
+**Boards:** [The screw](#the-screw) · [Corner piece and wedges](#corner-piece-and-wedges) · [Trays](#trays) · [Bars](#bars) · [Breadboards](#breadboards) · [Small boards and screens](#small-boards-and-screens) · [Tilting feet](#tilting-feet)
+
+**Plates:** [Feet and levels](#feet-and-levels) · [Hinges](#hinges) · [An upright plate](#an-upright-plate) · [Two plates side by side](#two-plates-side-by-side)
+
+**Motors:** [Servo stand and gimbal](#servo-stand-and-gimbal) · [Standard servo](#standard-servo) · [A servo on its side](#a-servo-on-its-side) · [Motors](#motors) · [Steppers](#steppers) · [Round plate](#round-plate)
+
+**Wires and power:** [Lever connectors](#lever-connectors) · [Jumper wires](#jumper-wires) · [Cables](#cables) · [Battery box](#battery-box)
 
 Holes are named by row and hole: rows from the front, holes from the left, both from 1, because this is hardware. The small dots in the plate mark every fifth one.
 
@@ -94,6 +100,46 @@ From then on the feet stay on the breadboard, and two screws take it off and put
 
 ![A mini and a large breadboard on plate L](images/breadboards.jpg)
 
+## Small boards and screens
+
+![Two screens on tilting feet, two sensors flat on the plate](images/small-screens.jpg)
+
+| Tray | For a board of | From screw to screw | Flat on the plate? |
+|---|---|---|:-:|
+| Qwiic 25 × 25 | 25.4 × 25.4 mm (SparkFun Qwiic) | 4 holes, 32 mm | yes |
+| STEMMA QT 25 × 18 | 25.4 × 17.8 mm (Adafruit STEMMA QT) | 4 holes, 32 mm | yes |
+| HC-SR04, distance sensor | 45 × 20.5 mm | 5 holes, 40 mm | yes |
+| OLED 0.96 inch | 27.3 × 27.8 mm | 4 holes, 32 mm | no |
+| OLED 1.3 inch | 35.4 × 33.5 mm | 5 holes, 40 mm | no |
+| LCD 1602, with or without the I2C board on its back | 80 × 36 mm | 9 holes, 72 mm | no |
+
+"No" means that the pins are behind the board. It goes on two [tilting feet](#tilting-feet) or on two standoffs.
+
+**Measure your board first.** 0.3 mm larger or 0.5 mm smaller is fine, and 1.0 to 1.8 mm thick. The 0.96 inch OLED comes in at least four sizes, and the shop doesn't always say which. For any other small board choose `my own` in [`small-tray.scad`](../scad/small-tray.scad) and type in its width, height and thickness.
+
+1. Put the upper edge of the board under the two lips. On the OLEDs and the LCD that is the edge with the pins, on the HC-SR04 the edge without pins, on Qwiic and STEMMA QT boards the edge without the row of small gold holes.
+2. Lay the lower edge down.
+3. Turn in the two screws at the lower corners. They hold the board and the tray.
+
+**The distance sensor** looks up when it lies flat. On two tilting feet at 90 degrees, or on an [upright plate](#an-upright-plate), it looks ahead. Its plug hangs below it: leave two rows of holes free there.
+
+![A robot with the distance sensor on its upright plate](images/distance-sensor.jpg)
+
+## Tilting feet
+
+![A screen at 45, 60, 75 and 90 degrees](images/tilting-angles.jpg)
+
+1. New from the printer: hold the foot and push its arm up and back until it clicks. It needs that once.
+2. Screw two feet to the plate, as far apart as the screws of the tray.
+3. Lay the tray with its board on the two arms, and turn in its two screws from the front.
+4. Push the screen. It clicks at 45, 60, 75 and 90 degrees.
+
+**To lock it,** take a foot with a second hole. Choose the angle and turn one more screw into that hole: its head stands behind the springy finger, so the finger can't give way. One foot of the two is enough.
+
+Too firm or too soft? `finger` in [`tilting-foot.scad`](../scad/tilting-foot.scad) is the thickness of the springy part.
+
+![The two screens from behind](images/small-screens-behind.jpg)
+
 ## Feet and levels
 
 ![Two plates on standoffs](images/two-levels.jpg)
@@ -105,6 +151,42 @@ From then on the feet stay on the breadboard, and two screws take it off and put
 One hole takes a foot or a pillar, not both, so put the feet one hole further. Or build it upside down: short standoffs into the underside of the upper plate, then long ones through the lower plate into them. Now the long ones are the feet, in the same holes, and the top stays free of screws.
 
 <img src="images/levels.svg" width="640" alt="Cut through three plates that stand on standoffs">
+
+## Hinges
+
+| Closed | Open |
+|:-:|:-:|
+| ![Two plates, closed](images/hinge-closed.jpg) | ![The upper plate stands open](images/hinge-open.jpg) |
+
+Two hinges take the place of the two standoffs at the back. They come in the heights of one, two and three standoffs: 20, 40 and 60 mm.
+
+1. New from the printer: turn the upper arm all the way, both ways. One thin layer breaks loose the first time.
+2. Put the hinges into the last row of the lower plate, the small edge behind the plate. Open them and screw them down from above.
+3. Put the standoffs into the front row, in line with the hinges.
+4. Close the hinges and lay the upper plate on top. Two screws go into the hinges, two into the standoffs.
+
+**To open it,** take out the two screws in front and lift. The plate stops a little past upright and stands there. Give the cables between the plates enough length to come along.
+
+| Heights | 40 mm is enough for an Arduino Uno with its cables |
+|:-:|:-:|
+| ![Hinges for 20, 40 and 60 mm](images/hinge-heights.jpg) | ![An Arduino Uno below the open plate](images/hinge-40mm.jpg) |
+
+`height` in [`hinge.scad`](../scad/hinge.scad) makes any other height up to 80 mm.
+
+## An upright plate
+
+![A breadboard on an upright plate, an Arduino Uno in front of it](images/upright-plate.jpg)
+
+1. Put two angle pieces into the second row of the lower plate, their upright side towards the edge. Tighten these two screws first: later the upper ones are in the way.
+2. Hold the second plate against the edge of the lower one, its front towards you. The two screws go into its third row from below.
+
+Both plates end at the same height below, so everything stands flat on the table.
+
+## Two plates side by side
+
+![Two plates joined with two bars](images/joined-plates.jpg)
+
+Two bars across the gap join two plates, with one screw in each plate. Side by side the plates leave out exactly one row of holes, so the grid goes on: across the gap the holes are 16 mm apart.
 
 ## Servo stand and gimbal
 
@@ -122,6 +204,36 @@ You need two 9 g servos (SG90 or MG90) with the small screws for their shafts, a
 4. Turn in the first short screw beside the upper ear, then put the camera in and turn in the second one.
 
 Before you press a part on a shaft, let the servo go to its middle position. Everybody forgets this once.
+
+## Standard servo
+
+![A standard servo in its stand](images/standard-servo.jpg)
+
+For cases up to 20.7 mm wide, 41.4 mm long, and 28.1 mm from the bottom to the ears: MG996R, DS3218, DS3235, S3003 and most others.
+
+1. Screw the stand to the plate with four screws. They are 4 and 2 holes apart.
+2. Drop the servo in from above, its cable through the slot at one end.
+3. Turn in a screw beside two opposite ears. For a heavy arm use all four.
+
+## A servo on its side
+
+![A robot with two servos as wheel motors](images/servo-robot.jpg)
+
+For wheels, legs and arms. Wheels need a servo that turns round and round, like the FS90R or the FS5106R. A normal servo stops after about half a turn, and so does the robot.
+
+| Servo | From screw to screw | How thick | Wheel |
+|---|---|---|---|
+| 9 g: FS90R, SG90, MG90S | 5 holes, 40 mm | 11.6 to 12.7 mm | 60 × 8 mm |
+| Standard: FS5106R, MG996R | 7 holes, 56 mm | 19.6 to 20.8 mm | 70 × 8 mm |
+
+1. Lay the servo on the plate, its shaft over the edge.
+2. Put the clamp over it, behind the ears. The two small hooks go round the ends of the ears.
+3. Turn in the two screws, in the second row, a little on each side in turn. A small gap below the feet of the clamp is right: that is how it presses.
+4. The wheel goes on last.
+
+For two wheels on one line turn one of the two servos over. It works below the plate too.
+
+![A 9 g servo under its clamp](images/lying-servo.jpg)
 
 ## Motors
 
@@ -144,8 +256,75 @@ The motor lies flat on the plate, on top of it or below it, with its front level
 
 ![A small robot, its motors below the plate](images/robot.jpg)
 
-## Two plates side by side
+## Steppers
 
-![Two plates joined with two bars](images/joined-plates.jpg)
+| From the front | From behind |
+|:-:|:-:|
+| ![A NEMA 17 and a 28BYJ-48 under their clamps](images/steppers.jpg) | ![The wedge behind the NEMA 17](images/steppers-behind.jpg) |
 
-Two bars across the gap join two plates, with one screw in each plate. Side by side the plates leave out exactly one row of holes, so the grid goes on: across the gap the holes are 16 mm apart.
+Print these clamps in PETG, not PLA: steppers get hot, even when they stand still. If you can't keep a finger on the running motor, turn the current of its driver down.
+
+**28BYJ-48**
+1. Lay the motor on the plate, its shaft over the edge, the blue cable box up.
+2. Put the clamp over the cable box, behind the ears of the motor.
+3. Turn in the two screws, in the first row, 5 holes apart.
+
+**NEMA 17**
+1. Lay the motor on the plate, its shaft over the edge, its plug up or to one side.
+2. Put the clamp over it, the face of the motor against the four corners. Two screws, in the first row, 7 holes apart.
+3. Push a [wedge](#corner-piece-and-wedges) against the back of the motor and tighten its screw. That works for motors of any length. Instead of the wedge you can turn four M3 × 6 screws in from the front.
+
+## Round plate
+
+| From above | From below |
+|:-:|:-:|
+| ![A robot on the round plate](images/round-plate-robot.jpg) | ![Its two motors and two skids](images/round-plate-below.jpg) |
+
+1. Put the plate down with its slots left and right.
+2. Two micro motors go below it, their wheels into the slots. The screws of each clamp go into the last column before the slot, 12 mm in front of and behind the middle line.
+3. Two standoffs are the skids: one in the first and one in the last row, in the middle.
+
+[`round-plate.scad`](../scad/round-plate.scad) makes other sizes, slots for other wheels, or no slots at all.
+
+## Lever connectors
+
+![A lever connector in its holder](images/wago.jpg)
+
+One connector for plus, one for minus, and every sensor gets its power there. There are holders for the WAGO 221-412, 221-413 and 221-415, for 2, 3 and 5 wires.
+
+1. Lay the connector on the plate, its flat side down.
+2. Put the frame over it. The wires come out at the open side.
+3. Turn in the two screws: 3, 4 or 5 holes apart. The frame is a little tight, and a gap of 0.1 to 0.3 mm below it is right.
+
+The wires can be up to 3.5 mm thick, insulation included. It works below the plate too.
+
+## Jumper wires
+
+![Jumper wires in a hook](images/wire-hook.jpg)
+
+1. Screw the hook down with its ring turned the way the wires run.
+2. Pull a wire tight, slide it along the plate below the toe, and lift it. Its plugs stay where they are.
+
+There is room for about 30 wires up to 2 mm thick.
+
+## Cables
+
+![A USB cable in its clamp](images/cable-clamp.jpg)
+
+1. Lay the cable on the plate and the clamp across it, its ribs down.
+2. Tighten the two screws in turn until the cable can't slide. The clamp stands off the plate then, that is right.
+
+It takes cables of 3 to 6.5 mm. For a thinner one pull a cable tie through two holes of the plate.
+
+## Battery box
+
+![A battery holder between two clamps](images/battery-box.jpg)
+
+**Measure your box first.** The print file is for a holder of 78 × 41 × 21.5 mm (length, width, height) with two 18650 cells, and 0.3 mm more or less is fine. They differ from maker to maker. For another size type your three numbers into [`box-clamp.scad`](../scad/box-clamp.scad).
+
+1. Put the box on the plate and one clamp over each end, the rims outside.
+2. Turn in the four screws, a little on each in turn. They are 7 holes apart across the box and 9 along it. A small gap below the feet is right.
+
+The cells come out between the two clamps, without taking anything off. The same clamp also holds a power bank, a box for AA cells or a voltage converter.
+
+**Never put it on a bare LiPo cell.** Nothing may press on one.

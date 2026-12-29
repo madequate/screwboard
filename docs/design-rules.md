@@ -45,7 +45,7 @@ The board lies a little higher than the feet round the screws (0.2), so the head
 
 ## What makes a part good
 
-- **The screw holds it, or solid plastic does.** Not friction alone, and not a spring.
+- **The screw holds it, or solid plastic does.** Not friction alone, and not a spring. A spring may stop a turn, as in the [tilting foot](../scad/tilting-foot.scad), but it never carries the load.
 - **Nothing turns or slides once the screw is tight.** A part with one screw needs something that stops it from turning: the board, or a second screw.
 - **Small, seen from above.** Space on the plate is what runs out first.
 - **Sockets, pins and buttons stay free,** and a board comes out with one or two screws.

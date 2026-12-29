@@ -1,5 +1,7 @@
 # Using Screwboard
 
+Everything you'd otherwise find out the hard way.
+
 **Boards:** [The screw](#the-screw) · [Corner piece and wedges](#corner-piece-and-wedges) · [Trays](#trays) · [Bars](#bars) · [Breadboards](#breadboards) · [Small boards and screens](#small-boards-and-screens) · [Tilting feet](#tilting-feet)
 
 **Plates:** [Feet and levels](#feet-and-levels) · [Hinges](#hinges) · [An upright plate](#an-upright-plate) · [Two plates side by side](#two-plates-side-by-side)
@@ -8,33 +10,35 @@
 
 **Wires and power:** [Lever connectors](#lever-connectors) · [Jumper wires](#jumper-wires) · [Cables](#cables) · [Battery box](#battery-box)
 
-Holes are named by row and hole: rows from the front, holes from the left, both from 1, because this is hardware. The small dots in the plate mark every fifth one.
+Holes are named by row and hole: rows from the front, holes from the left. Both start at 1, like normal people count. The small dots in the plate mark every fifth one, so you don't have to start over when somebody talks to you.
 
 ## The screw
 
-1. Turn the screw through the part once, until it hangs free in it. Now it can't get lost, and its head can press the part down.
+1. Turn the screw through the part once, until it hangs loose in it. Now it can't get lost, and its head can press the part down.
 2. Put the part on the plate and turn the screw in with two fingers, four turns.
-3. Do the last bit with a PH2 screwdriver, gently. It is plastic.
+3. Do the last bit with a PH2 screwdriver, gently. It's plastic. You're stronger than it is, no need to prove it.
 
-If a part has more than one screw, start all of them first, then tighten. Motor clamps and brackets have plain holes: there the screw simply goes through.
+If a part has more than one screw, start all of them first and tighten them at the end. Ask anyone who has built a flat-pack wardrobe. Motor clamps and brackets have plain holes: there the screw simply goes through.
 
 ## Corner piece and wedges
 
-This holds nearly every board, with or without holes. The corner piece holds one corner, the wedges press on the two opposite sides.
+This holds nearly every board, with or without holes. The corner piece takes one corner, and the wedges press on the two opposite sides.
 
 | Wedge pulled back | Wedge pushed in |
 |:-:|:-:|
 | ![The wedge does not touch the board](images/wedge-open.jpg) | ![The wedge presses on the board](images/wedge-closed.jpg) |
 
-1. Screw the corner piece down and put one corner of the board into its groove. Take the corner beside the USB socket: then the corner piece takes the pull of the cable.
-2. Look for a hole 4 to 12 mm beside the opposite edge, there is always one. Screw a wedge into it, its groove towards the board. Leave the screw one turn loose.
+1. Screw the corner piece down and put one corner of the board into its groove. Take the corner beside the USB socket. That's where people pull, and the corner piece can take it.
+2. Look for a hole 4 to 12 mm beside the opposite edge. There is always one. Screw a wedge into it, its groove towards the board, and leave the screw one turn loose.
 3. Pull the wedge back, slide it to the board, and push its thick end the way the arrow points until it presses.
 4. Tighten the screw.
 5. Do the same with the second wedge.
 
+Then unplug it, hold it over a cushion and turn it upside down. If the board falls out, tell me.
+
 **To take the board out,** loosen one wedge by one turn and pull it back. It stays on its screw.
 
-The edge must be free for about 26 mm where the wedge presses, 2 mm wide on both faces of the board. The board can be 1.0 to 1.7 mm thick, and has 3 mm of room for solder joints below it. A board with long pins on its underside doesn't fit yet: put it into a [breadboard](#breadboards).
+The edge must be free for about 26 mm where the wedge presses, 2 mm wide on both faces of the board. The board can be 1.0 to 1.7 mm thick, and it has 3 mm of room for solder joints below it. A board with long pins on its underside doesn't fit yet: put it into a [breadboard](#breadboards).
 
 | Board | Plate | Corner piece | Wedges |
 |---|:-:|---|---|
@@ -46,7 +50,7 @@ The edge must be free for about 26 mm where the wedge presses, 2 mm wide on both
 
 ## Trays
 
-A tray is made for one board. Two screws hold the tray and the board, and you don't have to look for the right holes.
+A tray is made for one kind of board. Two screws hold the tray and the board, and you don't have to look for the right holes.
 
 | Tray | Smallest plate | From screw to screw |
 |---|:-:|---|
@@ -58,7 +62,7 @@ A tray is made for one board. Two screws hold the tray and the board, and you do
 ![A Raspberry Pi 5 in its tray on plate M](images/tray-raspberry-pi.jpg)
 
 1. Put the tray on the plate. It also fits turned by 90 degrees.
-2. Lay the board on it, two of its holes on the two pegs. At the Pi Zero, first tip the front edge under the hook.
+2. Lay the board on it, two of its holes on the two pegs. With the Pi Zero, tip the front edge under the hook first.
 3. Turn in the two screws. Their heads reach over the edge of the board and hold the tray and the board.
 
 **To take the board out,** remove one screw and open the other by two turns. Lift the free corner off its peg, and slide the board out from under the other head.
@@ -67,10 +71,10 @@ A tray is made for one board. Two screws hold the tray and the board, and you do
 |:-:|:-:|
 | ![An Arduino Uno in its tray](images/tray-arduino-uno.jpg) | ![An Arduino Mega in its tray](images/tray-arduino-mega.jpg) |
 
-- **Raspberry Pi 3, 4 and 5:** the tray has a third hole, beside pin 1. If you often pull at the wires, put a screw there too.
-- **Shields, HATs and the Active Cooler of the Pi 5** fit, with the screws in place. Leave out a HAT's own standoffs: the tray uses those holes.
+- **Raspberry Pi 3, 4 and 5:** the tray has a third hole, beside pin 1. If you're someone who pulls at the wires a lot, put a screw there too.
+- **Shields, HATs and the Active Cooler of the Pi 5** fit, with the screws in place. Leave out the standoffs that came with the HAT: the tray uses those holes.
 
-The Pi Zero, taken apart, and in both directions:
+The Pi Zero, exploded (it's fine), and in both directions:
 
 ![Tray, board and screws one above the other](images/tray-apart.jpg)
 
@@ -78,7 +82,7 @@ The Pi Zero, taken apart, and in both directions:
 
 ## Bars
 
-A bar is a straight, fixed edge with the groove on both sides. Use it between two boards, or instead of the corner piece for a long board. From the line of its screws to the edge of a board it is 5.1 mm (board 1.4 mm thick) or 5.3 mm (1.6 mm).
+A bar is a straight, fixed edge with the groove on both sides. Put it between two boards, or use it instead of the corner piece when a board is long. From the line of its screws to the edge of a board it's 5.1 mm (board 1.4 mm thick) or 5.3 mm (1.6 mm).
 
 `holes` in [`bar.scad`](../scad/bar.scad) makes longer ones.
 
@@ -86,11 +90,11 @@ A bar is a straight, fixed edge with the groove on both sides. Use it between tw
 
 ![Breadboard with two sticky feet](images/breadboard-apart.jpg)
 
-1. Screw two sticky feet to the plate, facing each other. The table shows the distance of their screws.
+1. Screw two sticky feet to the plate, facing each other. The table shows how far apart their screws go.
 2. Peel the paper off the pad below the breadboard, only at the two ends.
-3. Press the breadboard down on the feet. The pad sticks once, so aim first.
+3. Press the breadboard down on the feet. The pad sticks exactly once, so aim first, then press.
 
-From then on the feet stay on the breadboard, and two screws take it off and put it back.
+From then on the feet live on the breadboard, and two screws take it off and put it back.
 
 | Breadboard | From screw to screw | Smallest plate |
 |---|---|:-:|
@@ -113,15 +117,15 @@ From then on the feet stay on the breadboard, and two screws take it off and put
 | OLED 1.3 inch | 35.4 × 33.5 mm | 5 holes, 40 mm | no |
 | LCD 1602, with or without the I2C board on its back | 80 × 36 mm | 9 holes, 72 mm | no |
 
-"No" means that the pins are behind the board. It goes on two [tilting feet](#tilting-feet) or on two standoffs.
+"No" means that the pins stick out at the back, so the tray goes on two [tilting feet](#tilting-feet) or on two standoffs.
 
-**Measure your board first.** 0.3 mm larger or 0.5 mm smaller is fine, and 1.0 to 1.8 mm thick. The 0.96 inch OLED comes in at least four sizes, and the shop doesn't always say which. For any other small board choose `my own` in [`small-tray.scad`](../scad/small-tray.scad) and type in its width, height and thickness.
+**Measure your board first.** 0.3 mm larger or 0.5 mm smaller is fine, and 1.0 to 1.8 mm thick. The 0.96 inch OLED comes in at least four sizes. The shops know this and say nothing. For any other small board choose `my own` in [`small-tray.scad`](../scad/small-tray.scad) and type in its width, height and thickness.
 
 1. Put the upper edge of the board under the two lips. On the OLEDs and the LCD that is the edge with the pins, on the HC-SR04 the edge without pins, on Qwiic and STEMMA QT boards the edge without the row of small gold holes.
 2. Lay the lower edge down.
 3. Turn in the two screws at the lower corners. They hold the board and the tray.
 
-**The distance sensor** looks up when it lies flat. On two tilting feet at 90 degrees, or on an [upright plate](#an-upright-plate), it looks ahead. Its plug hangs below it: leave two rows of holes free there.
+**The distance sensor** looks at the ceiling when it lies flat, and ceilings rarely come closer. On two tilting feet at 90 degrees, or on an [upright plate](#an-upright-plate), it looks ahead. Its plug hangs below it, so leave two rows of holes free there.
 
 ![A robot with the distance sensor on its upright plate](images/distance-sensor.jpg)
 
@@ -129,14 +133,14 @@ From then on the feet stay on the breadboard, and two screws take it off and put
 
 ![A screen at 45, 60, 75 and 90 degrees](images/tilting-angles.jpg)
 
-1. New from the printer: hold the foot and push its arm up and back until it clicks. It needs that once.
+1. New from the printer it's stiff: hold the foot and push its arm up and back until it clicks. It needs that once.
 2. Screw two feet to the plate, as far apart as the screws of the tray.
 3. Lay the tray with its board on the two arms, and turn in its two screws from the front.
-4. Push the screen. It clicks at 45, 60, 75 and 90 degrees.
+4. Push the screen. It clicks at 45, 60, 75 and 90 degrees. You'll do this more often than necessary.
 
 **To lock it,** take a foot with a second hole. Choose the angle and turn one more screw into that hole: its head stands behind the springy finger, so the finger can't give way. One foot of the two is enough.
 
-Too firm or too soft? `finger` in [`tilting-foot.scad`](../scad/tilting-foot.scad) is the thickness of the springy part.
+If the click is too firm or too soft for you, change `finger` in [`tilting-foot.scad`](../scad/tilting-foot.scad). That's the thickness of the springy part.
 
 ![The two screens from behind](images/small-screens-behind.jpg)
 
@@ -148,7 +152,7 @@ Too firm or too soft? `finger` in [`tilting-foot.scad`](../scad/tilting-foot.sca
 - **Second level:** turn standoffs into the plate from above, put the next plate on them, one screw in each. Two standoffs on each other give 40 mm of room.
 - **Third level and more:** turn a long standoff through the upper plate until it hangs free in it, like a screw. Then turn it into the standoff below. It holds the plate, and the next level stands on it.
 
-One hole takes a foot or a pillar, not both, so put the feet one hole further. Or build it upside down: short standoffs into the underside of the upper plate, then long ones through the lower plate into them. Now the long ones are the feet, in the same holes, and the top stays free of screws.
+One hole takes a foot or a pillar, but not both, so put the feet one hole further along. Or build it upside down, which sounds silly and looks better: short standoffs into the underside of the upper plate, then long ones through the lower plate into them. Now the long ones are the feet, in the same holes, and the top stays free of screws.
 
 <img src="images/levels.svg" width="640" alt="Cut through three plates that stand on standoffs">
 
@@ -160,12 +164,12 @@ One hole takes a foot or a pillar, not both, so put the feet one hole further. O
 
 Two hinges take the place of the two standoffs at the back. They come in the heights of one, two and three standoffs: 20, 40 and 60 mm.
 
-1. New from the printer: turn the upper arm all the way, both ways. One thin layer breaks loose the first time.
-2. Put the hinges into the last row of the lower plate, the small edge behind the plate. Open them and screw them down from above.
+1. New from the printer: turn the upper arm all the way, both ways. One thin layer breaks loose the first time. That's the plan, you didn't ruin it.
+2. Put the hinges into the last row of the lower plate, the small lip behind the plate's edge. Open them and screw them down from above.
 3. Put the standoffs into the front row, in line with the hinges.
 4. Close the hinges and lay the upper plate on top. Two screws go into the hinges, two into the standoffs.
 
-**To open it,** take out the two screws in front and lift. The plate stops a little past upright and stands there. Give the cables between the plates enough length to come along.
+**To open it,** take out the two screws in front and lift. The plate stops a little past upright and stands there. Leave the cables between the plates long enough to come along, or you'll unplug all of them in one go.
 
 | Heights | 40 mm is enough for an Arduino Uno with its cables |
 |:-:|:-:|
@@ -177,7 +181,7 @@ Two hinges take the place of the two standoffs at the back. They come in the hei
 
 ![A breadboard on an upright plate, an Arduino Uno in front of it](images/upright-plate.jpg)
 
-1. Put two angle pieces into the second row of the lower plate, their upright side towards the edge. Tighten these two screws first: later the upper ones are in the way.
+1. Put two angle pieces into the second row of the lower plate, their upright side towards the edge. Tighten these two screws now. In a minute the upper ones will be in the way.
 2. Hold the second plate against the edge of the lower one, its front towards you. The two screws go into its third row from below.
 
 Both plates end at the same height below, so everything stands flat on the table.
@@ -186,24 +190,23 @@ Both plates end at the same height below, so everything stands flat on the table
 
 ![Two plates joined with two bars](images/joined-plates.jpg)
 
-Two bars across the gap join two plates, with one screw in each plate. Side by side the plates leave out exactly one row of holes, so the grid goes on: across the gap the holes are 16 mm apart.
+Two bars across the gap join two plates, with one screw in each plate. The gap swallows exactly one row of holes, so the grid goes on as if nothing had happened: across the gap the holes are 16 mm apart.
 
 ## Servo stand and gimbal
 
-You need two 9 g servos (SG90 or MG90) with the small screws for their shafts, and for the gimbal a Raspberry Pi AI Camera.
+You need two 9 g servos (SG90 or MG90) with the small screws for their shafts. They're in that little bag you were about to throw away. For the gimbal you also need a Raspberry Pi AI Camera.
 
 **Servo stand**
 1. Screw the stand to the plate with two screws. Its holes are 3 and 4 holes apart.
-2. Lead the cable out through the tunnel and drop the servo in from above. Its ears lie on the two blocks.
+2. Lead the cable out through the tunnel and drop the servo in from above. Its ears (the two tabs with the holes) lie on the two blocks.
 3. Turn in one screw beside each ear. The heads press the ears down.
 
 **Gimbal**
-1. Press the U on the shaft of the servo in the stand. Turn in the servo's small screw through the U.
-2. Press the shaft of the second servo into the leg of the U that has a hole. Turn in its small screw.
-3. Slide the camera holder on from the front, until the round knob of the U sits at the end of its slot. The lower ear of the servo goes into the hook.
-4. Turn in the first short screw beside the upper ear, then put the camera in and turn in the second one.
-
-Before you press a part on a shaft, let the servo go to its middle position. Everybody forgets this once.
+1. First let both servos turn to their middle position (90 degrees). Everybody forgets this once.
+2. Press the U on the shaft of the servo in the stand. Turn in the servo's small screw through the U.
+3. Press the shaft of the second servo into the leg of the U that has a hole. Turn in its small screw.
+4. Slide the camera holder on from the front, until the round knob of the U sits at the end of its slot. The lower ear of the servo goes into the hook.
+5. Turn in the first short screw beside the upper ear, then put the camera in and turn in the second one.
 
 ## Standard servo
 
@@ -213,13 +216,13 @@ For cases up to 20.7 mm wide, 41.4 mm long, and 28.1 mm from the bottom to the e
 
 1. Screw the stand to the plate with four screws. They are 4 and 2 holes apart.
 2. Drop the servo in from above, its cable through the slot at one end.
-3. Turn in a screw beside two opposite ears. For a heavy arm use all four.
+3. Turn in a screw beside two opposite ears. If it has to lift something heavy, use all four.
 
 ## A servo on its side
 
 ![A robot with two servos as wheel motors](images/servo-robot.jpg)
 
-For wheels, legs and arms. Wheels need a servo that turns round and round, like the FS90R or the FS5106R. A normal servo stops after about half a turn, and so does the robot.
+For wheels, legs and arms. Wheels need a servo that turns round and round, like the FS90R or the FS5106R. A normal one stops after about half a turn.
 
 | Servo | From screw to screw | How thick | Wheel |
 |---|---|---|---|
@@ -250,7 +253,7 @@ The motor lies flat on the plate, on top of it or below it, with its front level
 | 37 mm metal gearmotor | 7 holes, 56 mm | 4 × M3 × 6 |
 | Yellow TT motor | 2 holes, 16 mm | 2 × M3 × 25 or 30, into the plastic |
 
-- **Clamp:** put it over the motor and turn in the two screws, a little on each side in turn. It is slightly lower than the motor, so it really presses. Its pegs go into the two holes on the front of the motor (25 and 37 mm).
+- **Clamp:** put it over the motor and turn in the two screws, a little on each side in turn. It's slightly lower than the motor, so it really presses. Its pegs go into the two holes on the front of the motor (25 and 37 mm).
 - **Bracket:** first screw the motor to the bracket, then the bracket to the plate.
 - **A small robot,** as in the picture: two micro motors with 32 mm wheels at the back and one standoff in front, all below plate S.
 
@@ -262,7 +265,7 @@ The motor lies flat on the plate, on top of it or below it, with its front level
 |:-:|:-:|
 | ![A NEMA 17 and a 28BYJ-48 under their clamps](images/steppers.jpg) | ![The wedge behind the NEMA 17](images/steppers-behind.jpg) |
 
-Print these clamps in PETG, not PLA: steppers get hot, even when they stand still. If you can't keep a finger on the running motor, turn the current of its driver down.
+Print these clamps in PETG. Steppers get hot, even when they stand still, and PLA goes soft. If the motor gets too hot to touch, turn the current of its driver down.
 
 **28BYJ-48**
 1. Lay the motor on the plate, its shaft over the edge, the blue cable box up.
@@ -290,7 +293,7 @@ Print these clamps in PETG, not PLA: steppers get hot, even when they stand stil
 
 ![A lever connector in its holder](images/wago.jpg)
 
-One connector for plus, one for minus, and every sensor gets its power there. There are holders for the WAGO 221-412, 221-413 and 221-415, for 2, 3 and 5 wires.
+One connector for plus, one for minus, and every sensor gets its power there instead of queueing at the Arduino's one 5V pin. There are holders for the WAGO 221-412, 221-413 and 221-415, for 2, 3 and 5 wires.
 
 1. Lay the connector on the plate, its flat side down.
 2. Put the frame over it. The wires come out at the open side.
@@ -305,26 +308,26 @@ The wires can be up to 3.5 mm thick, insulation included. It works below the pla
 1. Screw the hook down with its ring turned the way the wires run.
 2. Pull a wire tight, slide it along the plate below the toe, and lift it. Its plugs stay where they are.
 
-There is room for about 30 wires up to 2 mm thick.
+There is room for about 30 wires up to 2 mm thick. If you have more, print a second hook, and maybe draw a wiring diagram.
 
 ## Cables
 
 ![A USB cable in its clamp](images/cable-clamp.jpg)
 
 1. Lay the cable on the plate and the clamp across it, its ribs down.
-2. Tighten the two screws in turn until the cable can't slide. The clamp stands off the plate then, that is right.
+2. Tighten the two screws in turn until the cable can't slide. The clamp doesn't touch the plate then, and it shouldn't.
 
-It takes cables of 3 to 6.5 mm. For a thinner one pull a cable tie through two holes of the plate.
+It takes cables of 3 to 6.5 mm. For a thinner one pull a cable tie through two holes of the plate. I won't tell anyone.
 
 ## Battery box
 
 ![A battery holder between two clamps](images/battery-box.jpg)
 
-**Measure your box first.** The print file is for a holder of 78 × 41 × 21.5 mm (length, width, height) with two 18650 cells, and 0.3 mm more or less is fine. They differ from maker to maker. For another size type your three numbers into [`box-clamp.scad`](../scad/box-clamp.scad).
+**Measure your box first.** The print file is for a holder of 78 × 41 × 21.5 mm (length, width, height) with two 18650 cells, and 0.3 mm more or less is fine. Every maker has their own opinion about that size. For another one type your three numbers into [`box-clamp.scad`](../scad/box-clamp.scad).
 
 1. Put the box on the plate and one clamp over each end, the rims outside.
 2. Turn in the four screws, a little on each in turn. They are 7 holes apart across the box and 9 along it. A small gap below the feet is right.
 
 The cells come out between the two clamps, without taking anything off. The same clamp also holds a power bank, a box for AA cells or a voltage converter.
 
-**Never put it on a bare LiPo cell.** Nothing may press on one.
+**Never clamp a bare LiPo cell.** Squeezed, it can catch fire.

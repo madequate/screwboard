@@ -8,4 +8,4 @@ labels: enhancement
 
 **How do you want to use it?**
 
-**Would you like to draw it yourself?**
+**Would you like to draw it yourself?** ("No" is a perfectly good answer.)

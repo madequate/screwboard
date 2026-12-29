@@ -31,6 +31,7 @@ body {
 }
 [hidden] { display: none !important; }
 p, h1, h2, dl, dd { margin: 0; }
+p, .card span { text-wrap: pretty; }                      /* no single word on the last line */
 img { display: block; width: 100%; filter: brightness(var(--dim)); }
 a { color: inherit; text-underline-offset: 3px; }
 button { font: inherit; color: inherit; border: 0; cursor: pointer; }

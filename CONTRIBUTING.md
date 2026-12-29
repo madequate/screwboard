@@ -1,33 +1,33 @@
 # Contributing
 
-Three ways to help. The first two need no CAD, only an opinion or a camera.
+There are three ways to help, and two of them need no CAD, only an opinion or a camera.
 
 ## Something doesn't fit?
 
-[Open an issue](https://github.com/madequate/screwboard/issues/new/choose). "Too tight" is a start. The part, your printer, the material, a photo and the missing tenths of a millimetre are better.
+[Open an issue](https://github.com/madequate/screwboard/issues/new/choose). "Too tight" is a start. "The wedge is 0.3 mm too tight, in PETG, on this printer, here's a photo" makes my day.
 
 ## You use it?
 
-Show it. A photo of a real build helps everybody, and the mess around it proves that it's real. Put it in an issue, or post it as a make on Printables.
+Show it. A photo of a real build helps everybody. Don't tidy up first, nobody would believe it. Put it in an issue, or post it as a make on Printables.
 
 ## You have a new part?
 
 ### Wanted
 
-- **Boards with pins below:** Arduino Nano, Raspberry Pi Pico, ESP32 boards, D1 mini
-- **Trays** for other boards ([how to add one](docs/design-rules.md#a-tray-for-another-board)). For a small board three numbers in [`scad/small-tray.scad`](scad/small-tray.scad) are often enough: tell me which board and which numbers
-- **Holders:** push buttons, switches and potentiometers
-- **Motors:** 20 mm gearmotor, brushless motors
-- **A ball caster,** for robots with two wheels
+- Something for boards with pins below: Arduino Nano, Raspberry Pi Pico, ESP32 boards, D1 mini. This is the big one.
+- Trays for other boards ([how to add one](docs/design-rules.md#a-tray-for-another-board)). For a small board three numbers in [`scad/small-tray.scad`](scad/small-tray.scad) are often enough. Tell me which board and which numbers.
+- Holders for push buttons, switches and potentiometers.
+- Holders for the 20 mm gearmotor and for brushless motors.
+- A ball caster, for robots with two wheels and no sense of balance.
 
-Something else is fine too. If it's a large part, open an issue first, so nobody draws the same thing twice.
+Something else is fine too. If it's a large part, open an issue first. Otherwise two people draw the same thing and then have to be polite about it.
 
 ### Rules
 
 1. It follows the [design rules](docs/design-rules.md): 6 mm high at the screw, the common hole, holes 8, 16, 24 … mm apart.
 2. It prints without supports.
 3. It works with printed screws. If it also needs something from a shop, say so.
-4. You have printed and used it.
+4. You have printed it and used it. Looking good on a screen doesn't count, I have plenty of parts that can do that.
 5. You drew it yourself. No copies of other people's models, and no CAD files from a manufacturer.
 
 ### Steps
@@ -36,7 +36,7 @@ Something else is fine too. If it's a large part, open an issue first, so nobody
 2. Write in the first lines what the part is for, how it prints, and your name if you like. Sizes go to the top of the file, with names that say what they are, and in millimetres.
 3. Add a line to `PARTS` in [`scad/export.py`](scad/export.py) and run `python3 scad/export.py your-part`. It needs OpenSCAD 2024 or newer.
 4. Add a row to the table in [README.md](README.md).
-5. Add it to the [catalogue page](https://madequate.github.io/screwboard/): copy the entry of a similar part in [`web/parts.json`](web/parts.json) and change it, and put a picture of 600 × 450 pixels into `docs/images/parts/`, with the `id` of the entry as its name. `turn` says how the part is turned (in degrees, round x, y and z) and moved, from the way it prints to the way it is used. `print`, `scene`, `build` and `guide` can be left out. To see the page, run `python3 -m http.server` in the folder of the repository and open http://localhost:8000.
+5. The boring one: add it to the [catalogue page](https://madequate.github.io/screwboard/). Copy the entry of a similar part in [`web/parts.json`](web/parts.json) and change it, and put a picture of 600 × 450 pixels into `docs/images/parts/`, with the `id` of the entry as its name. `turn` says how the part is turned (in degrees, round x, y and z) and moved, from the way it prints to the way it is used. `print`, `scene`, `build` and `guide` can be left out. To see the page, run `python3 -m http.server` in the folder of the repository and open http://localhost:8000.
 6. Open a pull request with a photo of the printed part.
 7. If you publish it on Printables or elsewhere too, put "for Screwboard" into its name and add the tag `screwboard`. Then people find it.
 

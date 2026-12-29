@@ -139,7 +139,7 @@ async function show3D(items) {                         // items: as in scenes.js
   });
   const files = [...new Set(pieces.map(piece => piece.file))];
   let done = 0;
-  const tell = () => { if (mine === latest) $("wait").textContent = `Loading the 3D model${files.length > 1 ? `, ${done} of ${files.length}` : ""}`; };
+  const tell = () => { if (mine === latest) $("wait").textContent = `Printing it on your screen${files.length > 1 ? `, ${done} of ${files.length}` : ""}`; };
   tell();
   try {
     await Promise.all(files.map(file => load(file).then(() => { done++; tell(); })));
@@ -151,7 +151,7 @@ async function show3D(items) {                         // items: as in scenes.js
     $("wait").textContent = "";
   } catch (error) {
     console.error(error);
-    if (mine === latest) $("wait").textContent = "The 3D model didn't load. Please try again later.";
+    if (mine === latest) $("wait").textContent = "The 3D model didn't load. Try again, or blame the Wi-Fi.";
   }
 }
 

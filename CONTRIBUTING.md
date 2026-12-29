@@ -14,7 +14,8 @@ A photo of what you built helps everybody. Put it in an issue, or post it as a m
 
 ### Wanted
 
-- **Trays** ([how to add one](docs/design-rules.md#a-tray-for-another-board)): Arduino Uno and Nano, Raspberry Pi 4, 5 and Pico, ESP32 boards, D1 mini
+- **Boards with pins below:** Arduino Nano, Raspberry Pi Pico, ESP32 boards, D1 mini
+- **Trays** for other boards ([how to add one](docs/design-rules.md#a-tray-for-another-board))
 - **Holders:** WAGO connectors, push buttons and switches, battery boxes and power banks
 - **Displays:** a stand that tilts
 - **Motors:** 20 mm gearmotor, NEMA 17 and 28BYJ-48 steppers, brushless motors, standard-size servo
@@ -35,8 +36,9 @@ Something else is fine too. If it is a large part, open an issue first, then nob
 2. Write in the first lines what the part is for, how it prints, and your name if you like. Sizes go to the top of the file, with names that say what they are, and in millimetres.
 3. Add a line to `PARTS` in [`scad/export.py`](scad/export.py) and run `python3 scad/export.py your-part`. It needs OpenSCAD 2024 or newer.
 4. Add a row to the table in [README.md](README.md).
-5. Open a pull request with a photo of the printed part.
-6. If you publish it on Printables or elsewhere too, put "for Screwboard" into its name and add the tag `screwboard`. Then people find it.
+5. Add it to the [catalogue page](https://madequate.github.io/screwboard/): copy the entry of a similar part in [`web/parts.json`](web/parts.json) and change it, and put a picture of 600 × 450 pixels into `docs/images/parts/`, with the `id` of the entry as its name. `turn` says how the part is turned (in degrees, round x, y and z) and moved, from the way it prints to the way it is used. `print`, `scene` and `guide` can be left out. To see the page, run `python3 -m http.server` in the folder of the repository and open http://localhost:8000.
+6. Open a pull request with a photo of the printed part.
+7. If you publish it on Printables or elsewhere too, put "for Screwboard" into its name and add the tag `screwboard`. Then people find it.
 
 ## Licence
 

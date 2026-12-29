@@ -1,0 +1,183 @@
+{
+  "types": {
+    "plate": { "name": "Plate", "colour": "#9fa4a7" },
+    "screw": { "name": "Screw", "colour": "#efd006" },
+    "standoff": { "name": "Standoff", "colour": "#9272c1" },
+    "board": { "name": "Holds a board", "colour": "#fe6e31", "build": true },
+    "servo": { "name": "Servo and camera", "colour": "#e6eaed", "build": true },
+    "motor": { "name": "Holds a motor", "colour": "#0682ac", "build": true }
+  },
+  "groups": [
+    { "name": "Base", "types": ["plate", "screw", "standoff"] },
+    { "name": "Boards", "types": ["board"] },
+    { "name": "Servo and camera", "types": ["servo"] },
+    { "name": "Motors", "types": ["motor"] }
+  ],
+  "parts": [
+    {
+      "id": "starter-set", "name": "Starter set", "type": "board",
+      "line": "Start here: all you need to hold one board",
+      "text": "Plate S, four standoffs as feet, a corner piece, two wedges and eight screws in one print file. Holds a board up to 65 × 33 mm, here an ESP32 with its pins on top.",
+      "facts": { "Weight": "37 g", "Plate": "S, 88 × 56 mm" },
+      "print": "starter-set", "scene": "starter-set", "guide": "corner-piece-and-wedges",
+      "words": "start begin first kit esp32 devkit relay module"
+    },
+    {
+      "id": "plate", "name": "Plate", "type": "plate",
+      "line": "The base, with a thread in every hole",
+      "text": "6 mm thick, with a hole every 8 mm. The long side of one size is as long as the short side of the next. Shown here with plain holes, the print files have the threads.",
+      "guide": "the-screw", "scad": "plate.scad", "scene": "overview", "turn": [180, 0, 0, 0, 0, 0],
+      "words": "base board baseplate grid",
+      "variants": [
+        { "name": "S", "print": "plate-S", "stl": "plate-S", "model": "web/models/plate-S.stl",
+          "facts": { "Size": "88 × 56 mm", "Holes": "10 × 6", "Weight": "17 g", "Boards": "up to 65 × 33 mm with corner and wedges" } },
+        { "name": "M", "print": "plate-M", "model": "web/models/plate-M.stl",
+          "facts": { "Size": "136 × 88 mm", "Holes": "16 × 10", "Weight": "42 g", "Boards": "up to 113 × 65 mm with corner and wedges" } },
+        { "name": "L", "print": "plate-L", "model": "web/models/plate-L.stl",
+          "facts": { "Size": "216 × 136 mm", "Holes": "26 × 16", "Weight": "102 g", "Boards": "up to 193 × 113 mm with corner and wedges" } }
+      ]
+    },
+    {
+      "id": "screw", "name": "Screw", "type": "screw",
+      "line": "One size for everything, printed too",
+      "text": "Turn it in with two fingers, then do the last bit with a Phillips screwdriver (PH2). Turned through a part once, it hangs in it and can't get lost.",
+      "facts": { "Head": "9 mm wide, 7 mm tall", "Weight": "0.8 g" },
+      "print": "screws-and-standoffs", "stl": "screw", "scad": "screw.scad", "scene": "starter-set", "guide": "the-screw",
+      "turn": [180, 0, 0, 0, 0, 7], "words": "bolt thread fastener ph2 phillips"
+    },
+    {
+      "id": "standoff", "name": "Standoff", "type": "standoff",
+      "line": "A foot, or a pillar for a second plate",
+      "text": "Turned in from below it is a foot. From above it carries the next plate, with a screw in its top. Two on each other give 40 mm of room.",
+      "facts": { "Height": "20 mm", "Weight": "2.5 g" },
+      "print": "screws-and-standoffs", "stl": "standoff", "scad": "standoff.scad", "scene": "levels", "guide": "feet-and-levels",
+      "turn": [180, 0, 0, 0, 0, 20], "words": "foot feet leg pillar spacer level double decker tower"
+    },
+    {
+      "id": "standoff-long", "name": "Long standoff", "type": "standoff",
+      "line": "Goes through a plate, for three levels and more",
+      "text": "Turn it through a plate into the standoff below. It holds that plate, and the next level stands on it.",
+      "facts": { "Height": "20 mm, and 12 mm of thread", "Weight": "2.6 g" },
+      "print": "screws-and-standoffs", "stl": "standoff-long", "scad": "standoff.scad", "scene": "levels", "guide": "feet-and-levels",
+      "turn": [180, 0, 0, 0, 0, 20], "words": "foot feet pillar spacer level tower"
+    },
+    {
+      "id": "corner", "name": "Corner piece", "type": "board",
+      "line": "Holds one corner of nearly any board",
+      "text": "Together with two wedges it holds boards with or without holes. Put it beside the USB socket: then it takes the pull of the cable.",
+      "facts": { "Size": "14 × 13 mm", "Weight": "0.6 g", "Screws": "1", "Boards": "1.0 to 1.7 mm thick, 3 mm of room below" },
+      "print": "starter-set", "stl": "corner", "scad": "corner.scad", "scene": "starter-set", "guide": "corner-piece-and-wedges",
+      "turn": [0, 0, 135, 0, 0, 0], "words": "esp32 devkit relay module sensor arduino uno pcb clamp holder any"
+    },
+    {
+      "id": "wedge", "name": "Wedge", "type": "board",
+      "line": "Presses on a board's edge, fits every width",
+      "text": "Push it along the edge: it comes up to 8 mm closer, presses, and stays when you tighten the screw. Loosen the screw by one turn and the board comes out.",
+      "facts": { "Size": "30 × 17 mm", "Weight": "1.9 g", "Screws": "1", "Boards": "1.0 to 1.7 mm thick, 3 mm of room below" },
+      "print": "starter-set", "stl": "wedge", "scad": "wedge.scad", "scene": "starter-set", "guide": "corner-piece-and-wedges",
+      "turn": [0, 0, 180, 0, 0, 0], "words": "esp32 devkit relay module sensor arduino uno pcb clamp holder any"
+    },
+    {
+      "id": "tray-pi-3-4-5", "name": "Tray for Raspberry Pi 3, 4 and 5", "type": "board",
+      "line": "Two screws hold tray and board",
+      "text": "Pegs in the board's own holes stop it from sliding, the screw heads hold it down. Sockets, pins and the card slot stay free, and there is room for the cooler of the Pi 5.",
+      "facts": { "Size": "74 × 66 mm", "Weight": "3.9 g", "Screws": "2, or 3 if you often pull at the pins", "Plate": "M or larger" },
+      "print": "raspberry-pi-tray", "stl": "tray-pi-3-4-5", "scad": "tray.scad", "scene": "tray-pi", "guide": "trays",
+      "turn": [0, 0, 180, 0, 0, 0], "words": "rpi pi3 pi4 pi5 3b 3b+ 4b raspberrypi holder mount case"
+    },
+    {
+      "id": "tray-pi-zero", "name": "Tray for Raspberry Pi Zero", "type": "board",
+      "line": "Two screws hold tray and board",
+      "text": "For a Pi Zero that you use often. The front edge goes under the hook, the board lies on two pegs, and the heads of the screws hold it down.",
+      "facts": { "Size": "74 × 42 mm", "Weight": "3.2 g", "Screws": "2", "Plate": "S or larger" },
+      "print": "raspberry-pi-zero-tray", "stl": "tray-pi-zero", "scad": "tray.scad", "scene": "tray-pi-zero", "guide": "trays",
+      "turn": [0, 0, 180, 0, 0, 0], "words": "rpi pi0 pizero zero w 2w raspberrypi holder mount case"
+    },
+    {
+      "id": "tray-arduino-uno", "name": "Tray for Arduino Uno", "type": "board",
+      "line": "For Uno R3 and R4, shields fit too",
+      "text": "Pegs in the board's own holes stop it from sliding, the screw heads hold it down. All sockets and pins stay free.",
+      "facts": { "Size": "78 × 66 mm", "Weight": "4.3 g", "Screws": "2", "Plate": "M or larger" },
+      "print": "arduino-uno-tray", "stl": "tray-arduino-uno", "scad": "tray.scad", "scene": "tray-uno", "guide": "trays",
+      "turn": [0, 0, 180, 0, 0, 0], "words": "r3 r4 minima wifi shield holder mount case"
+    },
+    {
+      "id": "tray-arduino-mega", "name": "Tray for Arduino Mega", "type": "board",
+      "line": "For the Mega 2560, shields fit too",
+      "text": "Pegs in the board's own holes stop it from sliding, the screw heads hold it down. All sockets and pins stay free.",
+      "facts": { "Size": "111 × 66 mm", "Weight": "5.2 g", "Screws": "2", "Plate": "M or larger" },
+      "print": "arduino-mega-tray", "stl": "tray-arduino-mega", "scad": "tray.scad", "scene": "tray-mega", "guide": "trays",
+      "turn": [0, 0, 180, 0, 0, 0], "words": "2560 r3 shield holder mount case"
+    },
+    {
+      "id": "bar", "name": "Bar", "type": "board",
+      "line": "A fixed edge for a board on each side",
+      "text": "Use it between two boards, or instead of the corner piece for a long board. Two bars also join two plates side by side.",
+      "facts": { "Size": "29 × 13 mm", "Weight": "1.6 g", "Screws": "2" },
+      "print": "bars", "stl": "bar", "scad": "bar.scad", "scene": "two-plates", "guide": "bars",
+      "words": "join connect link plates rail two boards long"
+    },
+    {
+      "id": "sticky-foot", "name": "Sticky foot", "type": "board",
+      "line": "Two of them hold a breadboard",
+      "text": "They stick to the pad below the breadboard, and two screws hold them. This is also the way for boards with long pins below, like Nano, Pico and D1 mini: put them into the breadboard.",
+      "facts": { "Size": "44 × 23 mm", "Weight": "1.7 g", "Screws": "1 each", "Plate": "S for 170 points, M for 400, L for 830" },
+      "print": "breadboard-feet", "stl": "sticky-foot", "scad": "sticky-foot.scad", "scene": "breadboard", "guide": "breadboards",
+      "turn": [0, 0, -90, 0, 0, 0], "words": "breadboard mini half full 170 400 830 nano pico esp32 d1 mini esp8266 pins below tape"
+    },
+    {
+      "id": "servo-stand", "name": "Servo stand", "type": "servo",
+      "line": "For a 9 g servo, its shaft pointing up",
+      "text": "Two screws hold the stand, two more press on the ears of the servo. The cable leaves through a tunnel.",
+      "facts": { "Size": "34 × 42 mm, 21 mm high", "Weight": "6.3 g", "Screws": "4", "Servo": "SG90 or MG90" },
+      "print": "servo-stand-and-gimbal", "stl": "servo-stand", "scad": "servo-stand.scad", "scene": "servo", "guide": "servo-stand-and-gimbal",
+      "words": "sg90 mg90 mg90s micro servo mount pan"
+    },
+    {
+      "id": "gimbal", "name": "Camera gimbal", "type": "servo",
+      "line": "Turns and tilts a Raspberry Pi AI Camera",
+      "text": "The U sits on the servo in the servo stand, and the second servo tilts the camera holder.",
+      "facts": { "Weight": "13.7 g, without servos", "Also needed": "servo stand, two 9 g servos (SG90 or MG90)" },
+      "print": "servo-stand-and-gimbal", "scene": "gimbal", "guide": "servo-stand-and-gimbal",
+      "words": "pan tilt turret camera ai imx500 sg90 mg90 servo raspberry pi",
+      "variants": [
+        { "name": "U", "stl": "gimbal-u", "scad": "gimbal/u.scad", "turn": [-90, 0, 0, 0, -5, 0] },
+        { "name": "Camera holder", "stl": "gimbal-camera-holder", "scad": "gimbal/camera-holder.scad", "turn": [90, 0, 0, 0, 17.8, 0] },
+        { "name": "Short screw", "stl": "gimbal-short-screw", "scad": "gimbal/short-screw.scad", "turn": [180, 0, 0, 0, 0, 2.4] }
+      ]
+    },
+    {
+      "id": "motor-clamp", "name": "Motor clamp", "type": "motor",
+      "line": "Presses a motor on the plate, no metal screws",
+      "text": "Put it over the motor and turn in the two screws, a little on each side in turn. It is slightly lower than the motor, so it really presses.",
+      "facts": { "Metal screws": "none" },
+      "scad": "motor-clamp.scad", "guide": "motors", "words": "gearmotor gear motor dc bracket mount wheel robot pololu",
+      "variants": [
+        { "name": "Micro", "stl": "motor-clamp-micro", "print": "motor-micro", "scene": "motor-clamp-micro", "turn": [90, 0, 180, 0, -7.9, 0], "words": "n20 micro metal gearmotor",
+          "facts": { "Motor": "micro metal gearmotor (N20)", "Weight": "2.6 g", "Screws": "2, 24 mm apart" } },
+        { "name": "25 mm", "stl": "motor-clamp-25mm", "print": "motor-25mm", "scene": "motor-clamp-25mm", "turn": [90, 0, 180, 0, -7.9, 0], "words": "25mm 25d",
+          "facts": { "Motor": "25 mm metal gearmotor", "Weight": "6.5 g", "Screws": "2, 40 mm apart" } },
+        { "name": "37 mm", "stl": "motor-clamp-37mm", "print": "motor-37mm", "scene": "motor-clamp-37mm", "turn": [90, 0, 180, 0, -7.9, 0], "words": "37mm 37d",
+          "facts": { "Motor": "37 mm metal gearmotor", "Weight": "10.9 g", "Screws": "2, 56 mm apart" } },
+        { "name": "Yellow TT", "stl": "motor-clamp-yellow-tt", "print": "motor-yellow-tt", "scene": "motor-clamp-yellow-tt", "turn": [90, 0, 180, 0, 4.6, 0], "words": "tt yellow plastic",
+          "facts": { "Motor": "yellow TT motor", "Weight": "7.6 g", "Screws": "2, 16 mm apart" } }
+      ]
+    },
+    {
+      "id": "motor-bracket", "name": "Motor bracket", "type": "motor",
+      "line": "Holds a motor by its own metal screws",
+      "text": "First screw the motor to the bracket, then the bracket to the plate. It sits in the same holes as the clamp for this motor.",
+      "scad": "motor-bracket.scad", "guide": "motors", "words": "gearmotor gear motor dc mount wheel robot pololu",
+      "variants": [
+        { "name": "Micro", "stl": "motor-bracket-micro", "print": "motor-micro", "scene": "motor-bracket-micro", "turn": [90, 0, 180, 0, -7.9, 0], "words": "n20 micro metal gearmotor",
+          "facts": { "Motor": "micro metal gearmotor (N20)", "Weight": "1.9 g", "Screws": "2, 24 mm apart", "Metal screws": "2 × M1.6 × 4" } },
+        { "name": "25 mm", "stl": "motor-bracket-25mm", "print": "motor-25mm", "scene": "motor-bracket-25mm", "turn": [90, 0, 180, 0, -7.9, 0], "words": "25mm 25d",
+          "facts": { "Motor": "25 mm metal gearmotor", "Weight": "4.6 g", "Screws": "2, 40 mm apart", "Metal screws": "2 × M3 × 6" } },
+        { "name": "37 mm", "stl": "motor-bracket-37mm", "print": "motor-37mm", "scene": "motor-bracket-37mm", "turn": [90, 0, 180, 0, -7.9, 0], "words": "37mm 37d",
+          "facts": { "Motor": "37 mm metal gearmotor", "Weight": "7.1 g", "Screws": "2, 56 mm apart", "Metal screws": "4 × M3 × 6" } },
+        { "name": "Yellow TT", "stl": "motor-bracket-yellow-tt", "print": "motor-yellow-tt", "scene": "motor-bracket-yellow-tt", "turn": [90, 0, 180, 0, 7.4, 0], "words": "tt yellow plastic",
+          "facts": { "Motor": "yellow TT motor", "Weight": "4.4 g", "Screws": "2, 16 mm apart", "Metal screws": "2 × M3 × 25 or 30, into the plastic" } }
+      ]
+    }
+  ]
+}

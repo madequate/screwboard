@@ -7,6 +7,8 @@
 
 <p align="center"><b>Breadboard for the wires. Screwboard for everything else.</b></p>
 
+<p align="center"><a href="https://madequate.github.io/screwboard/"><b>Find your board and turn every part in 3D</b></a></p>
+
 A 3D-printed base for Arduino, Raspberry Pi and ESP32 projects: one plate with a thread in every hole, one printed screw, and parts that screw on. No hardware to buy, and nothing slides around when you plug in a cable.
 
 ![A Raspberry Pi Zero, a camera gimbal and a motor on plate M](docs/images/overview.jpg)
@@ -24,7 +26,7 @@ A 3D-printed base for Arduino, Raspberry Pi and ESP32 projects: one plate with a
 2. Screw the feet into the plate from below.
 3. Put your board on the plate as in the picture: the corner piece at one corner, a wedge on each of the two opposite sides.
 
-[**Using it**](docs/using-it.md) shows every step, and which holes to take for common boards. Plate S takes boards up to 65 × 33 mm, plate M up to 113 × 65 mm. An Arduino Uno needs plate M.
+[**Using it**](docs/using-it.md) shows every step, and which holes to take for common boards. Plate S takes boards up to 65 × 33 mm, plate M up to 113 × 65 mm. An Arduino Uno needs plate M. The ESP32 in the picture has its pins on top. A board with long pins on its underside, like most Arduino Nanos, goes into a [breadboard](docs/using-it.md#breadboards) for now.
 
 ![An ESP32 board held by a corner piece and two wedges](docs/images/esp32.jpg)
 
@@ -36,13 +38,13 @@ In the pictures every type of part has its own colour: plates grey, screws yello
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Part | Files |
 |:-:|---|---|
-| <img src="docs/images/parts/plates.jpg" width="160" alt=""> | **Plates S, M, L**<br>6 mm thick. The long side of one is as long as the short side of the next.<br>88 × 56, 136 × 88, 216 × 136 mm. 17, 42, 102 g | 3MF: [S](3mf/plate-S.3mf), [M](3mf/plate-M.3mf), [L](3mf/plate-L.3mf)<br>[STL](stl/plate-S.stl) (only S, the others are too big)<br>[SCAD](scad/plate.scad) |
+| <img src="docs/images/parts/plate.jpg" width="160" alt=""> | **Plates S, M, L**<br>6 mm thick. The long side of one is as long as the short side of the next.<br>88 × 56, 136 × 88, 216 × 136 mm. 17, 42, 102 g | 3MF: [S](3mf/plate-S.3mf), [M](3mf/plate-M.3mf), [L](3mf/plate-L.3mf)<br>[STL](stl/plate-S.stl) (only S, the others are too big)<br>[SCAD](scad/plate.scad) |
 | <img src="docs/images/parts/screw.jpg" width="160" alt=""> | **Screw**<br>Holds everything. Head 9 mm wide, 7 mm tall. 0.8 g | [3MF](3mf/screws-and-standoffs.3mf)<br>[STL](stl/screw.stl)<br>[SCAD](scad/screw.scad) |
 | <img src="docs/images/parts/standoff.jpg" width="160" alt=""> | **Standoff**<br>A foot from below, or a pillar for a second plate. 20 mm high, two on each other give 40. 2.5 g | [3MF](3mf/screws-and-standoffs.3mf)<br>[STL](stl/standoff.stl)<br>[SCAD](scad/standoff.scad) |
 | <img src="docs/images/parts/standoff-long.jpg" width="160" alt=""> | **Long standoff**<br>Goes through a plate into the standoff below. For three levels and more. 2.6 g | [3MF](3mf/screws-and-standoffs.3mf)<br>[STL](stl/standoff-long.stl)<br>[SCAD](scad/standoff.scad) |
 | <img src="docs/images/parts/corner.jpg" width="160" alt=""> | **Corner piece**<br>Holds one corner of any board. 14 × 13 mm, 0.6 g | [3MF](3mf/starter-set.3mf)<br>[STL](stl/corner.stl)<br>[SCAD](scad/corner.scad) |
 | <img src="docs/images/parts/wedge.jpg" width="160" alt=""> | **Wedge**<br>Push it along the board's edge: it comes up to 8 mm closer, presses, and stays. So it fits every width. 30 × 17 mm, 1.9 g | [3MF](3mf/starter-set.3mf)<br>[STL](stl/wedge.stl)<br>[SCAD](scad/wedge.scad) |
-| <img src="docs/images/parts/tray-pi-zero.jpg" width="160" alt=""> | **Tray for the Raspberry Pi Zero**<br>For a board you use often. Two screws hold the tray and the board. 74 × 42 mm, 3.2 g | [3MF](3mf/raspberry-pi-zero-tray.3mf)<br>[STL](stl/tray-pi-zero.stl)<br>[SCAD](scad/tray.scad) |
+| <img src="docs/images/parts/tray-pi-3-4-5.jpg" width="160" alt=""> | **Trays** for Raspberry Pi 3, 4 and 5, Raspberry Pi Zero, Arduino Uno and Mega<br>For a board you use often. Two screws hold the tray and the board. 3.2 to 5.2 g | 3MF: [Pi 3, 4, 5](3mf/raspberry-pi-tray.3mf), [Pi Zero](3mf/raspberry-pi-zero-tray.3mf), [Uno](3mf/arduino-uno-tray.3mf), [Mega](3mf/arduino-mega-tray.3mf)<br>STL: [Pi 3, 4, 5](stl/tray-pi-3-4-5.stl), [Pi Zero](stl/tray-pi-zero.stl), [Uno](stl/tray-arduino-uno.stl), [Mega](stl/tray-arduino-mega.stl)<br>[SCAD](scad/tray.scad) |
 | <img src="docs/images/parts/bar.jpg" width="160" alt=""> | **Bar**<br>A fixed edge with a groove all round, for a board on each side. Two of them also join two plates. 29 × 13 mm, 1.6 g | [3MF](3mf/bars.3mf)<br>[STL](stl/bar.stl)<br>[SCAD](scad/bar.scad) |
 | <img src="docs/images/parts/sticky-foot.jpg" width="160" alt=""> | **Sticky foot**<br>Two of them stick to the pad below a breadboard. With double-sided tape also for other flat things. 44 × 23 mm, 1.7 g | [3MF](3mf/breadboard-feet.3mf)<br>[STL](stl/sticky-foot.stl)<br>[SCAD](scad/sticky-foot.scad) |
 | <img src="docs/images/parts/servo-stand.jpg" width="160" alt=""> | **Servo stand**<br>For a 9 g servo (SG90, MG90), its shaft pointing up. 34 × 42 mm, 21 mm high, 6.3 g | [3MF](3mf/servo-stand-and-gimbal.3mf)<br>[STL](stl/servo-stand.stl)<br>[SCAD](scad/servo-stand.scad) |
@@ -83,14 +85,14 @@ difference() {
 ```
 
 - [`scad/template.scad`](scad/template.scad) is a good file to start from.
-- [`scad/tray.scad`](scad/tray.scad) makes a tray for another board from one row of numbers.
+- [`scad/tray.scad`](scad/tray.scad) makes a tray for another board from a list of numbers.
 - [`scad/example.scad`](scad/example.scad) puts parts on a plate, to see if there is room for the screws.
 - [`docs/design-rules.md`](docs/design-rules.md) has all the sizes and the reasons behind them.
 - `python3 scad/export.py` writes the STL files.
 
 ## Contribute
 
-New parts, fixes and photos of your builds are welcome. Trays for more boards are needed most: Arduino Uno and Nano, Raspberry Pi 4, 5 and Pico, ESP32, D1 mini. [CONTRIBUTING.md](CONTRIBUTING.md) has the wish list and the few rules.
+New parts, fixes and photos of your builds are welcome. Holders for more boards are needed most: Arduino Nano, Raspberry Pi Pico, ESP32, D1 mini. [CONTRIBUTING.md](CONTRIBUTING.md) has the wish list and the few rules.
 
 ## Licence
 

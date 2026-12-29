@@ -1,6 +1,6 @@
 # Using Screwboard
 
-[The screw](#the-screw) · [Corner piece and wedges](#corner-piece-and-wedges) · [Tray](#tray-for-the-raspberry-pi-zero) · [Bars](#bars) · [Breadboards](#breadboards) · [Feet and levels](#feet-and-levels) · [Servo and gimbal](#servo-stand-and-gimbal) · [Motors](#motors) · [Two plates](#two-plates-side-by-side)
+[The screw](#the-screw) · [Corner piece and wedges](#corner-piece-and-wedges) · [Trays](#trays) · [Bars](#bars) · [Breadboards](#breadboards) · [Feet and levels](#feet-and-levels) · [Servo and gimbal](#servo-stand-and-gimbal) · [Motors](#motors) · [Two plates](#two-plates-side-by-side)
 
 Holes are named by row and hole: rows from the front, holes from the left, both from 1. The small dots in the plate mark every fifth one.
 
@@ -32,21 +32,41 @@ The edge must be free for about 26 mm where the wedge presses, 2 mm wide on both
 
 | Board | Plate | Corner piece | Wedges |
 |---|:-:|---|---|
-| ESP32 DevKit V1 with 30 pins, USB on the left | S | row 1, hole 1 | row 6, hole 4 and row 3, hole 9 |
+| ESP32 DevKit V1 with 30 pins on its upper side, USB on the left | S | row 1, hole 1 | row 6, hole 4 and row 3, hole 9 |
 | Relay board, 50 × 26 mm | S | row 1, hole 1 | row 6, hole 5 and row 3, hole 9 |
-| Arduino Uno, USB on the left | M | row 9, hole 1 | row 1, hole 4 and row 6, hole 11 |
+| Arduino Uno, USB on the left | M | row 9, hole 1 | row 1, hole 4 and row 5, hole 11 |
 
 ![An Arduino Uno on plate M](images/arduino-uno.jpg)
 
-## Tray for the Raspberry Pi Zero
+## Trays
 
-![Tray, board and screws one above the other](images/tray-apart.jpg)
+A tray is made for one board. Two screws hold the tray and the board, and you don't have to look for the right holes.
 
-1. Put the tray on the plate. Its two holes are 8 and 4 holes apart, so it also fits turned by 90 degrees.
-2. Tip the front edge of the board under the hook and lay the board on the two pegs.
+| Tray | Smallest plate | From screw to screw |
+|---|:-:|---|
+| Raspberry Pi 3B, 3B+, 4B and 5 | M | 8 and 7 holes |
+| Raspberry Pi Zero, Zero W and Zero 2 W | S | 8 and 4 holes |
+| Arduino Uno R3 and R4 | M | 7 and 7 holes |
+| Arduino Mega 2560 | M | 11 and 7 holes |
+
+![A Raspberry Pi 5 in its tray on plate M](images/tray-raspberry-pi.jpg)
+
+1. Put the tray on the plate. It also fits turned by 90 degrees.
+2. Lay the board on it, two of its holes on the two pegs. At the Pi Zero, first tip the front edge under the hook.
 3. Turn in the two screws. Their heads reach over the edge of the board and hold the tray and the board.
 
-**To take the board out,** remove one screw, open the other by one turn, and tip the board out.
+**To take the board out,** remove one screw and open the other by two turns. Lift the free corner off its peg, and slide the board out from under the other head.
+
+| Arduino Uno | Arduino Mega |
+|:-:|:-:|
+| ![An Arduino Uno in its tray](images/tray-arduino-uno.jpg) | ![An Arduino Mega in its tray](images/tray-arduino-mega.jpg) |
+
+- **Raspberry Pi 3, 4 and 5:** the tray has a third hole, beside pin 1. If you often pull at the wires, put a screw there too.
+- **Shields, HATs and the Active Cooler of the Pi 5** fit, with the screws in place. Leave out a HAT's own standoffs: the tray uses those holes.
+
+The Pi Zero, taken apart, and in both directions:
+
+![Tray, board and screws one above the other](images/tray-apart.jpg)
 
 ![The tray fits in both directions](images/tray-two-ways.jpg)
 

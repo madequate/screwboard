@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Screwboard: printed parts for Arduino, Raspberry Pi and ESP32 projects</title>
+<meta name="description" content="A 3D-printed base for your projects: one plate, one printed screw, and holders for boards, servos and motors. Find a part, turn it in 3D, print it.">
+<meta property="og:title" content="Screwboard">
+<meta property="og:description" content="Breadboard for the wires. Screwboard for everything else.">
+<meta property="og:image" content="https://madequate.github.io/screwboard/docs/images/overview.jpg">
+<link rel="icon" href="web/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="web/icon.png">
+<link rel="stylesheet" href="web/style.css">
+</head>
+<body>
+
+<main>
+  <header>
+    <h1><svg viewBox="0 0 1403 189" role="img" aria-label="Screwboard"><use href="web/logo.svg#logo"></use></svg></h1>
+    <nav>
+      <a href="https://github.com/madequate/screwboard/blob/main/docs/using-it.md">Guide</a>
+      <a href="https://github.com/madequate/screwboard">GitHub</a>
+      <a href="https://www.printables.com/@madequate">Printables</a>
+    </nav>
+    <p class="lead"><span>Breadboard for the wires.</span> <span>Screwboard for everything else.</span></p>
+    <p>One plate with a thread in every hole, one printed screw, and parts that hold your boards, servos and motors. No hardware to buy.</p>
+  </header>
+
+  <form id="find" role="search">
+    <input type="search" id="search" placeholder="Your board, motor or part" aria-label="Search the parts" autocomplete="off" enterkeyhint="search">
+  </form>
+  <div id="groups" role="group" aria-label="Show only"></div>
+  <p id="count" role="status"></p>
+  <div id="list"></div>
+  <p id="nothing" hidden>No part for that yet. <a href="https://github.com/madequate/screwboard/issues/new/choose">Ask for it</a>,
+    or <a href="https://github.com/madequate/screwboard/blob/main/CONTRIBUTING.md">add it yourself</a>. A corner piece and two wedges hold nearly every flat board.</p>
+  <noscript><p>The list needs JavaScript. All parts are also in the <a href="https://github.com/madequate/screwboard#parts">table on GitHub</a>.</p></noscript>
+
+  <footer>
+    <p><b>Early version.</b> Not every part has been printed and used yet, and the pictures are renders of the print files, not photos. If something doesn't fit, please <a href="https://github.com/madequate/screwboard/issues">open an issue</a>.</p>
+    <p><b>Licence:</b> <a href="https://github.com/madequate/screwboard/blob/main/LICENSE">CC BY-NC-SA 4.0</a>. Print it, use it, change it, share your changes, and name madequate. Don't sell it: not the files, not prints of them.</p>
+    <p><b>Something missing?</b> New parts are welcome, <a href="https://github.com/madequate/screwboard/blob/main/CONTRIBUTING.md">here is how</a>.</p>
+  </footer>
+</main>
+
+<aside id="stage" aria-label="The chosen part">
+  <div id="view">
+    <img id="photo" alt="">
+    <canvas id="model" tabindex="0" role="img" aria-label="3D model. The arrow keys turn it, plus and minus zoom."></canvas>
+    <p id="wait" role="status"></p>
+    <div id="both" role="group" aria-label="Show">
+      <button type="button" id="alone">Part</button>
+      <button type="button" id="build">In use</button>
+    </div>
+    <p id="hint"><span class="mouse">Drag to turn, scroll to zoom</span><span class="touch">Drag to turn, pinch to zoom</span></p>
+    <button type="button" id="reset" aria-label="Back to the first view" title="Back to the first view">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12a7 7 0 1 0 2.2-5.1M7.5 3v4.3h4.3"/></svg>
+    </button>
+    <button type="button" id="close" aria-label="Back to the list">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <div id="details">
+    <p id="type"></p>
+    <h2 id="name"></h2>
+    <p id="text"></p>
+    <div id="variants" role="group" aria-label="Size or version"></div>
+    <dl id="facts"></dl>
+    <p id="files"></p>
+    <p><a id="guide">How to use it</a></p>
+  </div>
+</aside>
+
+<script type="module" src="web/catalogue.js"></script>
+</body>
+</html>

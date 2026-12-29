@@ -46,6 +46,7 @@ h1 svg { display: block; width: min(100%, 330px); aspect-ratio: 1403 / 189; }
 nav { display: flex; gap: 20px; }
 .lead { margin-top: 12px; font-size: clamp(17px, 5.3vw, 30px); font-weight: 800; line-height: 1.17; letter-spacing: -.01em; }
 .lead span { display: block; }
+.version { display: inline-block; padding: 3px 10px; border-radius: 6px; background: var(--yellow); color: #1b1b1a; font-weight: 600; white-space: nowrap; }
 
 #search {
   width: 100%;

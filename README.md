@@ -9,6 +9,9 @@
 
 <p align="center"><a href="https://madequate.github.io/screwboard/"><b>Look up your board and spin the parts around in 3D</b></a></p>
 
+> [!IMPORTANT]
+> **Version 0.1, still being tested.** Most parts have only been tested on a screen, where gravity is optional, and the pictures are renders of the print files, not photos. Until [1.0](#versions) the sizes can still change, and then today's screw may not fit next month's plate. Print only what you need, and if something doesn't fit, [tell me](https://github.com/madequate/screwboard/issues).
+
 All I wanted was a small camera gimbal with a Raspberry Pi. But everything slid off everything, there were cables everywhere, and at some point it looked easier to invent a plate than to keep holding the Pi down with my elbow.
 
 This is the plate. It's 3D-printed, it has a thread in every hole, and it's for Arduino, Raspberry Pi and ESP32 projects, or for whatever else keeps falling off your desk. You screw it all down and it stays there, even when somebody needs the table for dinner. The screws are printed too. If one rolls under the fridge, let it live there and print another.
@@ -21,8 +24,6 @@ This is the plate. It's 3D-printed, it has a thread in every hole, and it's for 
 - The holes are 8 mm apart and all have the same thread, in the plates, in the parts and in the standoffs. If something doesn't line up, count again. If it still doesn't, it's my fault.
 - Boards are held by their edges or by their own holes, so you can still get at the sockets and pins. A board you can't plug anything into is a coaster.
 - Both sides work, so motors and cables can go below. If the top is full, add a floor.
-
-> **Fair warning:** this is an early version. Most parts have only been tested on a screen, where gravity is optional, and the pictures are renders of the print files, not photos. If something doesn't fit, [tell me](https://github.com/madequate/screwboard/issues).
 
 ## Start here
 
@@ -119,6 +120,12 @@ The `3mf` files were made with PrusaSlicer for a Prusa CORE One with a 0.4 mm no
 - Your slicer may offer supports for the cross in the screw and for the standoffs. It means well. Say no.
 - The TT motor bracket stands on a small foot. Give it a brim of 3 mm.
 - Hinges and tilting feet come off the bed in one piece, and stiff. Turn them firmly once, then they move.
+
+## Versions
+
+- **0.1**, December 2026: the first one, so nothing has changed yet. Enjoy it while it lasts.
+
+1.0 comes when every part up there has been printed and has done some real work. Until then the number goes up a little whenever a part changes, and this is where I'll write which part it was, and whether your old screws still fit.
 
 ## Make your own part
 

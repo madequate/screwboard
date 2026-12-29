@@ -1,0 +1,60 @@
+# Design rules
+
+These numbers make all Screwboard parts fit together. In the sources they are in [`scad/lib/system.scad`](../scad/lib/system.scad) and [`scad/lib/board-groove.scad`](../scad/lib/board-groove.scad). Please use them from there, don't type them again. All sizes are in millimetres.
+
+![Cut through a part, its screw, the plate and a board](images/rules.svg)
+
+## Every part
+
+| | |
+|---|---|
+| Height where the screw goes through | 6.0, `FOOT_H` |
+| Hole | `screw_hole()`, the same thread as in the plate |
+| Distance between two holes | 8, 16, 24 …, `GRID` |
+| Material round the hole | radius 4.7, `EYE_R` |
+| Room for the screw's head | radius 4.7 from 6.0 upwards, and nothing above it: a screwdriver has to get there |
+
+**Why does a part have a thread, when the screw should clamp it?** The screw has a thin neck. Turn it through the part once and the neck sits in the part: the screw hangs in it and turns freely. Its thread is only in the plate, so the head really presses. A longer or a shorter foot would break this, that's why every foot is 6.0 high.
+
+A plain hole (`PLAIN_HOLE_R`, 3.3) works too. Motor holders have it, because their holes lie on their side in the print.
+
+## The edge of a board
+
+- The board lies 3.2 above the plate (`BOARD_Z`). That is room for pins and solder joints.
+- The groove is 1.0 high, then its upper side rises at 45 degrees. Boards from 1.0 to 1.7 fit without play, and the slope presses them down.
+- A board thicker than 1.0 stops a little before the bottom of the groove. `board_gap(thickness)` is that distance: 0.6 for a board of 1.6.
+- The shelf reaches 1.7 under the board, the lip 1.2 over it. Many boards have solder joints and parts 1.5 to 3 mm from the edge, so don't reach further.
+
+`shelf()` and `board_groove(x0, x1)` draw both. [`corner.scad`](../scad/corner.scad) and [`wedge.scad`](../scad/wedge.scad) show how to use them.
+
+## A tray for another board
+
+A tray is the best way to hold a board you use often. [`tray.scad`](../scad/tray.scad) needs one entry for each board. Measure from the board's left front corner, seen from above:
+
+![The tray for the Raspberry Pi Zero from above](images/tray.svg)
+
+1. **Look at the board first,** the real one, from above and from below. Mark all sockets, plugs, card slots and pins. Everything below has to stay out of their way.
+2. **Screws:** at two opposite corners, 3.3 outside the edge. Their distance must be a multiple of 8 in both directions, so move them along the edges until it is. The heads reach 1.2 over the board and hold it down.
+3. **Pegs:** in two of the board's own holes, 0.2 to 0.3 thinner than the hole. They stop it from sliding. A board without holes needs walls instead.
+4. **Hooks:** 1.2 over the edge that has no screw nearby, where no socket is.
+5. **Blocks:** one under each corner, on places without solder joints.
+6. **Beams and braces** join everything. Use as few as you can.
+
+The board lies a little higher than the feet round the screws (0.2), so the heads press on the board and not only on the tray.
+
+## What makes a part good
+
+- **The screw holds it, or solid plastic does.** Not friction alone, and not a spring.
+- **Nothing turns or slides once the screw is tight.** A part with one screw needs something that stops it from turning: the board, or a second screw.
+- **Small, seen from above.** Space on the plate is what people run out of.
+- **Sockets, pins and buttons stay free,** and a board comes out by loosening one screw.
+- **No metal needed.** Metal screws only as a second choice, like the motor brackets.
+- **No feet under the plate.** Wheels and motors go there. Standoffs are the feet.
+
+## Printing
+
+- No supports. Undersides rise at 45 degrees or more, or they are short, straight bridges.
+- Force goes along the layers. A thin part that stands upright breaks between two layers.
+- Holes are round. Only a large, upright hole may need a pointed roof.
+- Parts that slide into each other: 0.2 to 0.3 of air on each side.
+- `on_bed()` makes the first layer a little smaller, so the edge doesn't stand out.

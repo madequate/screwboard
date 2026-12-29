@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+*.gcode
+*.bgcode
+
+# too big: the repository has these two as 3MF only
+stl/plate-M.stl
+stl/plate-L.stl

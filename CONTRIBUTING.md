@@ -1,0 +1,43 @@
+# Contributing
+
+Thank you for helping. There are three easy ways, and you don't need to draw anything for the first two.
+
+## Something doesn't fit?
+
+[Open an issue](https://github.com/madequate/screwboard/issues/new/choose). Useful are: the part, your printer, the material, a photo, and how much is missing or too much.
+
+## You use it?
+
+A photo of what you built helps everybody. Put it in an issue, or post it as a make on Printables.
+
+## You have a new part?
+
+### Wanted
+
+- **Trays** ([how to add one](docs/design-rules.md#a-tray-for-another-board)): Arduino Uno and Nano, Raspberry Pi 4, 5 and Pico, ESP32 boards, D1 mini
+- **Holders:** WAGO connectors, push buttons and switches, battery boxes and power banks
+- **Displays:** a stand that tilts
+- **Motors:** 20 mm gearmotor, NEMA 17 and 28BYJ-48 steppers, brushless motors, standard-size servo
+
+Something else is fine too. If it is a large part, open an issue first, then nobody works on the same thing twice.
+
+### Rules
+
+1. It follows the [design rules](docs/design-rules.md): 6 mm high at the screw, the common hole, holes 8, 16, 24 … mm apart.
+2. It prints without supports.
+3. It works with printed screws. If it also needs something from a shop, say so.
+4. You have printed and used it.
+5. You drew it yourself. No copies of other people's models, and no CAD files from a manufacturer.
+
+### Steps
+
+1. Fork the repository and copy [`scad/template.scad`](scad/template.scad) to a file with the name of your part, for example `scad/tray-d1-mini.scad`. For a tray only add an entry to [`scad/tray.scad`](scad/tray.scad).
+2. Write in the first lines what the part is for, how it prints, and your name if you like. Sizes go to the top of the file, with names that say what they are, and in millimetres.
+3. Add a line to `PARTS` in [`scad/export.py`](scad/export.py) and run `python3 scad/export.py your-part`. It needs OpenSCAD 2024 or newer.
+4. Add a row to the table in [README.md](README.md).
+5. Open a pull request with a photo of the printed part.
+6. If you publish it on Printables or elsewhere too, put "for Screwboard" into its name and add the tag `screwboard`. Then people find it.
+
+## Licence
+
+Everything here is under [CC BY-NC-SA 4.0](LICENSE), and so is what you add: others may use it and change it, with your name on it, but not sell it.

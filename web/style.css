@@ -46,7 +46,8 @@ h1 svg { display: block; width: min(100%, 330px); aspect-ratio: 1403 / 189; }
 nav { display: flex; gap: 20px; }
 .lead { margin-top: 12px; font-size: clamp(17px, 5.3vw, 30px); font-weight: 800; line-height: 1.17; letter-spacing: -.01em; }
 .lead span { display: block; }
-.version { display: inline-block; padding: 3px 10px; border-radius: 6px; background: var(--yellow); color: #1b1b1a; font-weight: 600; white-space: nowrap; }
+.version { display: inline-block; margin-right: 6px; padding: 3px 10px; border: 2px solid var(--yellow); border-radius: 6px; background: var(--yellow); color: #1b1b1a; font-weight: 600; white-space: nowrap; }
+.version + .version { background: none; color: inherit; }
 
 #search {
   width: 100%;
@@ -64,7 +65,7 @@ nav { display: flex; gap: 20px; }
 #search:focus { outline: 4px solid var(--yellow); outline-offset: 0; }
 
 #groups, #variants { display: flex; flex-wrap: wrap; gap: 8px; }
-#groups button, #variants button {
+#groups button, #variants > * {
   display: inline-flex;
   align-items: center;
   gap: 5px;
@@ -74,6 +75,7 @@ nav { display: flex; gap: 20px; }
   background: var(--field);
 }
 #groups button[aria-pressed=true], #variants button[aria-pressed=true] { background: var(--ink); color: var(--ground); }
+#variants a { border: 2px solid var(--field); background: none; }
 .dot { flex: none; display: inline-block; width: 11px; height: 11px; margin-right: 5px; border-radius: 50%; box-shadow: inset 0 0 0 1px #0003; }
 #count { margin: 18px 0 12px; color: var(--soft); }
 
@@ -116,6 +118,31 @@ footer { display: grid; gap: 12px; max-width: 68ch; margin-top: 48px; padding-to
 #type { color: var(--soft); font-size: 14.5px; }
 h2 { margin-top: -12px; font-size: clamp(26px, 2.6vw, 36px); font-weight: 800; line-height: 1.1; letter-spacing: -.01em; text-wrap: balance; }
 #text { max-width: 62ch; }
+/* the form of "Your own plate" */
+#maker { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px 24px; }
+#maker fieldset { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; border: 0; }
+#maker legend, #maker > label { color: var(--soft); font-size: 14.5px; }
+#maker legend { margin-bottom: 5px; padding: 0; }
+#maker fieldset label { display: grid; place-items: center; align-content: center; min-width: 46px; height: 44px; padding: 0 16px; border-radius: 22px; background: var(--field); line-height: 1.2; cursor: pointer; }
+#maker small { font-size: 12.5px; }
+#maker fieldset label:has(:checked) { background: var(--ink); color: var(--ground); }
+#maker fieldset label:has(:focus-visible) { outline: 3px solid var(--ink); outline-offset: 3px; }
+#maker fieldset input { position: absolute; opacity: 0; pointer-events: none; }
+#maker svg { width: 22px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linejoin: round; }
+#maker output { float: right; color: var(--ink); font-size: 16px; font-weight: 600; }
+#maker [type=range] { display: block; width: 100%; height: 34px; margin: 0; accent-color: var(--yellow); cursor: pointer; }
+#maker [type=text], #maker select { display: block; width: 100%; height: 46px; margin-top: 5px; padding: 0 14px; border: 0; border-radius: 12px; background: var(--field); color: var(--ink); font: inherit; font-size: 16px; }
+#maker ::placeholder { color: var(--soft); opacity: 1; }
+#maker .tick { display: flex; align-items: center; gap: 10px; min-height: 44px; color: var(--ink); font-size: 16px; }
+.tick input { width: 22px; height: 22px; margin: 0; accent-color: var(--yellow); }
+#maker .icons label { flex: 1 1 40px; min-width: 0; max-width: 52px; padding: 0; }
+.own #view { position: sticky; top: 0; z-index: 1; flex-basis: 300px; }      /* the plate stays in sight while somebody pulls a slider */
+.own #model { top: 40px; height: calc(100% - 40px); }     /* room for the numbers above it */
+.own #hint { display: none; }
+.own #wait { max-width: calc(100% - 92px); font-variant-numeric: tabular-nums; }
+#note:empty { display: none; }
+#settings { max-width: 62ch; color: var(--soft); font-size: 14.5px; }
+
 #facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px 20px; }
 dt { color: var(--soft); font-size: 14.5px; }
 dd { font-weight: 600; line-height: 1.35; }
@@ -133,6 +160,7 @@ dd { font-weight: 600; line-height: 1.35; }
 @media (max-width: 999px) {
   #stage { position: fixed; inset: 0; visibility: hidden; overflow-y: auto; }
   #view { flex: none; height: 56vh; height: 56dvh; }
+  .own #view { height: 38vh; height: 38dvh; }
   .open { overflow: hidden; }
   .open #stage { visibility: visible; }
   .open .ready #photo { visibility: hidden; }

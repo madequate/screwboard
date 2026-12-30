@@ -1,4 +1,4 @@
-// mesh.js : reads a binary STL file and prepares it for viewer.js
+// mesh.js : reads a binary STL file, or takes the triangles of plate.js, and prepares them for viewer.js
 
 const CREASE = Math.cos(33 * Math.PI / 180);     // flatter edges are shaded round, sharper ones get a thin line
 export const STRIDE = 20;                        // bytes for each corner: point 3 x float, normal 4 x int8, paint 4 x uint8
@@ -7,8 +7,8 @@ export const STRIDE = 20;                        // bytes for each corner: point
 //   points   x, y, z of the three corners of every triangle
 //   corners  the same with normals and colours, for the graphics card
 //   lines    pairs of points: the sharp edges
-export function readModel(buffer) {
-  const { points, paint } = readStl(buffer);
+export const readModel = buffer => prepare(readStl(buffer));
+export function prepare({ points, paint = [] }) {
   const count = points.length / 3, triangles = count / 3;
 
   // which way each triangle looks, and how big it is (0: too thin to tell)
@@ -76,6 +76,25 @@ export function readModel(buffer) {
       for (const k of [c, end]) lines.push(points[3 * k], points[3 * k + 1], points[3 * k + 2]);
   }
   return { points, corners, lines: new Float32Array(lines) };
+}
+
+// One model from a body and the same piece at many places [x, y]. It is only shown once: the viewer forgets it after that
+export function scatter(body, piece, places) {
+  const a = body.corners.byteLength, b = piece.corners.byteLength, corners = new Uint8Array(a + b * places.length), numbers = new Float32Array(corners.buffer);
+  const lines = new Float32Array(body.lines.length + piece.lines.length * places.length);
+  corners.set(new Uint8Array(body.corners));
+  lines.set(body.lines);
+  places.forEach(([x, y], n) => {
+    const start = a + b * n, line = body.lines.length + piece.lines.length * n;
+    corners.set(new Uint8Array(piece.corners), start);
+    for (let i = start / 4; i < (start + b) / 4; i += STRIDE / 4) { numbers[i] += x; numbers[i + 1] += y; }
+    for (let i = 0; i < piece.lines.length; i += 3) {
+      lines[line + i] = piece.lines[i] + x;
+      lines[line + i + 1] = piece.lines[i + 1] + y;
+      lines[line + i + 2] = piece.lines[i + 2];
+    }
+  });
+  return { points: body.points, corners: corners.buffer, lines, once: true };
 }
 
 // paint: two bytes for every triangle. The files in web/models use them for the triangle's colour

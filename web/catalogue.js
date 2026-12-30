@@ -157,25 +157,53 @@ async function show3D(items) {                         // items: as in scenes.js
 
 // ---------------------------------------------------------------- the stage
 
+// The form for a plate of your own comes when somebody opens it: most people take plate S and are happy
+let maker = null;
+async function openMaker() {
+  const mine = ++latest;
+  $("stage").classList.remove("ready");
+  $("files").replaceChildren();
+  try {
+    maker ??= (await import("./maker.js")).createMaker($("maker"), {
+      viewer, numbers: text => { $("wait").textContent = text; }, note: text => { $("note").textContent = text; },
+      files: list => $("files").replaceChildren(...list.map(([label, kind, act], i) => {
+        const button = make("button", { type: "button", className: i ? "button" : "button main" }, label, make("small", {}, kind));
+        button.onclick = () => act(button);
+        return button;
+      }))
+    });
+  } catch (error) {
+    console.error(error);
+    if (mine === latest) $("wait").textContent = "The form didn't load. Reload the page, or blame the Wi-Fi.";
+    return;
+  }
+  if (mine !== latest) return;                         // meanwhile somebody opened another part
+  maker.open(location.hash.split("?")[1] ?? "");
+  $("stage").classList.toggle("ready", Boolean(viewer));
+}
+
 let now = null, choice = null;                         // the version on the stage, and what the visitor chose: true = "in use"
 
 function show(version) {
   now = version;
-  const { name, type, text, facts, print, stl, scad, scene, guide, id, model, build = types[type].build } = version;
-  const alone = stl ?? model?.match(/([^/]+)\.stl$/)[1];
+  const { name, type, text, facts, print, stl, scad, scene, guide, id, model, more, build = types[type].build } = version;
+  const alone = stl ?? model?.match(/([^/]+)\.stl$/)[1], own = Boolean(version.own);        // own: the visitors make it themselves
   const inUse = Boolean(scene && (!alone || (choice ?? build)));     // build: a holder says more with its board or motor
   $("type").replaceChildren(dot(type), types[type].name);
   $("name").textContent = name;
   $("text").textContent = text;
   $("photo").src = `docs/images/parts/${id}.jpg`;
   $("facts").replaceChildren(...Object.entries(facts).map(([label, value]) => make("div", {}, make("dt", {}, label), make("dd", {}, value))));
+  $("note").textContent = "";
+  $("maker").hidden = $("settings").hidden = !own;
+  $("stage").classList.toggle("own", own);
 
   const all = versions(parts.find(part => part.id === id));
   $("variants").replaceChildren(...(all.length > 1 ? all : []).map(v => {
     const button = make("button", { type: "button", onclick: () => show(v) }, v.variant);
     button.setAttribute("aria-pressed", v.variant === version.variant);
     return button;
-  }));
+  }), ...(more ? [make("a", { href: more }, "Your own size")] : []));
 
   const file = (href, label, kind, main) => {
     const link = make("a", { href, className: main ? "button main" : "button" }, label, make("small", {}, kind));
@@ -189,6 +217,7 @@ function show(version) {
   $("guide").href = `${GITHUB}/blob/main/docs/using-it.md${guide ? "#" + guide : ""}`;
 
   $("both").hidden = !(alone && scene);
+  if (own) return openMaker();
   $("alone").setAttribute("aria-pressed", !inUse);
   $("build").setAttribute("aria-pressed", inUse);
   show3D(inUse ? scenes[scene] : [[alone]]);
@@ -203,14 +232,14 @@ const wide = matchMedia("(min-width: 1000px)");
 let here = null, came = false;                         // came: the part was opened from the list, so "back" closes it
 
 function route() {
-  const part = parts.find(p => "#" + p.id === location.hash), cover = Boolean(part) && !wide.matches;
+  const part = parts.find(p => "#" + p.id === location.hash.split("?")[0]), cover = Boolean(part) && !wide.matches;
   const was = here;
   here = part ?? null;
   document.body.classList.toggle("open", cover);
   document.querySelector("main").inert = cover;
   const target = part ?? (wide.matches ? parts[0] : null);
   for (const [id, card] of cards) card.toggleAttribute("aria-current", id === target?.id);
-  if (target && target.id !== now?.id) {
+  if (target && (target.id !== now?.id || target.own)) {
     const wanted = split($("search").value), all = versions(target);
     show(all.reduce((best, v) => score(v, wanted) > score(best, wanted) ? v : best));
   }

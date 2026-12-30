@@ -2,6 +2,13 @@
 
 What changed, and whether the things you already printed still fit. The newest version is on top.
 
+## 0.4 – 30 December 2026
+
+**What still fits:** everything. No part changed.
+
+### Added
+- **[Your own plate](https://madequate.github.io/screwboard/#your-plate)** on the catalogue page: choose a shape and a size, turn it around, and download it as 3MF or STL. The sliders stop where your printer does. You can also put words on the front edge, but check the spelling first, plastic has no undo.
+
 ## 0.3 – 30 December 2026
 
 **What still fits:** everything. Just don't pair an old tilting foot with a new one, because the new one is 4 mm taller. Your screen would look at you like a confused dog.

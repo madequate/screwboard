@@ -94,16 +94,19 @@ export function program(gl, [vertex, fragment]) {
   };
 }
 
-// points on the graphics card, as a function that draws them. attributes: [size, type, first byte]
+// points on the graphics card, as a function that draws them (and forgets them). attributes: [size, type, first byte]
 export function shape(gl, data, attributes, stride = 0) {
   const object = gl.createVertexArray();
   gl.bindVertexArray(object);
-  gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
+  const buffer = gl.createBuffer();
+  gl.bindBuffer(gl.ARRAY_BUFFER, buffer);
   gl.bufferData(gl.ARRAY_BUFFER, data, gl.STATIC_DRAW);
   attributes.forEach(([size, type, from], i) => {
     gl.enableVertexAttribArray(i);
     gl.vertexAttribPointer(i, size, type, type !== gl.FLOAT, stride, from);
   });
   const count = data.byteLength / (stride || 12);
-  return kind => { gl.bindVertexArray(object); gl.drawArrays(kind, 0, count); };
+  const draw = kind => { gl.bindVertexArray(object); gl.drawArrays(kind, 0, count); };
+  draw.forget = () => { gl.deleteVertexArray(object); gl.deleteBuffer(buffer); };
+  return draw;
 }

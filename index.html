@@ -24,7 +24,7 @@
     </nav>
     <p class="lead"><span>Breadboard for the wires.</span> <span>Screwboard for everything else.</span></p>
     <p>A 3D-printed plate with a thread in every hole, so your boards, screens, servos and motors stop wandering around the desk. The screws are printed too.</p>
-    <p><a class="version" href="#status">Version 0.3</a></p>
+    <p><a class="version" href="#status">Version 0.4</a> <a class="version" href="#your-plate">Make your own plate</a></p>
   </header>
 
   <form id="find" role="search">
@@ -38,7 +38,7 @@
   <noscript><p>The list needs JavaScript. The <a href="https://github.com/madequate/screwboard#parts">table on GitHub</a> has the same parts and works without it.</p></noscript>
 
   <footer>
-    <p id="status"><b>Version 0.3.</b> There's a full plate on my desk, and most of it works very well. Not every device has been tested, because I don't own all of them. If yours doesn't fit, <a href="https://github.com/madequate/screwboard/issues">tell me</a>. The pictures are renders. <a href="https://github.com/madequate/screwboard/blob/main/CHANGELOG.md">What's new</a></p>
+    <p id="status"><b>Version 0.4.</b> There's a full plate on my desk, and most of it works very well. Not every device has been tested, because I don't own all of them. If yours doesn't fit, <a href="https://github.com/madequate/screwboard/issues">tell me</a>. The pictures are renders. <a href="https://github.com/madequate/screwboard/blob/main/CHANGELOG.md">What's new</a></p>
     <p><b>Licence:</b> <a href="https://github.com/madequate/screwboard/blob/main/LICENSE">CC BY-NC-SA 4.0</a>. Print it, use it, change it, share your changes, and name madequate. Just don't sell it, neither the files nor prints of them.</p>
     <p>Something is missing, I'm sure of it. <a href="https://github.com/madequate/screwboard/blob/main/CONTRIBUTING.md">Here is how to add it</a>.</p>
   </footer>
@@ -66,8 +66,47 @@
     <h2 id="name"></h2>
     <p id="text"></p>
     <div id="variants" role="group" aria-label="Size or version"></div>
+    <form id="maker" aria-label="Your plate" hidden>
+      <fieldset class="icons">
+        <legend>Shape</legend>
+        <label title="Rectangle"><input type="radio" name="shape" value="rectangle" aria-label="Rectangle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3z"/></svg></label>
+        <label title="L-shape"><input type="radio" name="shape" value="l" aria-label="L-shape"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6v10h10v6H4z"/></svg></label>
+        <label title="U-shape"><input type="radio" name="shape" value="u" aria-label="U-shape"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h5.5v8.5h7V5H21v14H3z"/></svg></label>
+        <label title="Frame"><input type="radio" name="shape" value="frame" aria-label="Frame"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v16H3zM8 9h8v6H8z"/></svg></label>
+        <label title="Round"><input type="radio" name="shape" value="round" aria-label="Round"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/></svg></label>
+      </fieldset>
+      <fieldset>
+        <legend>A hole every (<a href="https://github.com/madequate/screwboard#two-kinds-of-plates">which one?</a>)</legend>
+        <label><input type="radio" name="spacing" value="8">8 mm<small>the usual one</small></label>
+        <label><input type="radio" name="spacing" value="8.33">8.33 mm<small>for laser beds</small></label>
+      </fieldset>
+      <label data-for="rectangle l u frame">Width <output></output><input type="range" name="columns"></label>
+      <label data-for="rectangle l u frame">Depth <output></output><input type="range" name="rows"></label>
+      <label data-for="l u frame"><span id="arms"></span> <output></output><input type="range" name="arm"></label>
+      <label data-for="round">Across <output></output><input type="range" name="across" step="2"></label>
+      <label data-for="round" class="tick"><input type="checkbox" name="wheels">Slots for two wheels</label>
+      <label data-for="wheels">Wheel diameter <output></output><input type="range" name="wheel"></label>
+      <label data-for="wheels">Wheel width <output></output><input type="range" name="tyre" step=".5"></label>
+      <label>Words on the front<input type="text" name="text" maxlength="60" placeholder="Hands off, it works" autocomplete="off"></label>
+      <label>Has to fit on
+        <select name="bed">
+          <option value="">Any printer</option>
+          <option value="180x180">180 × 180: A1 mini, Prusa MINI</option>
+          <option value="220x220">220 × 220: Ender 3, K1</option>
+          <option value="250x210">250 × 210: Prusa MK4, MK3S</option>
+          <option value="250x220">250 × 220: Prusa CORE One</option>
+          <option value="256x256">256 × 256: Bambu A1, P2S</option>
+          <option value="256x256-18x28">256 × 256: Bambu P1, X1</option>
+          <option value="300x300">300 × 300: CORE One L, K1 Max</option>
+          <option value="325x320">325 × 320: Bambu H2D, H2S</option>
+          <option value="350x350">350 × 350: Voron 350, SV08</option>
+        </select>
+      </label>
+    </form>
+    <p id="note" role="status"></p>
     <dl id="facts"></dl>
     <p id="files"></p>
+    <p id="settings" hidden>Print it as it lies, in 0.2 mm layers with two walls and 15% gyroid infill, no supports. PrusaSlicer reads the walls and the infill from the 3MF, other slicers like to be told. And don't forget the <a href="#screw">screws</a>, plus four <a href="#standoff">standoffs</a> if it should have feet.</p>
     <p><a id="guide">How to use it</a></p>
   </div>
 </aside>

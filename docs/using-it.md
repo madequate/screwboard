@@ -293,7 +293,7 @@ Print these clamps in PETG. Steppers get hot, even when they stand still, and PL
 2. Two micro motors go below it, their wheels into the slots. The screws of each clamp go into the last column before the slot, into the second row in front of the middle and the second row behind it.
 3. Two standoffs are the skids: one in the first and one in the last row, in the middle.
 
-[`round-plate.scad`](../scad/round-plate.scad) makes other sizes, slots for other wheels, or no slots at all.
+For another size, other wheels, or no slots at all, [make your own](https://madequate.github.io/screwboard/#your-plate?shape=round&across=144&wheels=32x7). The three steps stay the same. ([`round-plate.scad`](../scad/round-plate.scad) does it too, for people who'd rather type.)
 
 ## Lever connectors
 

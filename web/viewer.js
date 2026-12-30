@@ -205,6 +205,10 @@ export function createViewer(canvas) {
 
   const viewer = {
     show(list) {
+      for (const { model } of items) if (model.once && onCard.has(model)) {      // the last preview of a plate somebody is still drawing
+        for (const draw of Object.values(onCard.get(model))) draw.forget();
+        onCard.delete(model);
+      }
       items = list.map(({ model, colour = "#888888", moves = [] }) => ({
         model,
         colour: [1, 3, 5].map(i => parseInt(colour.slice(i, i + 2), 16) / 255),

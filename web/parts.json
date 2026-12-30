@@ -30,10 +30,17 @@
       ]
     },
     {
+      "id": "your-plate", "name": "Your own plate", "type": "plate", "own": true,
+      "line": "Made to measure, like a suit, only with more holes",
+      "text": "Pick a shape, pull the sliders and take the file home. Your browser draws it right here, threads and all, and tells nobody.",
+      "facts": {}, "guide": "the-screw",
+      "words": "custom size shape generator configurator maker build make measure bigger smaller larger l u frame ring window round square name text engraved label"
+    },
+    {
       "id": "plate", "name": "Plate", "type": "plate",
       "line": "A plate with holes, and the holes have threads",
       "text": "6 mm thick. The long side of S is as long as the short side of M, and the same goes for M and L, so you can start small and say that was the plan. The 8.33 mm ones are for laser beds and other things with a hole every 25 mm. All other parts fit both kinds, but two plates only fit each other if they're the same. Shown here with plain holes, to be nice to your browser. The print files have the threads.",
-      "guide": "the-screw", "scad": "plate.scad", "scene": "overview", "turn": [180, 0, 0, 0, 0, 0],
+      "more": "#your-plate?holes=20x12", "guide": "the-screw", "scad": "plate.scad", "scene": "overview", "turn": [180, 0, 0, 0, 0, 0],
       "words": "base board baseplate grid spacing pitch",
       "variants": [
         { "name": "S", "print": "plate-S", "stl": "plate-S", "model": "web/models/plate-S.stl", "words": "8 mm lego technic liftarm bitbeam gobilda rev duo makeblock tetrix ikea skadis cupboard system 32",
@@ -55,7 +62,7 @@
       "line": "Your own robot vacuum, minus the vacuum",
       "text": "Two micro motors go below it and their wheels run in the slots, so it turns on the spot. The rim slides along chair legs instead of getting stuck on them. The cat will hate it. Shown here with plain holes, the print file has the threads.",
       "facts": { "Wheels": "32 × 7 mm" },
-      "scad": "round-plate.scad", "guide": "round-plate", "turn": [180, 0, 0, 0, 0, 0], "build": true,
+      "more": "#your-plate?shape=round&across=120&wheels=32x7", "scad": "round-plate.scad", "guide": "round-plate", "turn": [180, 0, 0, 0, 0, 0], "build": true,
       "words": "round circle disc robot base chassis rover car turntable",
       "variants": [
         { "name": "8 mm", "print": "round-plate", "model": "web/models/round-plate.stl", "scene": "round-plate",

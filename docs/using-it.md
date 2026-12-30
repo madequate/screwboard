@@ -146,7 +146,7 @@ From then on the feet live on the breadboard, and two screws take it off and put
 
 **To lock it,** choose the angle and turn one more screw into the second hole of a foot: its head stands behind the springy finger, so the finger can't give way. One foot of the two is enough. On an 8.33 mm plate screw both feet down at the front end of their long holes, or the lock screw finds no hole below it.
 
-If the click is too firm or too soft for you, change `finger` in [`tilting-foot.scad`](../scad/tilting-foot.scad). That's the thickness of the springy part.
+If the click is too firm or too soft for you, change `finger` in [`tilting-foot.scad`](../scad/tilting-foot.scad). That's the thickness of the springy part. And use two feet from the same version: since 0.3 they're 4 mm taller.
 
 ![The two screens from behind](images/small-screens-behind.jpg)
 

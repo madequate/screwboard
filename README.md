@@ -10,7 +10,7 @@
 <p align="center"><a href="https://madequate.github.io/screwboard/"><b>Look up your board and spin the parts around in 3D</b></a></p>
 
 > [!IMPORTANT]
-> **Version 0.2, still being tested.** Most parts have only been tested on a screen, where gravity is optional, and the pictures are renders of the print files, not photos. Until [1.0](#versions) the sizes can still change, and then today's screw may not fit next month's plate. Print only what you need, and if something doesn't fit, [tell me](https://github.com/madequate/screwboard/issues).
+> **Version 0.3.** There's a full plate on my desk, and most of it works very well. Not every device has been tested, because I don't own all of them (yet). If yours doesn't fit, [tell me](https://github.com/madequate/screwboard/issues). The pictures are renders, my desk isn't that tidy. What's new is in the [change log](CHANGELOG.md).
 
 All I wanted was a small camera gimbal with a Raspberry Pi. But everything slid off everything, there were cables everywhere, and at some point it looked easier to invent a plate than to keep holding the Pi down with my elbow.
 
@@ -41,7 +41,12 @@ The ESP32 in the picture has its pins on top. Most ESP32 boards and Arduino Nano
 
 ## Two kinds of plates
 
-There are plates with a hole every 8 mm and plates with a hole every 8.33 mm. They look the same, which is how you'll end up mixing them. Try not to: two plates only fit on each other if they're the same kind. All the other parts fit both.
+There are plates with a hole every 8 mm and plates with a hole every 8.33 mm. They look the same, so the spacing is written on the edge. Two plates only fit on each other if they're the same kind. For everything else:
+
+| | 8 mm plate | 8.33 mm plate |
+|---|---|---|
+| Parts from version 0.2 or newer | yes | yes |
+| Parts from version 0.1 | yes | only those with one screw |
 
 If you don't know which one you need, it's 8 mm. The other kind is for people who own something with a hole every 25 mm, like the bed of a laser engraver, because there every third hole meets one.
 
@@ -55,8 +60,6 @@ If you don't know which one you need, it's 8 mm. The other kind is for people wh
 | Plate L | 216 × 136 mm, 26 × 16 holes, 102&nbsp;g | 216 × 141 mm, 25 × 16 holes, 106&nbsp;g |
 | Round plate | 144 mm across, 180 holes, 54&nbsp;g | 146 mm across, 172 holes, 55&nbsp;g |
 | Print files | [S](3mf/plate-S.3mf), [M](3mf/plate-M.3mf), [L](3mf/plate-L.3mf), [round](3mf/round-plate.3mf), [starter set](3mf/starter-set.3mf) | [S](3mf/plate-S-8.33.3mf), [M](3mf/plate-M-8.33.3mf), [L](3mf/plate-L-8.33.3mf), [round](3mf/round-plate-8.33.3mf), [starter set](3mf/starter-set-8.33.3mf) |
-
-The 8.33 mm plates are new in version 0.2, and so are the slightly long holes in all parts with two or more screws. My computer is happy with them. No printer has tried them yet, so start with plate S.
 
 ### Other systems with the same holes
 
@@ -121,7 +124,7 @@ The colours in the pictures are a system: plates grey, screws yellow, standoffs,
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Part | Files |
 |:-:|---|---|
 | <img src="docs/images/parts/small-tray.jpg" width="160" alt=""> | **Small trays** for Qwiic boards (25 × 25 mm), STEMMA QT boards (25 × 18 mm), the HC-SR04, OLEDs of 0.96 and 1.3 inch, and the LCD 1602<br>Two screws hold the tray and the board. If yours isn't on the list, type three numbers into the source, and now it is. 2.0 to 4.6&nbsp;g | 3MF: [Qwiic](3mf/qwiic-25x25-tray.3mf), [STEMMA QT](3mf/stemma-qt-25x18-tray.3mf), [HC-SR04](3mf/hc-sr04-tray.3mf), [OLED 0.96](3mf/oled-0.96-tray.3mf), [OLED 1.3](3mf/oled-1.3-tray.3mf), [LCD 1602](3mf/lcd-1602-tray.3mf)<br>STL: [Qwiic](stl/tray-qwiic-25x25.stl), [STEMMA QT](stl/tray-stemma-qt-25x18.stl), [HC-SR04](stl/tray-hc-sr04.stl), [OLED 0.96](stl/tray-oled-0.96.stl), [OLED 1.3](stl/tray-oled-1.3.stl), [LCD 1602](stl/tray-lcd-1602.stl)<br>[SCAD](scad/small-tray.scad) |
-| <img src="docs/images/parts/tilting-foot.jpg" width="160" alt=""> | **Tilting foot**, plain or with a lock<br>Two of them carry a small tray. Push the screen and it clicks to 45, 60, 75 or 90 degrees. One more screw locks it, for homes with little brothers. 3.3 and 3.9&nbsp;g | 3MF: [two with lock](3mf/tilting-feet.3mf)<br>STL: [plain](stl/tilting-foot.stl), [with lock](stl/tilting-foot-lock.stl)<br>[SCAD](scad/tilting-foot.scad) |
+| <img src="docs/images/parts/tilting-foot.jpg" width="160" alt=""> | **Tilting foot**, plain or with a lock<br>Two of them carry a small tray. Push the screen and it clicks to 45, 60, 75 or 90 degrees. One more screw locks it, for homes with little brothers. 4.0 and 4.5&nbsp;g | 3MF: [two with lock](3mf/tilting-feet.3mf)<br>STL: [plain](stl/tilting-foot.stl), [with lock](stl/tilting-foot-lock.stl)<br>[SCAD](scad/tilting-foot.scad) |
 
 ### Servos and camera
 
@@ -170,10 +173,9 @@ The `3mf` files were made with PrusaSlicer for a Prusa CORE One with a 0.4 mm no
 
 ## Versions
 
-- **0.2**, December 2026: a second kind of plate, with a hole every 8.33 mm. All parts with two or more screws have slightly long holes now, so they fit both kinds. On the trays for the Raspberry Pi 3, 4 and 5, for Qwiic and STEMMA QT boards and for the OLEDs the screws moved a few millimetres. Everything you printed from 0.1 still fits on the 8 mm plates, old screws included.
-- **0.1**, December 2026: the first one.
+The [change log](CHANGELOG.md) says what changed, and whether your old parts still fit.
 
-1.0 comes when every part up there has been printed and has done some real work. Until then the number goes up a little whenever a part changes, and this is where I'll write which part it was, and whether your old screws still fit.
+1.0 comes when every holder has met the thing it's supposed to hold. If you own something I don't, a photo of it on the plate gets us there sooner.
 
 ## Make your own part
 

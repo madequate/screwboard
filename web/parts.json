@@ -202,13 +202,13 @@
       "line": "Makes the screen look at you, for once",
       "text": "Two of them carry a small tray. Push the screen and it clicks. A solid pin carries the load, the springy finger only stops the turn. With one more screw behind the finger nothing turns at all.",
       "facts": { "Steps": "45, 60, 75 and 90 degrees", "You need": "2 for each screen" },
-      "print": "tilting-feet", "scad": "tilting-foot.scad", "scene": "small-screens", "guide": "tilting-feet", "turn": [0, 90, 0, -5.5, 0, 0], "build": true,
+      "print": "tilting-feet", "scad": "tilting-foot.scad", "scene": "small-screens", "guide": "tilting-feet", "turn": [0, -90, 180, -5.5, 0, 0], "build": true,
       "words": "tilt angle stand display screen lcd oled hinge adjustable",
       "variants": [
         { "name": "Plain", "stl": "tilting-foot",
-          "facts": { "Weight": "3.3 g", "Screws": "1, and 1 for the tray" } },
+          "facts": { "Weight": "4.0 g", "Screws": "1, and 1 for the tray" } },
         { "name": "With lock", "stl": "tilting-foot-lock",
-          "facts": { "Weight": "3.9 g", "Screws": "2, and 1 for the tray" } }
+          "facts": { "Weight": "4.5 g", "Screws": "2, and 1 for the tray" } }
       ]
     },
     {

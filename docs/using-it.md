@@ -12,6 +12,8 @@ Everything you'd otherwise find out the hard way.
 
 Holes are named by row and hole: rows from the front, holes from the left. Both start at 1, like normal people count. The small dots in the plate mark every fifth one, so you don't have to start over when somebody talks to you.
 
+Everything here is for both [kinds of plates](../README.md#two-kinds-of-plates). Where I count holes, the numbers are right for both. Where I give millimetres from hole to hole, they're for the plates with 8 mm.
+
 ## The screw
 
 1. Turn the screw through the part once, until it hangs loose in it. Now it can't get lost, and its head can press the part down.
@@ -20,9 +22,11 @@ Holes are named by row and hole: rows from the front, holes from the left. Both 
 
 If a part has more than one screw, start all of them first and tighten them at the end. Ask anyone who has built a flat-pack wardrobe. Motor clamps and brackets have plain holes: there the screw simply goes through.
 
+The holes of such a part are a little long, because it fits both kinds of plates. On an 8 mm plate the screws stand at the ends that are nearer to each other, on an 8.33 mm plate at the outer ends. You don't have to remember that. Put the part on the plate, and you can see which end has a hole below it.
+
 ## Corner piece and wedges
 
-This holds nearly every board, with or without holes. The corner piece takes one corner, and the wedges press on the two opposite sides.
+This holds nearly every board, with or without holes. The corner piece takes one corner, and the wedges press on the two sides it doesn't touch.
 
 | Wedge pulled back | Wedge pushed in |
 |:-:|:-:|
@@ -30,7 +34,7 @@ This holds nearly every board, with or without holes. The corner piece takes one
 
 1. Screw the corner piece down and put one corner of the board into its groove. Take the corner beside the USB socket. That's where people pull, and the corner piece can take it.
 2. Look for a hole 4 to 12 mm beside the opposite edge. There is always one. Screw a wedge into it, its groove towards the board, and leave the screw one turn loose.
-3. Pull the wedge back, slide it to the board, and push its thick end the way the arrow points until it presses.
+3. Pull the wedge back, slide it to the board, and push its thick end the way the arrow on it points, until it presses.
 4. Tighten the screw.
 5. Do the same with the second wedge.
 
@@ -46,6 +50,8 @@ The edge must be free for about 26 mm where the wedge presses, 2 mm wide on both
 | Relay board, 50 × 26 mm | S | row 1, hole 1 | row 6, hole 5 and row 3, hole 9 |
 | Arduino Uno, USB on the left | M | row 9, hole 1 | row 1, hole 4 and row 5, hole 11 |
 
+On an 8.33 mm plate the ESP32 and the Uno use the same holes. Only the relay board wants to be special: its wedges go into row 5, hole 5 and row 3, hole 8.
+
 ![An Arduino Uno on plate M](images/arduino-uno.jpg)
 
 ## Trays
@@ -54,7 +60,7 @@ A tray is made for one kind of board. Two screws hold the tray and the board, an
 
 | Tray | Smallest plate | From screw to screw |
 |---|:-:|---|
-| Raspberry Pi 3B, 3B+, 4B and 5 | M | 8 and 7 holes |
+| Raspberry Pi 3B, 3B+, 4B and 5 | M | 7 and 7 holes |
 | Raspberry Pi Zero, Zero W and Zero 2 W | S | 8 and 4 holes |
 | Arduino Uno R3 and R4 | M | 7 and 7 holes |
 | Arduino Mega 2560 | M | 11 and 7 holes |
@@ -100,7 +106,7 @@ From then on the feet live on the breadboard, and two screws take it off and put
 |---|---|:-:|
 | Mini, 170 points (feet on the long sides) | 6 holes, 48 mm | S |
 | 400 points | 12 holes, 96 mm | M |
-| 830 points | 23 holes, 184 mm | L |
+| 830 points | 23 holes, 184 mm (8.33 mm plate: 22 holes) | L |
 
 ![A mini and a large breadboard on plate L](images/breadboards.jpg)
 
@@ -110,11 +116,11 @@ From then on the feet live on the breadboard, and two screws take it off and put
 
 | Tray | For a board of | From screw to screw | Flat on the plate? |
 |---|---|---|:-:|
-| Qwiic 25 × 25 | 25.4 × 25.4 mm (SparkFun Qwiic) | 4 holes, 32 mm | yes |
-| STEMMA QT 25 × 18 | 25.4 × 17.8 mm (Adafruit STEMMA QT) | 4 holes, 32 mm | yes |
+| Qwiic 25 × 25 | 25.4 × 25.4 mm (SparkFun Qwiic) | 3 holes, 24 mm | yes |
+| STEMMA QT 25 × 18 | 25.4 × 17.8 mm (Adafruit STEMMA QT) | 3 holes, 24 mm | yes |
 | HC-SR04, distance sensor | 45 × 20.5 mm | 5 holes, 40 mm | yes |
-| OLED 0.96 inch | 27.3 × 27.8 mm | 4 holes, 32 mm | no |
-| OLED 1.3 inch | 35.4 × 33.5 mm | 5 holes, 40 mm | no |
+| OLED 0.96 inch | 27.3 × 27.8 mm | 3 holes, 24 mm | no |
+| OLED 1.3 inch | 35.4 × 33.5 mm | 4 holes, 32 mm | no |
 | LCD 1602, with or without the I2C board on its back | 80 × 36 mm | 9 holes, 72 mm | no |
 
 "No" means that the pins stick out at the back, so the tray goes on two [tilting feet](#tilting-feet) or on two standoffs.
@@ -138,7 +144,7 @@ From then on the feet live on the breadboard, and two screws take it off and put
 3. Lay the tray with its board on the two arms, and turn in its two screws from the front.
 4. Push the screen. It clicks at 45, 60, 75 and 90 degrees. You'll do this more often than necessary.
 
-**To lock it,** take a foot with a second hole. Choose the angle and turn one more screw into that hole: its head stands behind the springy finger, so the finger can't give way. One foot of the two is enough.
+**To lock it,** choose the angle and turn one more screw into the second hole of a foot: its head stands behind the springy finger, so the finger can't give way. One foot of the two is enough. On an 8.33 mm plate screw both feet down at the front end of their long holes, or the lock screw finds no hole below it.
 
 If the click is too firm or too soft for you, change `finger` in [`tilting-foot.scad`](../scad/tilting-foot.scad). That's the thickness of the springy part.
 
@@ -190,7 +196,7 @@ Both plates end at the same height below, so everything stands flat on the table
 
 ![Two plates joined with two bars](images/joined-plates.jpg)
 
-Two bars across the gap join two plates, with one screw in each plate. The gap swallows exactly one row of holes, so the grid goes on as if nothing had happened: across the gap the holes are 16 mm apart.
+Put two plates edge to edge and join them with two bars, one screw in each plate. Exactly one row of holes is missing between them: from the last hole of one plate to the first of the other it's two steps. So you can go on counting as if nothing had happened. Between two 8.33 mm plates you'll see daylight, almost 1 mm of it. That's how it should be.
 
 ## Servo stand and gimbal
 
@@ -284,7 +290,7 @@ Print these clamps in PETG. Steppers get hot, even when they stand still, and PL
 | ![A robot on the round plate](images/round-plate-robot.jpg) | ![Its two motors and two skids](images/round-plate-below.jpg) |
 
 1. Put the plate down with its slots left and right.
-2. Two micro motors go below it, their wheels into the slots. The screws of each clamp go into the last column before the slot, 12 mm in front of and behind the middle line.
+2. Two micro motors go below it, their wheels into the slots. The screws of each clamp go into the last column before the slot, into the second row in front of the middle and the second row behind it.
 3. Two standoffs are the skids: one in the first and one in the last row, in the middle.
 
 [`round-plate.scad`](../scad/round-plate.scad) makes other sizes, slots for other wheels, or no slots at all.

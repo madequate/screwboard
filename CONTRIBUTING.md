@@ -24,7 +24,7 @@ Something else is fine too. If it's a large part, open an issue first. Otherwise
 
 ### Rules
 
-1. It follows the [design rules](docs/design-rules.md): 6 mm high at the screw, the common hole, holes 8, 16, 24 … mm apart.
+1. It follows the [design rules](docs/design-rules.md): 6 mm high at the screw and the common hole. With two screws or more it has [long holes](docs/design-rules.md#two-screws-or-more), so it fits both kinds of plates.
 2. It prints without supports.
 3. It works with printed screws. If it also needs something from a shop, say so.
 4. You have printed it and used it. Looking good on a screen doesn't count, I have plenty of parts that can do that.

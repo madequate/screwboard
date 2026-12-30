@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-43 -34 132 68.5" width="1100" height="571" role="img" aria-label="One row of each kind of plate beside a laser bed with a hole every 25 millimetres. With 8 mm every third hole is one millimetre further off, with 8.33 mm every third hole fits">
+<title>One row of each kind of plate beside a laser bed with a hole every 25 millimetres. With 8 mm every third hole is one millimetre further off, with 8.33 mm every third hole fits</title>
+<style>text{font:2.1px Helvetica,Arial,sans-serif;fill:#1c1c1a}.d,.a,.i,.e,.l{fill:none;stroke:#1c1c1a;stroke-width:.09}.e{stroke:#77776f;stroke-width:.06}.l{stroke-width:.07}.a{marker-start:url(#m);marker-end:url(#m)}.i{marker-end:url(#m)}</style>
+<defs><marker id="m" viewBox="-8 -4 8 8" markerWidth="11" markerHeight="11" refX="0" refY="0" orient="auto-start-reverse"><path d="M0 0L-7 -2.4L-7 2.4z" fill="#1c1c1a"/></marker></defs>
+<rect x="-43" y="-34" width="132" height="68.5" fill="#fff"/>
+<path class="e" d="M0 -28 L0 28"/>
+<path class="e" d="M25 -28 L25 28"/>
+<path class="e" d="M50 -28 L50 28"/>
+<path class="e" d="M75 -28 L75 28"/>
+<rect x="-12" y="-8.5" width="99" height="17" rx="1" fill="#e4dfd3" stroke="#2a2a28" stroke-width=".12"/>
+<circle cx="0" cy="0" r="3" fill="#6b675e"/><circle cx="25" cy="0" r="3" fill="#6b675e"/><circle cx="50" cy="0" r="3" fill="#6b675e"/><circle cx="75" cy="0" r="3" fill="#6b675e"/><rect x="-7.9" y="-27.9" width="87.80" height="15.8" rx="5" fill="#a5aaad" stroke="#2a2a28" stroke-width=".12"/>
+<circle cx="0.00" cy="-20" r="3" fill="#1d8a4c" stroke="#2a2a28" stroke-width=".12"/><circle cx="8.00" cy="-20" r="3" fill="#fff" stroke="#2a2a28" stroke-width=".12"/><circle cx="16.00" cy="-20" r="3" fill="#fff" stroke="#2a2a28" stroke-width=".12"/><circle cx="24.00" cy="-20" r="3" fill="#c8372e" stroke="#2a2a28" stroke-width=".12"/><circle cx="32.00" cy="-20" r="3" fill="#fff" stroke="#2a2a28" stroke-width=".12"/><circle cx="40.00" cy="-20" r="3" fill="#fff" stroke="#2a2a28" stroke-width=".12"/><circle cx="48.00" cy="-20" r="3" fill="#c8372e" stroke="#2a2a28" stroke-width=".12"/><circle cx="56.00" cy="-20" r="3" fill="#fff" stroke="#2a2a28" stroke-width=".12"/><circle cx="64.00" cy="-20" r="3" fill="#fff" stroke="#2a2a28" stroke-width=".12"/><circle cx="72.00" cy="-20" r="3" fill="#c8372e" stroke="#2a2a28" stroke-width=".12"/><rect x="-7.9" y="12.1" width="90.80" height="15.8" rx="5" fill="#a5aaad" stroke="#2a2a28" stroke-width=".12"/>
+<circle cx="0.00" cy="20" r="3" fill="#1d8a4c" stroke="#2a2a28" stroke-width=".12"/><circle cx="8.33" cy="20" r="3" fill="#fff" stroke="#2a2a28" stroke-width=".12"/><circle cx="16.67" cy="20" r="3" fill="#fff" stroke="#2a2a28" stroke-width=".12"/><circle cx="25.00" cy="20" r="3" fill="#1d8a4c" stroke="#2a2a28" stroke-width=".12"/><circle cx="33.33" cy="20" r="3" fill="#fff" stroke="#2a2a28" stroke-width=".12"/><circle cx="41.67" cy="20" r="3" fill="#fff" stroke="#2a2a28" stroke-width=".12"/><circle cx="50.00" cy="20" r="3" fill="#1d8a4c" stroke="#2a2a28" stroke-width=".12"/><circle cx="58.33" cy="20" r="3" fill="#fff" stroke="#2a2a28" stroke-width=".12"/><circle cx="66.67" cy="20" r="3" fill="#fff" stroke="#2a2a28" stroke-width=".12"/><circle cx="75.00" cy="20" r="3" fill="#1d8a4c" stroke="#2a2a28" stroke-width=".12"/><path style="stroke:#fff;stroke-width:.35" d="M0 -23.6 L0 -16.4"/>
+<path style="stroke:#fff;stroke-width:.35" d="M0 16.4 L0 23.6"/>
+<path style="stroke:#fff;stroke-width:.35" d="M25 -23.6 L25 -16.4"/>
+<path style="stroke:#fff;stroke-width:.35" d="M25 16.4 L25 23.6"/>
+<path style="stroke:#fff;stroke-width:.35" d="M50 -23.6 L50 -16.4"/>
+<path style="stroke:#fff;stroke-width:.35" d="M50 16.4 L50 23.6"/>
+<path style="stroke:#fff;stroke-width:.35" d="M75 -23.6 L75 -16.4"/>
+<path style="stroke:#fff;stroke-width:.35" d="M75 16.4 L75 23.6"/>
+<text x="0" y="-30" text-anchor="middle">fits</text>
+<text x="0" y="31.6" text-anchor="middle">fits</text>
+<text x="24" y="-30" text-anchor="middle">1 mm off</text>
+<text x="25" y="31.6" text-anchor="middle">fits</text>
+<text x="48" y="-30" text-anchor="middle">2 mm off</text>
+<text x="50" y="31.6" text-anchor="middle">fits</text>
+<text x="72" y="-30" text-anchor="middle">3 mm off</text>
+<text x="75" y="31.6" text-anchor="middle">fits</text>
+<text x="-15" y="-20.4" text-anchor="end" font-weight="700">Plate with 8 mm</text>
+<text x="-15" y="-17.6" text-anchor="end">three holes further: 24 mm</text>
+<text x="-15" y="-0.4" text-anchor="end" font-weight="700">Laser bed</text>
+<text x="-15" y="2.4" text-anchor="end">a hole every 25 mm</text>
+<text x="-15" y="19.6" text-anchor="end" font-weight="700">Plate with 8.33 mm</text>
+<text x="-15" y="22.4" text-anchor="end">three holes further: 25 mm</text>
+</svg>

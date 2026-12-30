@@ -10,13 +10,37 @@ These numbers make all Screwboard parts fit together. In the sources they are in
 |---|---|
 | Height where the screw goes through | 6.0, `FOOT_H` |
 | Hole | `screw_hole()`, the same thread as in the plate |
-| Distance between two holes | 8, 16, 24 …, `GRID` |
+| Distance between two holes | 8, 16, 24 … on one [kind of plate](../README.md#two-kinds-of-plates) (`GRID`), 8.33, 16.67, 25 … on the other (`OTHER`, which is 25/3) |
 | Material round the hole | radius 4.7, `EYE_R` |
 | Room for the screw's head | radius 4.7 from 6.0 upwards, and nothing above it: a screwdriver has to get there |
 
 The part has a thread too, which looks wrong, since the screw is supposed to clamp it. The trick is the screw's thin neck. Turn it through the part once and the neck sits in the part: the screw hangs in it and turns freely. Its thread is only in the plate, so the head really presses. With a longer or a shorter foot this stops working, so every foot is 6.0 high. No exceptions, not even for yours.
 
 A plain hole (`PLAIN_HOLE_R`, 3.3) works too. Motor holders have it, because their holes lie on their side in the print.
+
+## Two screws or more
+
+A part with one screw fits both kinds of plates anyway. With two screws it needs slightly long holes: at one end the screw stands on an 8 mm plate, at the other end on an 8.33 mm plate. The screws are always at the ends, so the part can't slide.
+
+All holes of a part are long by the same rule: `wide()` takes the place of a screw on an 8 mm plate and gives you its place on an 8.33 mm plate. Both are measured from the middle between the screws, so the part stays in the middle:
+
+```openscad
+include <lib/system.scad>
+
+FOOT = [20, 0];      // one screw here, the other at [-20, 0]: 5 holes apart
+
+difference() {
+  linear_extrude(FOOT_H) for (side = [0, 180]) rotate(side) {
+    long_hole(FOOT, wide(FOOT), 0) circle(EYE_R);          // the material round the hole
+    translate([0, -3]) square([FOOT.x, 6]);                // half of a plain bar
+  }
+  for (side = [0, 180]) rotate(side) long_screw_hole(FOOT, wide(FOOT));
+}
+```
+
+- A plain long hole is `long_hole(a, b) circle(PLAIN_HOLE_R)`. It ends 0.2 early on both sides, so the screw has less play there.
+- Two plain holes that are only two steps apart can stay round. Put them 16.33 apart (`2*BETWEEN`, half way between the two kinds): that's 0.17 wrong on both plates, and the screws have more play than that.
+- The two places may lie in any direction, as long as they move away from the other screw. In the [trays](../scad/tray.scad) each screw moves along its own edge of the board.
 
 ## The edge of a board
 
@@ -34,7 +58,7 @@ A tray is the best way to hold a board you use often. [`tray.scad`](../scad/tray
 ![The tray for the Raspberry Pi Zero from above](images/tray.svg)
 
 1. Look at the board first, the real one, from above and from below. Drawings like to forget the solder joints. Mark all sockets, plugs, card slots and pins. Everything below has to stay out of their way.
-2. The **screws** go near two opposite corners, 3.3 to 3.5 outside the edge. Their distance must be a multiple of 8 in both directions, so move them along the edges until it is. The heads reach about 1 over the board and hold it down, so there can't be a socket or a pin below them.
+2. The **screws** go near two opposite corners, 3.3 to 3.5 outside the edge. Each of them has two places, one for each kind of plate, and both are in the list. In the first their distance is a multiple of 8 in both directions, in the second a multiple of 8.33, so move them along the edges until it is. The heads reach about 1 over the board and hold it down, so there can't be a socket or a pin below them.
 3. The **pegs** go into the two of the board's own holes that are next to the screws, 0.2 to 0.3 thinner than the hole. They stop the board from sliding. Give them a height a little below the board's upper face: then it comes out with only one screw removed. A board without holes needs walls instead.
 4. A **hook** helps where an edge has no screw nearby. It reaches 1.2 over the edge, where no socket is.
 5. The **blocks** carry the board, below its corners or its mounting holes, in places without solder joints.

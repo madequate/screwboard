@@ -2,6 +2,33 @@
 
 What changed, and whether the things you already printed still fit. The newest version is on top.
 
+## 0.5 – 31 December 2026
+
+**What still fits:** everything you've printed. Only the camera gimbal is picky: its U and its camera holder are both new, and an old one doesn't fit a new one. Print both or neither.
+
+### Added
+- **[Vise](docs/using-it.md#vise):** a flat one, for soldering, gluing and measuring. It opens to 172 mm on plate L.
+- **Side screw:** the same idea in very small, for the edge of one board. It needs less free edge than a wedge. It has been waiting in a folder called "next" since version 0.1. This is next.
+- **[Fence](docs/using-it.md#fence)** of 100, 150, 200 or 250 mm: a straight edge that moves in steps of 1 mm, although the plate has a hole every 8. Two of them make a corner, and every piece you put there lies where the last one was. Somebody with a laser asked for it.
+- **[Full-thread screw](docs/using-it.md#the-screw):** the normal screw without its thin neck. It fills a plain hole, so there's hardly any play left. The fence needs it, bars and motor holders like it.
+- **[Bed pins](docs/using-it.md#on-a-laser-bed):** two of them, and a plate goes back to the same place on a laser bed every time. It was the very first wish somebody had, and it only took me four versions. The guide now also says what a laser beam does to a plastic plate, so please read that part.
+- **[Sensor arm](docs/using-it.md#sensor-arm) and [turntable](docs/using-it.md#turntable):** two more things for a servo to turn, in case it gets bored of the camera.
+- **[On the horn](docs/using-it.md#shaft-or-horn):** gimbal, sensor arm and turntable also come in a version for the horn from the servo's bag. The first version sits straight on the shaft, and not every servo likes that.
+- **Standoffs** of 12, 15, 25, 30, 40 and 50 mm, short and long ones. 20 mm was a good height, but it wasn't always the right one.
+- **Bars** of 46, 63, 80 and 96 mm.
+
+### Changed
+- **Servo stand:** my own servo didn't fit. Its ears were too short for the screws, and it rattled. Now flat screws reach over any ears, small ribs stop the rattling, and nothing sticks out below. The tunnel for the cable is 3.5 mm higher.
+- **Camera gimbal:** the camera sits above the middle of the lower servo, the holder turns in a closed hole and can't be pushed off the U any more, and the U has more room above the screws of the stand.
+- **Short screw:** its thread is 8 mm long, 2 mm more than before. The gimbal and the vise need that.
+- **Bar:** its holes are plain now and a little long, so the screws find both kinds of plates.
+- **File names:** standoffs and bars have their size in the name. `standoff.stl` is `standoff-20mm.stl` now, `bar.stl` is `bar-30mm.stl`, and `gimbal-short-screw.stl` is `short-screw.stl`.
+- **Plates on the catalogue page:** every hole has its thread now. Before, the holes in the picture were smooth, to go easy on your phone. Your phone can take it.
+- **Pictures of the parts:** if something comes in several sizes or kinds, they're all in the picture. Before, one posed and the others waited outside.
+
+### Fixed
+- **Hinges, in the pictures and in 3D:** the two standoffs in front stood in the corner holes, where the feet already were. Two things in one hole is a lot to ask of plastic. They moved one hole over, where the text had them all along.
+
 ## 0.4 – 30 December 2026
 
 **What still fits:** everything. No part changed.

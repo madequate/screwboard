@@ -1,7 +1,8 @@
 // catalogue.js : the list, the search and the stage (the 3D view with the details) of the catalogue page.
 // The parts and all texts about them are in parts.json, the builds in scenes.json.
 
-import { readModel } from "./mesh.js";
+import { assemble, readModel } from "./mesh.js";
+import { design, draw, places } from "./plate.js";
 import { createViewer } from "./viewer.js";
 
 const GITHUB = "https://github.com/madequate/screwboard";
@@ -114,19 +115,27 @@ try {
 }
 $("stage").classList.toggle("flat", !viewer);          // without 3D there is still the picture
 
-// Every printed part by the name of its STL file: where it is, its colour, and how to turn it from the way it prints to the way it is used
+// Every printed part by the name of its STL file: where it is, its colour, and how to turn it from the way it prints to the way it is used.
+// Plates have no file here, the page draws them itself: with a thread in every hole a file has up to 62 MB
 const printed = {};
-for (const v of parts.flatMap(versions)) {
-  const file = v.model ?? (v.stl && `stl/${v.stl}.stl`);
-  if (file) printed[file.match(/([^/]+)\.stl$/)[1]] = { file, colour: types[v.type].colour, turn: v.turn };
+for (const { plate, print, stl, type, turn } of parts.flatMap(versions)) {
+  const colour = types[type].colour;
+  if (plate) printed[print] = { file: print, plate, colour };
+  else if (stl) printed[stl] = { file: `stl/${stl}.stl`, colour, turn };
 }
 const models = new Map();
-function load(file) {
-  if (!models.has(file)) models.set(file, fetch(file, { cache: "no-cache" }).then(answer => {     // no-cache: ask first whether it's still the same
-    if (!answer.ok) throw new Error(`${file}: ${answer.status}`);
-    return answer.arrayBuffer();
-  }).then(readModel).catch(error => { models.delete(file); throw error; }));
+function load({ file, plate }) {
+  if (!models.has(file)) models.set(file, (plate ? drawn(plate) : fetched(file)).catch(error => { models.delete(file); throw error; }));
   return models.get(file);
+}
+async function fetched(file) {
+  const answer = await fetch(file, { cache: "no-cache" });                      // no-cache: ask first whether it's still the same
+  if (!answer.ok) throw new Error(`${file}: ${answer.status}`);
+  return readModel(await answer.arrayBuffer());
+}
+async function drawn(plate) {
+  const plan = design(plate);
+  return assemble(draw(plan, true), places(plan));
 }
 
 let latest = 0;
@@ -135,17 +144,17 @@ async function show3D(items) {                         // items: as in scenes.js
   $("stage").classList.remove("ready");
   if (!viewer) return;
   const pieces = items.map(([name, ...moves]) => {
-    const { file = `web/models/${name}.stl`, colour, turn } = printed[name] ?? {};
-    return { file, colour, moves: turn ? [turn, ...moves] : moves };
+    const { file = `web/models/${name}.stl`, plate, colour, turn } = printed[name] ?? {};
+    return { file, plate, colour, moves: turn ? [turn, ...moves] : moves };
   });
-  const files = [...new Set(pieces.map(piece => piece.file))];
+  const files = [...new Map(pieces.map(piece => [piece.file, piece])).values()];
   let done = 0;
   const tell = () => { if (mine === latest) $("wait").textContent = `Printing it on your screen${files.length > 1 ? `, ${done} of ${files.length}` : ""}`; };
   tell();
   try {
-    await Promise.all(files.map(file => load(file).then(() => { done++; tell(); })));
+    await Promise.all(files.map(piece => load(piece).then(() => { done++; tell(); })));
     if (mine !== latest) return;
-    viewer.show(await Promise.all(pieces.map(async piece => ({ ...piece, model: await load(piece.file) }))));
+    viewer.show(await Promise.all(pieces.map(async piece => ({ ...piece, model: await load(piece) }))));
     if (mine !== latest) return;
     viewer.start(true);
     $("stage").classList.add("ready");
@@ -185,11 +194,11 @@ async function openMaker() {
 
 let now = null, choice = null;                         // the version on the stage, and what the visitor chose: true = "in use"
 
-function show(version) {
+function show(version, lone = false) {                 // lone: don't show it in use
   now = version;
-  const { name, type, text, facts, print, stl, scad, scene, guide, id, model, more, build = types[type].build } = version;
-  const alone = stl ?? model?.match(/([^/]+)\.stl$/)[1], own = Boolean(version.own);        // own: the visitors make it themselves
-  const inUse = Boolean(scene && (!alone || (choice ?? build)));     // build: a holder says more with its board or motor
+  const { name, type, text, facts, print, stl, scad, scene, guide, id, plate, more, build = types[type].build } = version;
+  const alone = plate ? print : stl, own = Boolean(version.own);        // own: the visitors make it themselves
+  const inUse = Boolean(scene && (!alone || (!lone && (choice ?? build))));      // build: a holder says more with its board or motor
   $("type").replaceChildren(dot(type), types[type].name);
   $("name").textContent = name;
   $("text").textContent = text;
@@ -201,7 +210,7 @@ function show(version) {
 
   const all = versions(parts.find(part => part.id === id));
   $("variants").replaceChildren(...(all.length > 1 ? all : []).map(v => {
-    const button = make("button", { type: "button", onclick: () => show(v) }, v.variant);
+    const button = make("button", { type: "button", onclick: () => show(v, v.scene === scene) }, v.variant);      // in the same build you wouldn't see any difference
     button.setAttribute("aria-pressed", v.variant === version.variant);
     return button;
   }), ...(more ? [make("a", { href: more }, "Your own size")] : []));
@@ -242,7 +251,7 @@ function route() {
   for (const [id, card] of cards) card.toggleAttribute("aria-current", id === target?.id);
   if (target && (target.id !== now?.id || target.own)) {
     const wanted = split($("search").value), all = versions(target);
-    show(all.reduce((best, v) => score(v, wanted) > score(best, wanted) ? v : best));
+    show(all.reduce((best, v) => score(v, wanted) > score(best, wanted) ? v : best, all.find(v => v.first) ?? all[0]));
   }
   if (cover) $("close").focus({ preventScroll: true });
   else if (was && !wide.matches) cards.get(was.id).focus({ preventScroll: true });

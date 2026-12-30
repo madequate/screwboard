@@ -2,11 +2,11 @@
 
 Everything you'd otherwise find out the hard way.
 
-**Boards:** [The screw](#the-screw) · [Corner piece and wedges](#corner-piece-and-wedges) · [Trays](#trays) · [Bars](#bars) · [Breadboards](#breadboards) · [Small boards and screens](#small-boards-and-screens) · [Tilting feet](#tilting-feet)
+**Boards:** [The screw](#the-screw) · [Corner piece and wedges](#corner-piece-and-wedges) · [Side screw](#side-screw) · [Vise](#vise) · [Fence](#fence) · [Trays](#trays) · [Bars](#bars) · [Breadboards](#breadboards) · [Small boards and screens](#small-boards-and-screens) · [Tilting feet](#tilting-feet)
 
-**Plates:** [Feet and levels](#feet-and-levels) · [Hinges](#hinges) · [An upright plate](#an-upright-plate) · [Two plates side by side](#two-plates-side-by-side)
+**Plates:** [Feet and levels](#feet-and-levels) · [Hinges](#hinges) · [An upright plate](#an-upright-plate) · [Two plates side by side](#two-plates-side-by-side) · [On a laser bed](#on-a-laser-bed)
 
-**Motors:** [Servo stand and gimbal](#servo-stand-and-gimbal) · [Standard servo](#standard-servo) · [A servo on its side](#a-servo-on-its-side) · [Motors](#motors) · [Steppers](#steppers) · [Round plate](#round-plate)
+**Motors:** [Servo stand](#servo-stand) · [Shaft or horn](#shaft-or-horn) · [Camera gimbal](#camera-gimbal) · [Sensor arm](#sensor-arm) · [Turntable](#turntable) · [Standard servo](#standard-servo) · [A servo on its side](#a-servo-on-its-side) · [Motors](#motors) · [Steppers](#steppers) · [Round plate](#round-plate)
 
 **Wires and power:** [Lever connectors](#lever-connectors) · [Jumper wires](#jumper-wires) · [Cables](#cables) · [Battery box](#battery-box)
 
@@ -20,9 +20,13 @@ Everything here is for both [kinds of plates](../README.md#two-kinds-of-plates).
 2. Put the part on the plate and turn the screw in with two fingers, four turns.
 3. Do the last bit with a PH2 screwdriver, gently. It's plastic. You're stronger than it is, no need to prove it.
 
-If a part has more than one screw, start all of them first and tighten them at the end. Ask anyone who has built a flat-pack wardrobe. Motor clamps and brackets have plain holes: there the screw simply goes through.
+If a part has more than one screw, start all of them first and tighten them at the end. Ask anyone who has built a flat-pack wardrobe. The fence, bars, motor clamps and motor brackets have plain holes: there the screw simply goes through.
 
 The holes of such a part are a little long, because it fits both kinds of plates. On an 8 mm plate the screws stand at the ends that are nearer to each other, on an 8.33 mm plate at the outer ends. You don't have to remember that. Put the part on the plate, and you can see which end has a hole below it.
+
+**The short screw** has the same thread and a wide, flat head. It's for places where the tall head would be in the way: beside the ears of a small servo, over a servo's horn, and in the vise. It has no thin neck, so it can't hang in a part. Keep a few spare ones, they're very good at hiding.
+
+**The full-thread screw** has no neck at all. In a plain hole the neck of the normal screw leaves nearly 1 mm of air, this one leaves 0.15 mm. Take it where nothing may shift: for the [fence](#fence), and if you like for bars and motor holders. Don't use it in a part that has a thread itself. It would sit in both threads at once, and the part would hang a little above the plate, however hard you turn.
 
 ## Corner piece and wedges
 
@@ -53,6 +57,67 @@ The edge must be free for about 26 mm where the wedge presses, 2 mm wide on both
 On an 8.33 mm plate the ESP32 and the Uno use the same holes. Only the relay board wants to be special: its wedges go into row 5, hole 5 and row 3, hole 8.
 
 ![An Arduino Uno on plate M](images/arduino-uno.jpg)
+
+## Side screw
+
+For a board with too little free edge for a wedge: a wedge wants 26 mm, this one 15. It takes the place of one wedge, and the corner piece on the other side stays. Here a screw does the pushing, and you decide how hard. Gently is fine. The board isn't trying to escape.
+
+| On the plate | Before it goes there |
+|:-:|:-:|
+| ![A screw that lies flat pushes a jaw against an ESP32 board](images/side-screw.jpg) | ![The jaw goes onto the tip of the long screw from the side](images/side-screw-apart.jpg) |
+
+1. Turn the long screw into the base until its tip comes out on the other side.
+2. Slide the jaw onto the tip from the side. The small knob on the tip goes into the slot, and the groove for the board points away from the base.
+3. Turn the long screw back until the jaw sits between the two round ends of the base. Now it can't fall off, not even if you try.
+4. Look for a row of holes 6 to 14 mm beside the edge of the board. There is always one. Screw the base down there with two normal screws, three holes apart, the jaw towards the board.
+5. Turn the long screw with two fingers until the jaw presses. One turn is 1.5 mm. No screwdriver here: it would win against the board, and against the tip of the screw.
+
+Put it near the edge of the plate if you can. There the head of the long screw stands in the open, and your fingers can get round it.
+
+**To take the board out,** turn the long screw back. It pulls the jaw away from the board.
+
+The free part of the edge has to be 2 mm wide on both faces of the board. The base is 34 mm long, so no socket should stick out over the edge there. For the thickness of the board and its solder joints it's the same as with the wedge.
+
+## Vise
+
+| A relay board | A pencil, for scale |
+|:-:|:-:|
+| ![A relay board between the jaws of the vise](images/vise.jpg) | ![A pencil stands in the notch of the fixed jaw](images/vise-pencil.jpg) |
+
+It holds things while you solder, glue or measure them. The jaws are only 10 mm high, so the soldering iron gets there from nearly every side.
+
+![The base with its long screw goes onto the jaw from above](images/vise-apart.jpg)
+
+1. Lay the moving jaw on the plate, its wide face away from the edge.
+2. Turn the long screw into the base until its tip comes out on the other side.
+3. Lower the base onto the jaw, so that the tip of the screw drops into the slot.
+4. Turn in two short screws, in the first row of the plate, 3 holes apart. The big knob now stands over the edge, and your fingers can get round it.
+5. Put the fixed jaw into any row, with two short screws. With the moving jaw all the way back, the gap should be up to 9 mm wider than the thing you want to hold. The jaw does the rest, 1.5 mm for every turn.
+
+Two fingers are enough for the knob. If you turn the screw back, the jaw comes along, and once the two short screws are in, nothing can fall off.
+
+- **Circuit boards** go into the groove that both jaws have, 1.0 to 1.7 mm thick.
+- **Round things** stand in the notch of the fixed jaw.
+- **Everything else** goes between the flat faces, up to 44 mm on plate S, 92 mm on M and 172 mm on L.
+
+Don't saw, drill or hammer in it. It's plastic, and so is the plate that has to take all of it. If you need the vise in the middle of a large plate, take the long screw of the [side screw](#side-screw) instead of its own: the head is small, so it doesn't need an edge.
+
+## Fence
+
+![Two fences make a corner on plate L, and a wooden sign lies in it](images/fence.jpg)
+
+A fence is a straight edge you push things against. Two of them make a corner, and every piece you put into it lies where the last one was. That's good for engraving and gluing, and for people whose parallel lines meet after 20 cm.
+
+1. Pick a number. The edge stands 9 mm plus that number away from the screws: number 1 is 10 mm, number 8 is 17 mm. For 5 to 8 turn the fence round. After 8 comes 1 again, one row of holes further.
+2. Take two [full-thread screws](#the-screw). One goes into a round hole, the other into a long hole with the same number. Look through the long hole and you'll see where its screw belongs.
+3. Turn both in until their heads touch the fence. Then tighten them in turns, a little on each side. The heads sink into their cones and pull the fence into place.
+4. For a corner, put a second fence across the end of the first one.
+
+The steps are 1 mm on both kinds of plates. Only from 8 to the next 1 it's 1.33 mm on an 8.33 mm plate.
+
+The round holes hold the fence, the long ones only give way along it, so the edge doesn't care which kind of plate you have. The normal screw fits too, but with that one the fence can shift until everything is tight.
+
+How exact it is depends on your printer. If a corner really has to be square, check it before you engrave fifty labels.
 
 ## Trays
 
@@ -88,9 +153,19 @@ The Pi Zero, exploded (it's fine), and in both directions:
 
 ## Bars
 
+![Two ESP32 boards with a bar between them](images/bar.jpg)
+
 A bar is a straight, fixed edge with the groove on both sides. Put it between two boards, or use it instead of the corner piece when a board is long. From the line of its screws to the edge of a board it's 5.1 mm (board 1.4 mm thick) or 5.3 mm (1.6 mm).
 
-`holes` in [`bar.scad`](../scad/bar.scad) makes longer ones.
+| Length | On the plate | Screws |
+|---|---|---|
+| 30 mm | 3 holes | 2 |
+| 46 mm | 5 holes | up to 3 |
+| 63 mm | 7 holes | up to 4 |
+| 80 mm | 9 holes | up to 5 |
+| 96 mm | 11 holes | up to 6 |
+
+Its holes are plain and a little long. So before you tighten the screws you can still push the bar against the board. `length` in [`bar.scad`](../scad/bar.scad) makes longer ones.
 
 ## Breadboards
 
@@ -154,8 +229,10 @@ If the click is too firm or too soft for you, change `finger` in [`tilting-foot.
 
 ![Two plates on standoffs](images/two-levels.jpg)
 
-- **Feet:** turn four standoffs into the plate from below.
-- **Second level:** turn standoffs into the plate from above, put the next plate on them, one screw in each. Two standoffs on each other give 40 mm of room.
+Standoffs are 12, 15, 20, 25, 30, 40 or 50 mm high. Measure the tallest thing that has to fit below, then remember the cables. In their trays an Arduino Uno wants 20 mm and a Raspberry Pi 5 wants 25 mm, and with jumper wires in it either of them wants 40 mm.
+
+- **Feet:** turn four standoffs into the plate from below. The low ones will do, unless a motor lives down there.
+- **Second level:** turn standoffs into the plate from above, put the next plate on them, one screw in each. Two standoffs on each other work too, their heights add up.
 - **Third level and more:** turn a long standoff through the upper plate until it hangs free in it, like a screw. Then turn it into the standoff below. It holds the plate, and the next level stands on it.
 
 One hole takes a foot or a pillar, but not both, so put the feet one hole further along. Or build it upside down, which sounds silly and looks better: short standoffs into the underside of the upper plate, then long ones through the lower plate into them. Now the long ones are the feet, in the same holes, and the top stays free of screws.
@@ -168,7 +245,7 @@ One hole takes a foot or a pillar, but not both, so put the feet one hole furthe
 |:-:|:-:|
 | ![Two plates, closed](images/hinge-closed.jpg) | ![The upper plate stands open](images/hinge-open.jpg) |
 
-Two hinges take the place of the two standoffs at the back. They come in the heights of one, two and three standoffs: 20, 40 and 60 mm.
+Two hinges take the place of the two standoffs at the back. They come in 20, 40 and 60 mm, and the standoffs in front have to be just as high. (60 mm is a 40 with a 20 on top.)
 
 1. New from the printer: turn the upper arm all the way, both ways. One thin layer breaks loose the first time. That's the plan, you didn't ruin it.
 2. Put the hinges into the last row of the lower plate, the small lip behind the plate's edge. Open them and screw them down from above.
@@ -198,21 +275,87 @@ Both plates end at the same height below, so everything stands flat on the table
 
 Put two plates edge to edge and join them with two bars, one screw in each plate. Exactly one row of holes is missing between them: from the last hole of one plate to the first of the other it's two steps. So you can go on counting as if nothing had happened. Between two 8.33 mm plates you'll see daylight, almost 1 mm of it. That's how it should be.
 
-## Servo stand and gimbal
+## On a laser bed
 
-You need two 9 g servos (SG90 or MG90) with the small screws for their shafts. They're in that little bag you were about to throw away. For the gimbal you also need a Raspberry Pi AI Camera.
+![Two pins above a small plate on a metal bed. One has a round tail, the other a flat one](images/laser-bed.jpg)
 
-**Servo stand**
+Two pins keep the plate in one place on a bed with an M6 hole every 25 mm, like the one in a laser engraver or on an optical table. Take the plate off, put it back next week, and everything on it lies where it was.
+
+> [!WARNING]
+> The plate is plastic. The beam melts it, and it can burn. Keep the beam on the thing you're engraving, and stay with the machine while it runs.
+
+1. Lay the plate on the bed, without feet, so that two holes of the same long row are above two holes of the bed. On an 8.33 mm plate that's every third one. On an 8 mm plate it only happens every 200 mm, so you need plate L (holes 1 and 26 of a row) or a longer one of [your own](https://madequate.github.io/screwboard/#your-plate).
+2. Turn the round pin into one of them from above, and the flat pin into the other one. The further apart they are, the better.
+3. Tighten both, gently. The head of the flat pin has two straight sides, and now they should lie along the row. If they don't, turn it a little until they do. Your eyes are exact enough for that.
+
+From now on the pins stay in the plate, and you only have to find the two holes.
+
+**Why one is flat:** a printed plate comes out a little shorter than it was drawn, plate L by about half a millimetre. With two round pins the second one wouldn't get into its hole. So the round one decides where the plate is, and the flat one only stops it from turning. Factories do it the same way, and they've had more practice than me.
+
+**How exact:** an M6 thread is 4.9 to 5.15 mm wide inside and the tails are 4.8 mm thick, so the plate can still move a little: up to 0.2 mm in each direction beside the pins, and up to 0.4 mm at the far end of the plate. If that's too much, push it the same way every time before you start. Then the gap is always on the same side.
+
+Nothing holds the plate down except its own weight. That's enough for a laser, because a laser doesn't push. It isn't enough for a machine that cuts, like a CNC router. And for smooth holes of 6 mm the pins are too thin.
+
+## Servo stand
+
+![A 9 g servo goes into its stand from above](images/servo-stand.jpg)
+
+For 9 g servos, shaft pointing up: SG90, MG90S and their many cousins, with a case of up to 12.5 × 23.5 mm and up to 20.7 mm from the ears down. No two makers agree where the holes in the ears belong, so this stand doesn't ask.
+
 1. Screw the stand to the plate with two screws. Its holes are 3 and 4 holes apart.
-2. Lead the cable out through the tunnel and drop the servo in from above. Its ears (the two tabs with the holes) lie on the two blocks.
-3. Turn in one screw beside each ear. The heads press the ears down.
+2. Lead the cable out through the tunnel and drop the servo in from above. Its ears (the two tabs with the holes) lie on the two towers.
+3. Turn in a [short screw](#the-screw) behind each ear. The heads press the ears down.
 
-**Gimbal**
-1. First let both servos turn to their middle position (90 degrees). Everybody forgets this once.
-2. Press the U on the shaft of the servo in the stand. Turn in the servo's small screw through the U.
-3. Press the shaft of the second servo into the leg of the U that has a hole. Turn in its small screw.
-4. Slide the camera holder on from the front, until the round knob of the U sits at the end of its slot. The lower ear of the servo goes into the hook.
-5. Turn in the first short screw beside the upper ear, then put the camera in and turn in the second one.
+Don't throw away the little bag that came with the servo. You'll need it in a minute.
+
+## Shaft or horn
+
+Everything a small servo turns comes in two versions. Here you see both from below, with the horn already in its place:
+
+![Two turntables from below: one with a round hole, one with a horn in its groove](images/shaft-or-horn.jpg)
+
+**On the shaft** you press the part straight onto the servo. The teeth of the shaft cut into the round hole. That's fewer pieces, and it sits 3 mm lower. If it turns on the shaft or doesn't go on at all, your servo is one of those with its own ideas. Then take the other version.
+
+**On the horn** it fits every servo, because the horn came with it. Take the horn with two arms.
+1. Lay it into the groove from below, its collar pointing away from the part.
+2. Turn in two short screws beside it. Their heads hold the arms in the groove. On the gimbal and the sensor arm their tips come out on the other side, and that's right.
+3. Put it on the servo.
+
+Either way the small screw from the bag goes in last, through the hole in the middle, and holds the part on the shaft. Before that, let the servo turn to its middle position (90 degrees), and put the part on so that it looks straight ahead. Everybody forgets this once.
+
+The groove takes arms 1.2 to 1.6 mm thick and, 8 mm from the middle, 3.8 to 6 mm wide.
+
+## Camera gimbal
+
+| Finished | In pieces |
+|:-:|:-:|
+| ![The gimbal on its servo stand, the camera looks ahead](images/gimbal.jpg) | ![U, servo, camera holder, camera and three short screws](images/gimbal-apart.jpg) |
+
+It turns and tilts a Raspberry Pi AI Camera. You need two 9 g servos and the [servo stand](#servo-stand).
+
+1. Let both servos turn to their middle position.
+2. Put the U on the servo in the stand, [on its shaft or on its horn](#shaft-or-horn), and turn in the small screw.
+3. The second servo goes into the leg of the U that has the same hole or groove as its bottom. Turn in its small screw from outside.
+4. Slide the camera holder on from the front. The lower ear of the servo goes into the hook. Turn in a short screw beside the upper ear.
+5. Turn a short screw through the other leg into the round hole of the holder, until its head touches the leg. The holder turns on it.
+6. Put the camera in, its lower edge first, and turn in the last short screw beside it.
+
+## Sensor arm
+
+![A distance sensor on a servo](images/sensor-arm.jpg)
+
+A small upright plate with the usual holes, for everything that should look around.
+
+1. Put it on the servo in the stand, [on its shaft or on its horn](#shaft-or-horn).
+2. The tray of the HC-SR04 goes on the top row. Its two screws are 5 holes apart and hold the tray and the sensor. The plug hangs down in front of the other rows.
+
+The other [small trays](#small-boards-and-screens) fit too. Leave the wires long enough for the whole turn, and don't put too much on it. A 9 g servo is stronger than it looks, but it isn't a crane.
+
+## Turntable
+
+![The longest bar on a turntable, as a barrier](images/turntable.jpg)
+
+A round plate for the top of a servo, with 16 holes. The ones in the middle row are missing, the servo is in the way there. Put it on [like the others](#shaft-or-horn), then screw on it what you like. In the picture that's the 96 mm bar, and now it's a barrier. Your toy cars will finally have to pay.
 
 ## Standard servo
 

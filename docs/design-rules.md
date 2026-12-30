@@ -16,7 +16,9 @@ These numbers make all Screwboard parts fit together. In the sources they are in
 
 The part has a thread too, which looks wrong, since the screw is supposed to clamp it. The trick is the screw's thin neck. Turn it through the part once and the neck sits in the part: the screw hangs in it and turns freely. Its thread is only in the plate, so the head really presses. With a longer or a shorter foot this stops working, so every foot is 6.0 high. No exceptions, not even for yours.
 
-A plain hole (`PLAIN_HOLE_R`, 3.3) works too. Motor holders have it, because their holes lie on their side in the print.
+A plain hole (`PLAIN_HOLE_R`, 3.3) works too. Motor holders have it, because their holes lie on their side in the print. Bars have it, because they can take more than two screws, and those are easier to start when the holes don't argue.
+
+If a part has to be exact, use the [full-thread screw](../scad/full-thread-screw.scad): plain hole with a radius of 3.25, and above it a steep cone, from radius 4.35 at z = 6 to 4.75 at z = 7.6. The head wedges itself into the cone and ends up in the same place every time. A flat cone of 45° sounds better, but in print it's a staircase, and a head on a stair can wander. [`fence.scad`](../scad/fence.scad) does it this way.
 
 ## Two screws or more
 
@@ -41,6 +43,16 @@ difference() {
 - A plain long hole is `long_hole(a, b) circle(PLAIN_HOLE_R)`. It ends 0.2 early on both sides, so the screw has less play there.
 - Two plain holes that are only two steps apart can stay round. Put them 16.33 apart (`2*BETWEEN`, half way between the two kinds): that's 0.17 wrong on both plates, and the screws have more play than that.
 - The two places may lie in any direction, as long as they move away from the other screw. In the [trays](../scad/tray.scad) each screw moves along its own edge of the board.
+
+## On a servo
+
+A part that a 9 g servo turns is one line, with [`scad/lib/on-servo.scad`](../scad/lib/on-servo.scad): `on_servo("shaft", thickness)` cuts the round hole for the bare shaft, `on_servo("horn", thickness)` the groove for the horn and the threads for its two short screws. The servo's shaft is the z axis, the part begins at z = 0.
+
+- Keep it light, the servo has to swing all of it around. For the shaft the part is 4 thick (`SHAFT_T`), for the horn 5 (`HORN_T`) and 14 wide (`HORN_W`).
+- On a horn the tips of the two short screws come out on the other side, up to 8 above the servo's side (`HORN_TIPS`).
+- 4.5 is thick enough for a hole with a thread, if nobody minds the tip of the screw behind it: three turns hold as much as the screw's neck.
+- A head of a short screw needs room with a radius of 5.8.
+- [`turntable.scad`](../scad/turntable.scad) is the shortest example.
 
 ## The edge of a board
 

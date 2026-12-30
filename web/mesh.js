@@ -78,8 +78,9 @@ export function prepare({ points, paint = [] }) {
   return { points, corners, lines: new Float32Array(lines) };
 }
 
-// One model from a body and the same piece at many places [x, y]. It is only shown once: the viewer forgets it after that
-export function scatter(body, piece, places) {
+// A plate of plate.js: its frame, and the same hole at many places [x, y]. It is only shown once: the viewer forgets it after that
+export function assemble({ frame, hole }, places) {
+  const body = prepare(loose(frame)), piece = prepare(loose(hole));
   const a = body.corners.byteLength, b = piece.corners.byteLength, corners = new Uint8Array(a + b * places.length), numbers = new Float32Array(corners.buffer);
   const lines = new Float32Array(body.lines.length + piece.lines.length * places.length);
   corners.set(new Uint8Array(body.corners));
@@ -95,6 +96,13 @@ export function scatter(body, piece, places) {
     }
   });
   return { points: body.points, corners: corners.buffer, lines, once: true };
+}
+// Points of every triangle, one after the other. The letters get darker, only here, so people can read them
+function loose({ points, triangles, letters = [] }) {
+  const all = new Float32Array(3 * triangles.length), paint = new Uint16Array(triangles.length / 3);
+  triangles.forEach((n, i) => { for (let k = 0; k < 3; k++) all[3 * i + k] = points[3 * n + k]; });
+  for (const [from, to] of letters) paint.fill(0x8000 | 10 << 10 | 10 << 5 | 10, from / 3, to / 3);
+  return { points: all, paint };
 }
 
 // paint: two bytes for every triangle. The files in web/models use them for the triangle's colour

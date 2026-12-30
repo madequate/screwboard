@@ -39,35 +39,35 @@
     {
       "id": "plate", "name": "Plate", "type": "plate",
       "line": "A plate with holes, and the holes have threads",
-      "text": "6 mm thick. The long side of S is as long as the short side of M, and the same goes for M and L, so you can start small and say that was the plan. The 8.33 mm ones are for laser beds and other things with a hole every 25 mm. All other parts fit both kinds, but two plates only fit each other if they're the same. Shown here with plain holes, to be nice to your browser. The print files have the threads.",
-      "more": "#your-plate?holes=20x12", "guide": "the-screw", "scad": "plate.scad", "scene": "overview", "turn": [180, 0, 0, 0, 0, 0],
+      "text": "6 mm thick. The long side of S is as long as the short side of M, and the same goes for M and L, so you can start small and say that was the plan. The 8.33 mm ones are for laser beds and other things with a hole every 25 mm. All other parts fit both kinds, but two plates only fit each other if they're the same. Zoom in, there really is a thread in every hole.",
+      "more": "#your-plate?holes=20x12", "guide": "the-screw", "scad": "plate.scad", "scene": "overview",
       "words": "base board baseplate grid spacing pitch",
       "variants": [
-        { "name": "S", "print": "plate-S", "stl": "plate-S", "model": "web/models/plate-S.stl", "words": "8 mm lego technic liftarm bitbeam gobilda rev duo makeblock tetrix ikea skadis cupboard system 32",
+        { "name": "S", "print": "plate-S", "stl": "plate-S", "plate": { "shape": "rectangle", "spacing": 8, "columns": 10, "rows": 6 }, "words": "8 mm lego technic liftarm bitbeam gobilda rev duo makeblock tetrix ikea skadis cupboard system 32",
           "facts": { "Size": "88 × 56 mm", "Holes": "10 × 6, one every 8 mm", "Weight": "17 g", "Boards": "up to 65 × 33 mm with corner and wedges" } },
-        { "name": "M", "print": "plate-M", "model": "web/models/plate-M.stl",
+        { "name": "M", "print": "plate-M", "plate": { "shape": "rectangle", "spacing": 8, "columns": 16, "rows": 10 },
           "facts": { "Size": "136 × 88 mm", "Holes": "16 × 10, one every 8 mm", "Weight": "42 g", "Boards": "up to 113 × 65 mm with corner and wedges" } },
-        { "name": "L", "print": "plate-L", "model": "web/models/plate-L.stl",
+        { "name": "L", "print": "plate-L", "plate": { "shape": "rectangle", "spacing": 8, "columns": 26, "rows": 16 },
           "facts": { "Size": "216 × 136 mm", "Holes": "26 × 16, one every 8 mm", "Weight": "102 g", "Boards": "up to 193 × 113 mm with corner and wedges" } },
-        { "name": "S 8.33 mm", "print": "plate-S-8.33", "stl": "plate-S-8.33", "model": "web/models/plate-S-8.33.stl", "scene": "starter-set-8.33", "words": "25 mm laser engraver bed galvo fiber uv fixture optical table bench m6 multiboard multibuild pegboard stemfie",
+        { "name": "S 8.33 mm", "print": "plate-S-8.33", "stl": "plate-S-8.33", "plate": { "shape": "rectangle", "spacing": 8.33, "columns": 10, "rows": 7 }, "scene": "starter-set-8.33", "words": "25 mm laser engraver bed galvo fiber uv fixture optical table bench m6 multiboard multibuild pegboard stemfie",
           "facts": { "Size": "91 × 66 mm", "Holes": "10 × 7, one every 8.33 mm", "Weight": "21 g", "Boards": "up to 68 × 43 mm with corner and wedges" } },
-        { "name": "M 8.33 mm", "print": "plate-M-8.33", "model": "web/models/plate-M-8.33.stl", "scene": null, "words": "25 mm vesa monitor fdmi",
+        { "name": "M 8.33 mm", "print": "plate-M-8.33", "plate": { "shape": "rectangle", "spacing": 8.33, "columns": 16, "rows": 10 }, "scene": null, "words": "25 mm vesa monitor fdmi",
           "facts": { "Size": "141 × 91 mm", "Holes": "16 × 10, one every 8.33 mm", "Weight": "45 g", "Boards": "up to 118 × 68 mm with corner and wedges" } },
-        { "name": "L 8.33 mm", "print": "plate-L-8.33", "model": "web/models/plate-L-8.33.stl", "scene": null, "words": "25 mm",
+        { "name": "L 8.33 mm", "print": "plate-L-8.33", "plate": { "shape": "rectangle", "spacing": 8.33, "columns": 25, "rows": 16 }, "scene": null, "words": "25 mm",
           "facts": { "Size": "216 × 141 mm", "Holes": "25 × 16, one every 8.33 mm", "Weight": "106 g", "Boards": "up to 193 × 118 mm with corner and wedges" } }
       ]
     },
     {
       "id": "round-plate", "name": "Round plate", "type": "plate",
       "line": "Your own robot vacuum, minus the vacuum",
-      "text": "Two micro motors go below it and their wheels run in the slots, so it turns on the spot. The rim slides along chair legs instead of getting stuck on them. The cat will hate it. Shown here with plain holes, the print file has the threads.",
+      "text": "Two micro motors go below it and their wheels run in the slots, so it turns on the spot. The rim slides along chair legs instead of getting stuck on them. The cat will hate it.",
       "facts": { "Wheels": "32 × 7 mm" },
-      "more": "#your-plate?shape=round&across=120&wheels=32x7", "scad": "round-plate.scad", "guide": "round-plate", "turn": [180, 0, 0, 0, 0, 0], "build": true,
+      "more": "#your-plate?shape=round&across=120&wheels=32x7", "scad": "round-plate.scad", "guide": "round-plate", "build": true,
       "words": "round circle disc robot base chassis rover car turntable",
       "variants": [
-        { "name": "8 mm", "print": "round-plate", "model": "web/models/round-plate.stl", "scene": "round-plate",
+        { "name": "8 mm", "print": "round-plate", "plate": { "shape": "round", "spacing": 8, "across": 144, "wheels": true, "wheel": 32, "tyre": 7 }, "scene": "round-plate",
           "facts": { "Size": "144 mm across, 6 mm thick", "Holes": "180, one every 8 mm", "Weight": "54 g" } },
-        { "name": "8.33 mm", "print": "round-plate-8.33", "model": "web/models/round-plate-8.33.stl", "words": "25 mm",
+        { "name": "8.33 mm", "print": "round-plate-8.33", "plate": { "shape": "round", "spacing": 8.33, "across": 146, "wheels": true, "wheel": 32, "tyre": 7 }, "words": "25 mm",
           "facts": { "Size": "146 mm across, 6 mm thick", "Holes": "172, one every 8.33 mm", "Weight": "55 g" } }
       ]
     },
@@ -80,20 +80,66 @@
       "turn": [180, 0, 0, 0, 0, 7], "words": "bolt thread fastener ph2 phillips"
     },
     {
+      "id": "short-screw", "name": "Short screw", "type": "screw",
+      "line": "For places where the tall one bumps its head",
+      "text": "The same thread and the same screwdriver, but its head is wide and flat. It holds a servo in its stand and a horn in its groove, and the vise wants four of them. It has no thin neck, so it can't hang in a part like the tall one. Print a few too many, this one does roll off the table.",
+      "facts": { "Head": "11 mm wide, 2.4 mm flat", "Thread": "8 mm long", "Weight": "0.5 g" },
+      "print": "short-screws", "stl": "short-screw", "scad": "short-screw.scad", "scene": "servo", "guide": "the-screw", "turn": [180, 0, 0, 0, 0, 2.4],
+      "words": "bolt flat low head servo gimbal horn vise axle"
+    },
+    {
+      "id": "full-thread-screw", "name": "Full-thread screw", "type": "screw",
+      "line": "For when a millimetre matters",
+      "text": "The normal screw has a thin neck, and in a plain hole that leaves nearly 1 mm of air. Here the thread goes all the way up and is a bit thicker, so only 0.15 mm is left and the part stays where you put it. The fence wants two of them, and bars and motor holders like them too. A part with a thread in its own holes needs the normal screw: this one would hold it up in the air.",
+      "facts": { "Head": "9 mm wide, 7 mm tall", "Thread": "12 mm long, all the way up", "Weight": "0.8 g" },
+      "print": "full-thread-screws", "stl": "full-thread-screw", "scad": "full-thread-screw.scad", "scene": "fence-100mm", "guide": "the-screw",
+      "turn": [180, 0, 0, 0, 0, 7], "words": "bolt precise exact accurate play slop wobble rattle neck fence ruler bar"
+    },
+    {
       "id": "standoff", "name": "Standoff", "type": "standoff",
       "line": "A foot or a pillar, depending on the side",
-      "text": "Turned in from below it's a foot. Turned in from above it carries the next plate, with a screw in its top. Two on each other give 40 mm of room, enough for an Arduino Uno and its cables.",
-      "facts": { "Height": "20 mm", "Weight": "2.5 g" },
-      "print": "screws-and-standoffs", "stl": "standoff", "scad": "standoff.scad", "scene": "levels", "guide": "feet-and-levels",
-      "turn": [180, 0, 0, 0, 0, 20], "words": "foot feet leg pillar spacer level double decker tower"
+      "text": "Turned in from below it's a foot. Turned in from above it carries the next plate, with a screw in its top. An Arduino Uno with its cables wants 40 mm. For everything else measure first, then take the next size up, because of the cables.",
+      "scad": "standoff.scad", "guide": "feet-and-levels",
+      "words": "foot feet leg pillar spacer level double decker tower height tall short",
+      "variants": [
+        { "name": "12 mm", "print": "standoffs-12mm", "stl": "standoff-12mm", "scene": "levels-12mm", "turn": [180, 0, 0, 0, 0, 12],
+          "facts": { "Height": "12 mm", "Weight": "1.4 g" } },
+        { "name": "15 mm", "print": "standoffs-15mm", "stl": "standoff-15mm", "scene": "levels-15mm", "turn": [180, 0, 0, 0, 0, 15],
+          "facts": { "Height": "15 mm", "Weight": "1.8 g" } },
+        { "name": "20 mm", "print": "standoffs-20mm", "stl": "standoff-20mm", "scene": "levels", "turn": [180, 0, 0, 0, 0, 20], "first": true,
+          "facts": { "Height": "20 mm", "Weight": "2.5 g" } },
+        { "name": "25 mm", "print": "standoffs-25mm", "stl": "standoff-25mm", "scene": "levels-25mm", "turn": [180, 0, 0, 0, 0, 25],
+          "facts": { "Height": "25 mm", "Weight": "3.2 g" } },
+        { "name": "30 mm", "print": "standoffs-30mm", "stl": "standoff-30mm", "scene": "levels-30mm", "turn": [180, 0, 0, 0, 0, 30],
+          "facts": { "Height": "30 mm", "Weight": "3.8 g" } },
+        { "name": "40 mm", "print": "standoffs-40mm", "stl": "standoff-40mm", "scene": "levels-40mm", "turn": [180, 0, 0, 0, 0, 40],
+          "facts": { "Height": "40 mm", "Weight": "5.2 g" } },
+        { "name": "50 mm", "print": "standoffs-50mm", "stl": "standoff-50mm", "scene": "levels-50mm", "turn": [180, 0, 0, 0, 0, 50],
+          "facts": { "Height": "50 mm", "Weight": "6.5 g" } }
+      ]
     },
     {
       "id": "standoff-long", "name": "Long standoff", "type": "standoff",
       "line": "For the third level and up",
-      "text": "Goes through a plate into the standoff below, holds that plate, and the next level stands on it.",
-      "facts": { "Height": "20 mm, and 12 mm of thread", "Weight": "2.6 g" },
-      "print": "screws-and-standoffs", "stl": "standoff-long", "scad": "standoff.scad", "scene": "levels", "guide": "feet-and-levels",
-      "turn": [180, 0, 0, 0, 0, 20], "words": "foot feet pillar spacer level tower"
+      "text": "It's the thread that's long. It goes through a plate into the standoff below, holds that plate, and the next level stands on it. Take the same height for all four corners, or your tower ends up in Pisa.",
+      "scad": "standoff.scad", "guide": "feet-and-levels",
+      "words": "foot feet pillar spacer level tower height tall short",
+      "variants": [
+        { "name": "12 mm", "print": "standoffs-12mm", "stl": "standoff-long-12mm", "scene": "levels-12mm", "turn": [180, 0, 0, 0, 0, 12],
+          "facts": { "Height": "12 mm, and 12 mm of thread", "Weight": "1.6 g" } },
+        { "name": "15 mm", "print": "standoffs-15mm", "stl": "standoff-long-15mm", "scene": "levels-15mm", "turn": [180, 0, 0, 0, 0, 15],
+          "facts": { "Height": "15 mm, and 12 mm of thread", "Weight": "2.0 g" } },
+        { "name": "20 mm", "print": "standoffs-20mm", "stl": "standoff-long-20mm", "scene": "levels", "turn": [180, 0, 0, 0, 0, 20], "first": true,
+          "facts": { "Height": "20 mm, and 12 mm of thread", "Weight": "2.6 g" } },
+        { "name": "25 mm", "print": "standoffs-25mm", "stl": "standoff-long-25mm", "scene": "levels-25mm", "turn": [180, 0, 0, 0, 0, 25],
+          "facts": { "Height": "25 mm, and 12 mm of thread", "Weight": "3.3 g" } },
+        { "name": "30 mm", "print": "standoffs-30mm", "stl": "standoff-long-30mm", "scene": "levels-30mm", "turn": [180, 0, 0, 0, 0, 30],
+          "facts": { "Height": "30 mm, and 12 mm of thread", "Weight": "4.0 g" } },
+        { "name": "40 mm", "print": "standoffs-40mm", "stl": "standoff-long-40mm", "scene": "levels-40mm", "turn": [180, 0, 0, 0, 0, 40],
+          "facts": { "Height": "40 mm, and 12 mm of thread", "Weight": "5.3 g" } },
+        { "name": "50 mm", "print": "standoffs-50mm", "stl": "standoff-long-50mm", "scene": "levels-50mm", "turn": [180, 0, 0, 0, 0, 50],
+          "facts": { "Height": "50 mm, and 12 mm of thread", "Weight": "6.6 g" } }
+      ]
     },
     {
       "id": "hinge", "name": "Hinge", "type": "standoff",
@@ -120,6 +166,19 @@
       "words": "bracket corner 90 degrees vertical wall front panel box l"
     },
     {
+      "id": "bed-pin", "name": "Bed pins", "type": "standoff",
+      "line": "For a plate that knows its place",
+      "text": "They go through the plate from above and into two holes of a laser bed or an optical table. Take the plate off, put it back next week, and everything on it lies where it was. One pin has a flat tail, because a printed plate is never exactly as long as it should be, and with two round pins the second one wouldn't fit. If you have a laser, keep the beam off the plate: it's plastic, so it melts and can burn.",
+      "facts": { "Bed": "M6 holes, 25 mm apart", "Plate": "8.33 mm: any size. 8 mm: L, or your own if it's long enough", "You need": "1 round and 1 flat for each plate" },
+      "print": "bed-pins", "scad": "bed-pin.scad", "scene": "laser-bed", "guide": "on-a-laser-bed",
+      "turn": [180, 0, 0, 0, 0, 2.4],
+      "words": "laser engraver engraving bed optical table breadboard m6 align alignment dowel register registration repeat position locate locating galvo fiber uv 25 mm fixture",
+      "variants": [
+        { "name": "Round", "stl": "bed-pin", "facts": { "Tail": "4.8 mm thick, 6 mm long", "Weight": "0.55 g" } },
+        { "name": "Flat", "stl": "bed-pin-flat", "facts": { "Tail": "4.8 × 1.8 mm, 6 mm long", "Weight": "0.45 g" } }
+      ]
+    },
+    {
       "id": "corner", "name": "Corner piece", "type": "board",
       "line": "Holds a corner, just the one",
       "text": "Two wedges do the rest, and together they hold nearly any board, with or without holes. Put it beside the USB socket: then it takes the pull when somebody forgets that the cable is plugged in.",
@@ -134,6 +193,51 @@
       "facts": { "Size": "31 × 19 mm", "Weight": "1.9 g", "Screws": "1", "Boards": "1.0 to 1.7 mm thick, 3 mm of room below" },
       "print": "starter-set", "stl": "wedge", "scad": "wedge.scad", "scene": "starter-set", "guide": "corner-piece-and-wedges",
       "turn": [0, 0, 180, 0, 0, 0], "words": "esp32 devkit relay module arduino uno pcb clamp holder any"
+    },
+    {
+      "id": "side-screw", "name": "Side screw", "type": "board",
+      "line": "The vise in travel size",
+      "text": "Turn the screw that lies flat and the jaw pushes your board, 1.5 mm for every turn, which is more fun than it should be. Turn it back and the jaw comes along. Use two fingers and no screwdriver, the board didn't do anything to you.",
+      "facts": { "Size": "34 × 27 mm", "Weight": "2.8 g", "Screws": "2, 24 mm apart, and a long one of its own", "Free edge": "15 mm, a wedge wants 26", "Boards": "1.0 to 1.7 mm thick, 3 mm of room below" },
+      "print": "side-screws", "scad": "side-screw.scad", "scene": "side-screw", "guide": "side-screw",
+      "words": "esp32 devkit relay module arduino uno pcb clamp holder any vise vice",
+      "variants": [
+        { "name": "Base", "stl": "side-screw-base" },
+        { "name": "Jaw", "stl": "side-screw-jaw", "turn": [0, 90, 0, -7.2, 0, 0] },
+        { "name": "Long screw", "type": "screw", "stl": "side-screw-long-screw", "turn": [-90, 0, 0, 0, -7, 0] }
+      ]
+    },
+    {
+      "id": "vise", "name": "Vise", "type": "board",
+      "line": "The third hand you always wanted, only flat",
+      "text": "The screw lies on the plate and pushes one jaw, 1.5 mm for every turn. The other jaw goes into any row you like, so it takes everything from a pencil to a bar of chocolate, which won't be there for long. Circuit boards go into the groove, round things into the notch.",
+      "facts": { "Jaws": "52 mm long, 10 mm high", "Opens to": "44 mm on plate S, 92 mm on M, 172 mm on L", "Weight": "21 g with its screws", "Screws": "4 short ones, and a thick one of its own" },
+      "print": "vise", "scad": "vise.scad", "scene": "vise", "guide": "vise",
+      "words": "vice clamp jaw bench hold holder workpiece grip third hand soldering solder pcb any board tube round",
+      "variants": [
+        { "name": "Base", "stl": "vise-base" },
+        { "name": "Moving jaw", "stl": "vise-jaw" },
+        { "name": "Fixed jaw", "stl": "vise-fixed-jaw" },
+        { "name": "Long screw", "type": "screw", "stl": "vise-screw", "turn": [180, 0, 0, 0, 0, 8] }
+      ]
+    },
+    {
+      "id": "fence", "name": "Fence", "type": "board",
+      "line": "A straight edge. Cows are on their own",
+      "text": "The plate has a hole every 8 mm, but this edge moves in steps of 1 mm: pick a number and put both screws into the holes with that number. Two fences make a corner, and then every piece lies where the last one was. Somebody with a laser asked for it, and it's just as good for gluing, cutting paper and drawing straight lines.",
+      "facts": { "Step": "1 mm" },
+      "scad": "fence.scad", "guide": "fence",
+      "words": "ruler straight edge stop margin align alignment laser engraver engraving jig template repeat square corner position precise exact millimetre millimeter",
+      "variants": [
+        { "name": "100 mm", "print": "fence-100mm", "stl": "fence-100mm", "scene": "fence-100mm",
+          "facts": { "Size": "100 × 27 mm, 7.6 mm high", "Weight": "12.7 g", "Screws": "2 with a full thread, 6 holes apart", "Plate": "S or larger" } },
+        { "name": "150 mm", "print": "fence-150mm", "stl": "fence-150mm", "scene": "fence-150mm",
+          "facts": { "Size": "150 × 27 mm, 7.6 mm high", "Weight": "18 g", "Screws": "2 with a full thread, 11 holes apart", "Plate": "M or larger" } },
+        { "name": "200 mm", "print": "fence-200mm", "stl": "fence-200mm", "scene": "fence-200mm",
+          "facts": { "Size": "200 × 27 mm, 7.6 mm high", "Weight": "23 g", "Screws": "2 with a full thread, 18 holes apart (17 on an 8.33 mm plate)", "Plate": "L" } },
+        { "name": "250 mm", "print": "fence-250mm", "stl": "fence-250mm", "scene": "fence-250mm",
+          "facts": { "Size": "250 × 27 mm, 7.6 mm high", "Weight": "28 g", "Screws": "2 with a full thread, 25 holes apart (24 on an 8.33 mm plate)", "Plate": "L, where it sticks out a little, or your own" } }
+      ]
     },
     {
       "id": "tray-pi-3-4-5", "name": "Tray for Raspberry Pi 3, 4 and 5", "type": "board",
@@ -170,10 +274,21 @@
     {
       "id": "bar", "name": "Bar", "type": "board",
       "line": "A fixed edge for two boards",
-      "text": "Put it between two boards, or use it instead of the corner piece when a board is long. It just stands there, the wedges on the other sides do the pressing. Two bars also join two plates side by side, for when L wasn't large enough.",
-      "facts": { "Size": "30 × 13 mm", "Weight": "1.6 g", "Screws": "2" },
-      "print": "bars", "stl": "bar", "scad": "bar.scad", "scene": "two-plates", "guide": "bars",
-      "words": "join connect link plates rail two boards long"
+      "text": "Put it between two boards, or use it instead of the corner piece when a board is long. It just stands there, the wedges on the other sides do the pressing. Two short bars also join two plates side by side, for when L wasn't large enough.",
+      "scad": "bar.scad", "guide": "bars",
+      "words": "join connect link plates rail two boards long length edge",
+      "variants": [
+        { "name": "30 mm", "print": "bars-30mm", "stl": "bar-30mm", "scene": "two-plates",
+          "facts": { "Size": "29.5 × 12.8 mm", "Weight": "1.7 g", "Covers": "3 holes of the plate", "Screws": "2" } },
+        { "name": "46 mm", "print": "bars-46mm", "stl": "bar-46mm", "scene": "bar-46mm",
+          "facts": { "Size": "46.1 × 12.8 mm", "Weight": "2.9 g", "Covers": "5 holes of the plate", "Screws": "up to 3" } },
+        { "name": "63 mm", "print": "bars-63mm", "stl": "bar-63mm", "scene": "bar-63mm",
+          "facts": { "Size": "62.8 × 12.8 mm", "Weight": "4.1 g", "Covers": "7 holes of the plate", "Screws": "up to 4" } },
+        { "name": "80 mm", "print": "bars-80mm", "stl": "bar-80mm", "scene": "bar-80mm",
+          "facts": { "Size": "79.5 × 12.8 mm", "Weight": "5.2 g", "Covers": "9 holes of the plate", "Screws": "up to 5" } },
+        { "name": "96 mm", "print": "bars-96mm", "stl": "bar-96mm", "scene": "bar-96mm",
+          "facts": { "Size": "96.1 × 12.8 mm", "Weight": "6.3 g", "Covers": "11 holes of the plate", "Screws": "up to 6" } }
+      ]
     },
     {
       "id": "sticky-foot", "name": "Sticky foot", "type": "board",
@@ -221,10 +336,10 @@
     {
       "id": "servo-stand", "name": "Servo stand", "type": "servo",
       "line": "For a 9 g servo, its shaft pointing up",
-      "text": "Two screws hold the stand, two more press on the ears of the servo, the two tabs with the holes. The cable leaves through a tunnel.",
-      "facts": { "Size": "35 × 43 mm, 21 mm high", "Weight": "6.4 g", "Screws": "4", "Servo": "SG90 or MG90" },
-      "print": "servo-stand-and-gimbal", "stl": "servo-stand", "scad": "servo-stand.scad", "scene": "servo", "guide": "servo-stand-and-gimbal",
-      "words": "sg90 mg90 mg90s micro servo mount pan"
+      "text": "Two screws hold the stand, two short ones press on the ears of the servo, the two tabs with the holes. The cable leaves through a tunnel. What the servo turns is up to you: a camera, a sensor, or a plate with something silly on it.",
+      "facts": { "Size": "35 × 49 mm, 23 mm high", "Weight": "7.6 g", "Screws": "2, and 2 short ones", "Servo": "SG90, MG90S and others with a case up to 12.5 × 23.5 mm" },
+      "print": "servo-stand", "stl": "servo-stand", "scad": "servo-stand.scad", "scene": "servo", "guide": "servo-stand",
+      "words": "sg90 mg90 mg90s micro servo mount pan corona"
     },
     {
       "id": "servo-stand-standard", "name": "Standard servo stand", "type": "servo",
@@ -251,13 +366,44 @@
       "id": "gimbal", "name": "Camera gimbal", "type": "servo",
       "line": "The reason all of this exists",
       "text": "I only wanted a camera that turns and tilts. The other parts on this page sort of happened. The U sits on the servo in the stand, the second servo tilts the camera holder, and the Raspberry Pi AI Camera looks where you tell it to.",
-      "facts": { "Weight": "13.7 g, without servos", "Also needed": "servo stand, two 9 g servos (SG90 or MG90)" },
-      "print": "servo-stand-and-gimbal", "scene": "gimbal", "guide": "servo-stand-and-gimbal",
-      "words": "pan tilt turret camera ai imx500 sg90 mg90 servo raspberry pi",
+      "facts": { "Also needed": "servo stand, two 9 g servos (SG90 or MG90S)" },
+      "guide": "camera-gimbal",
+      "words": "pan tilt turret camera ai imx500 sg90 mg90 servo raspberry pi horn arm",
       "variants": [
-        { "name": "U", "stl": "gimbal-u", "scad": "gimbal/u.scad", "turn": [-90, 0, 0, 0, -5, 0] },
-        { "name": "Camera holder", "stl": "gimbal-camera-holder", "scad": "gimbal/camera-holder.scad", "turn": [90, 0, 0, 0, 17.8, 0] },
-        { "name": "Short screw", "type": "screw", "stl": "gimbal-short-screw", "scad": "gimbal/short-screw.scad", "turn": [180, 0, 0, 0, 0, 2.4] }
+        { "name": "U, on the shaft", "print": "servo-stand-and-gimbal", "stl": "gimbal-u", "scad": "gimbal/u.scad", "scene": "gimbal", "turn": [-90, 0, 0, 0, -6, 0],
+          "facts": { "Weight": "13 g with the camera holder", "Sits": "on the bare shafts of the servos" } },
+        { "name": "U, on the horn", "print": "servo-stand-and-gimbal-horn", "stl": "gimbal-u-horn", "scad": "gimbal/u.scad", "scene": "gimbal-horn", "turn": [-90, 0, 0, 0, -7, 0],
+          "facts": { "Weight": "16 g with the camera holder", "Sits": "on the horns from the servos' bags" } },
+        { "name": "Camera holder", "print": "servo-stand-and-gimbal", "stl": "gimbal-camera-holder", "scad": "gimbal/camera-holder.scad", "scene": "gimbal", "turn": [90, 0, 0, 0, 21, 0],
+          "facts": { "Weight": "7.1 g", "Camera": "Raspberry Pi AI Camera" } }
+      ]
+    },
+    {
+      "id": "sensor-arm", "name": "Sensor arm", "type": "servo",
+      "line": "Gives your distance sensor a neck",
+      "text": "A small upright plate on a servo, with the usual holes. The tray for the HC-SR04 fits on it, and so does nearly everything else that has screws. Now your robot can look left and right before it crosses the living room.",
+      "facts": { "Size": "50 × 19 mm, 26 mm high", "Also needed": "servo stand, a 9 g servo" },
+      "scad": "sensor-arm.scad", "guide": "sensor-arm", "turn": [0, -90, 0, 12.1, 0, 0],
+      "words": "ultrasonic distance hc-sr04 hcsr04 pan turn scan radar lidar qwiic horn servo sg90 bracket 90 degrees",
+      "variants": [
+        { "name": "On the shaft", "print": "sensor-arm", "stl": "sensor-arm", "scene": "sensor-arm",
+          "facts": { "Holes": "16", "Weight": "5.4 g", "Sits": "on the bare shaft of the servo" } },
+        { "name": "On the horn", "print": "sensor-arm-horn", "stl": "sensor-arm-horn", "scene": "sensor-arm-horn",
+          "facts": { "Holes": "14", "Weight": "6.8 g", "Sits": "on the horn from the servo's bag" } }
+      ]
+    },
+    {
+      "id": "turntable", "name": "Turntable", "type": "servo",
+      "line": "A tiny stage with a servo below it",
+      "text": "Whatever has screws can ride on it. With the longest bar it's a barrier for toy cars, and with a screen it's a robot that shakes its head at you. A normal servo turns half way round and back again, so nobody gets dizzy.",
+      "facts": { "Holes": "16", "Also needed": "servo stand, a 9 g servo" },
+      "scad": "turntable.scad", "guide": "turntable",
+      "words": "rotate rotary disc round table platform pan barrier gate pointer horn servo sg90",
+      "variants": [
+        { "name": "On the shaft", "print": "turntable", "stl": "turntable", "scene": "turntable", "turn": [180, 0, 0, 0, 0, 6],
+          "facts": { "Size": "46 mm across, 6 mm thick", "Weight": "6.9 g", "Sits": "on the bare shaft of the servo" } },
+        { "name": "On the horn", "print": "turntable-horn", "stl": "turntable-horn", "scene": "turntable-horn", "turn": [180, 0, 0, 0, 0, 8],
+          "facts": { "Size": "46 mm across, 8 mm thick", "Weight": "7.2 g", "Sits": "on the horn from the servo's bag" } }
       ]
     },
     {

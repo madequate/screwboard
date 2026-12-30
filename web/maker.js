@@ -3,7 +3,7 @@
 
 import { design, draw, whole, places, long, gap, grams, wheelSlots } from "./plate.js";
 import { known, missing } from "./letters.js";
-import { prepare, scatter } from "./mesh.js";
+import { assemble } from "./mesh.js";
 import { stl, threeMF } from "./save.js";
 
 const START = { shape: "rectangle", spacing: 8, columns: 12, rows: 8, arm: 3, across: 144, wheels: false, wheel: 32, tyre: 7, text: "" };
@@ -93,24 +93,14 @@ export function createMaker(form, stage) {
     for (const part of form.querySelectorAll("[data-for]")) part.hidden = !part.dataset.for.split(" ").some(name => now.includes(name));
 
     plan = design(plate);
-    const { holes, size } = plan, thread = holes.length <= (fine ? 220 : 60);
-    if (stage.viewer) {
-      const { frame, hole } = draw(plan, thread);
-      stage.viewer.show([{ model: scatter(prepare(loose(frame)), prepare(loose(hole)), places(plan)), colour: "#9fa4a7" }]);
-    }
+    const { holes, size } = plan, thread = holes.length <= (fine ? 450 : 60);
+    stage.viewer?.show([{ model: assemble(draw(plan, thread), places(plan)), colour: "#9fa4a7" }]);
     stage.numbers(`${round ? plate.across : size.map(v => Math.round(v)).join(" × ")} mm, ${holes.length} holes, about ${Math.max(1, Math.round(grams(plan)))} g`);
     const board = size.map(v => Math.round(v - 23));   // the largest one that a corner piece and two wedges hold
     stage.note(strange ? `My box of letters has no ${strange}, so I left that out.` : plate.text && !plan.written ? "That's too long for this edge. It stays blank until you cut it down."
       : spot().taken ? "Your printer cuts its filament in the front left corner, so put this plate as far back and to the right as it goes."
       : shape === "rectangle" && Math.min(...board) > 9 ? `Holds boards up to ${board.join(" × ")} mm, with a corner piece and two wedges.` : "");
   }
-  // Points of every triangle, one after the other. The letters get darker, only here, so people can read them
-  const loose = ({ points, triangles, letters = [] }) => {
-    const all = new Float32Array(3 * triangles.length), paint = new Uint16Array(triangles.length / 3);
-    triangles.forEach((n, i) => { for (let k = 0; k < 3; k++) all[3 * i + k] = points[3 * n + k]; });
-    for (const [from, to] of letters) paint.fill(0x8000 | 10 << 10 | 10 << 5 | 10, from / 3, to / 3);
-    return { points: all, paint };
-  };
 
   form.addEventListener("submit", event => event.preventDefault());
   form.addEventListener("input", ({ target }) => {

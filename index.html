@@ -10,7 +10,7 @@
 <meta property="og:image" content="https://madequate.github.io/screwboard/docs/images/overview.jpg">
 <link rel="icon" href="web/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="web/icon.png">
-<link rel="stylesheet" href="web/style.css">
+<link rel="stylesheet" href="web/style.css?v=0a0635">
 </head>
 <body>
 
@@ -111,6 +111,19 @@
   </div>
 </aside>
 
-<script type="module" src="web/catalogue.js"></script>
+<!-- The stamp behind each file changes with every update, so a browser that was here before never mixes old files with new ones -->
+<script type="importmap">
+{ "imports": {
+  "./web/fill.js": "./web/fill.js?v=0a0635",
+  "./web/letters.js": "./web/letters.js?v=0a0635",
+  "./web/maker.js": "./web/maker.js?v=0a0635",
+  "./web/mesh.js": "./web/mesh.js?v=0a0635",
+  "./web/plate.js": "./web/plate.js?v=0a0635",
+  "./web/save.js": "./web/save.js?v=0a0635",
+  "./web/shaders.js": "./web/shaders.js?v=0a0635",
+  "./web/viewer.js": "./web/viewer.js?v=0a0635"
+} }
+</script>
+<script type="module" src="web/catalogue.js?v=0a0635"></script>
 </body>
 </html>

@@ -6,7 +6,8 @@ import { createViewer } from "./viewer.js";
 
 const GITHUB = "https://github.com/madequate/screwboard";
 const $ = id => document.getElementById(id);
-const json = file => fetch(file).then(answer => answer.json());
+const STAMP = new URL(import.meta.url).search;         // index.html gives it to every file, see there
+const json = file => fetch(file + STAMP).then(answer => answer.json());
 const make = (tag, values, ...inside) => {
   const element = Object.assign(document.createElement(tag), values);
   element.append(...inside);
@@ -121,7 +122,7 @@ for (const v of parts.flatMap(versions)) {
 }
 const models = new Map();
 function load(file) {
-  if (!models.has(file)) models.set(file, fetch(file).then(answer => {
+  if (!models.has(file)) models.set(file, fetch(file, { cache: "no-cache" }).then(answer => {     // no-cache: ask first whether it's still the same
     if (!answer.ok) throw new Error(`${file}: ${answer.status}`);
     return answer.arrayBuffer();
   }).then(readModel).catch(error => { models.delete(file); throw error; }));

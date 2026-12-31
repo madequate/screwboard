@@ -2,7 +2,7 @@
 
 Everything you'd otherwise find out the hard way.
 
-**Boards:** [The screw](#the-screw) · [Corner piece and wedges](#corner-piece-and-wedges) · [Side screw](#side-screw) · [Vise](#vise) · [Fence](#fence) · [Trays](#trays) · [Bars](#bars) · [Breadboards](#breadboards) · [Small boards and screens](#small-boards-and-screens) · [Tilting feet](#tilting-feet) · [Boards with pins below](#boards-with-pins-below)
+**Boards:** [The screw](#the-screw) · [Corner piece and wedges](#corner-piece-and-wedges) · [Side screw](#side-screw) · [Vise](#vise) · [Vise to go](#vise-to-go) · [Fence](#fence) · [Rest](#rest) · [Trays](#trays) · [Bars](#bars) · [Breadboards](#breadboards) · [Small boards and screens](#small-boards-and-screens) · [Tilting feet](#tilting-feet) · [Boards with pins below](#boards-with-pins-below)
 
 **Plates:** [Feet and levels](#feet-and-levels) · [Hinges](#hinges) · [An upright plate](#an-upright-plate) · [A plate on legs](#a-plate-on-legs) · [Two plates side by side](#two-plates-side-by-side) · [On a laser bed](#on-a-laser-bed)
 
@@ -108,7 +108,29 @@ Two fingers are enough for the knob. If you turn the screw back, the jaw comes a
 - **Round things** stand in the notch of the fixed jaw.
 - **Everything else** goes between the flat faces, up to 44 mm on plate S, 92 mm on M and 172 mm on L.
 
-Don't saw, drill or hammer in it. It's plastic, and so is the plate that has to take all of it. If you need the vise in the middle of a large plate, take the long screw of the [side screw](#side-screw) instead of its own: the head is small, so it doesn't need an edge.
+Don't saw, drill or hammer in it. It's plastic, and so is the plate that has to take all of it. If you need this vise in the middle of a large plate, take the long screw of the [side screw](#side-screw) instead of its own: the head is small, so it doesn't need an edge. Or take the next one, which was made for the middle.
+
+## Vise to go
+
+![The vise to go on plate M, with a relay board between its jaws](images/vise-to-go.jpg)
+
+This one is a single piece. It stands anywhere on the plate, and when you take it off, everything you've put in it comes along. That's good for glue that has to dry, for jobs that take a week, and for whoever wants the plate back now.
+
+![The jaw above the four notches in the body](images/vise-to-go-apart.jpg)
+
+1. Turn the thick screw into the body until its thin tip has come out on the other side of the block.
+2. Lower the jaw into the body from above, close to the block, the side with the groove away from the screw. If it doesn't go all the way down, turn the screw a little until its tip finds the slot in the jaw.
+3. Hold the jaw down and turn the screw. After one turn the jaw has left its notches and can't come out any more.
+4. Put the vise on the plate and turn in two [normal screws](#the-screw), 4 holes apart.
+5. Turn the big knob. One turn is 3 mm, and two fingers are enough.
+
+**To take it off,** undo the two screws until they turn freely, and lift. They hang in the vise, so you can't lose them. If the vise should stand on a bare table, take them out, or it wobbles on their tips.
+
+- **Circuit boards** go into the groove that both jaws have, 1.0 to 1.7 mm thick. They can be longer than the jaws.
+- **Round things** stand in the notch of the fixed jaw.
+- **Everything else** goes between the flat faces, up to 30 mm. For more than that, or if the soldering iron needs jaws that are only 10 mm high, take [the other vise](#vise).
+
+It's as much plastic as the other one, so no saw, no drill and no hammer here either.
 
 ## Fence
 
@@ -126,6 +148,32 @@ The steps are 1 mm on both kinds of plates. Only from 8 to the next 1 it's 1.33 
 The round holes hold the fence, the long ones only give way along it, so the edge doesn't care which kind of plate you have. The normal screw fits too, but with that one the fence can shift until everything is tight.
 
 How exact it is depends on your printer. If a corner really has to be square, check it before you engrave fifty labels.
+
+## Rest
+
+![A wooden sign with a slanted front leans on two rests, and its front is level](images/rest.jpg)
+
+A rest holds up one edge of something, as high as you like. It's an L that sits on the head of a screw and turns freely. The edge lies on its short side and leans against the tall one. So something slanted can lie level, for example the front of a desk sign that has to go under a laser. Take two of them for a long edge, and a [fence](#fence) on the other side.
+
+1. Turn a standoff into the plate, below the edge you want to hold up.
+2. Turn the nut onto a [full-thread screw](#the-screw), all the way up to its head, and the screw into the standoff.
+3. Put the L on the head.
+4. Turn the head until the height is right, one turn is 1.5 mm. If your fingers don't fit below the L, a PH2 screwdriver does, from above through its hole.
+5. Turn the nut down until it sits tight on the standoff. Without it the L gives way a little, to every side.
+
+| Standoff | Height of the short side |
+|---|---|
+| 12 mm | 25 to 28 mm |
+| 15 mm | 28 to 31 mm |
+| 20 mm | 33 to 36 mm |
+| 25 mm | 38 to 41 mm |
+| 30 mm | 43 to 46 mm |
+| 40 mm | 53 to 56 mm |
+| 50 mm | 63 to 66 mm |
+
+For the heights in between, put it on a [lift](cogs-and-games.md#lift) instead of a standoff.
+
+A rest is good at being leaned against. Don't press hard, the higher it stands the more it bends.
 
 ## Trays
 

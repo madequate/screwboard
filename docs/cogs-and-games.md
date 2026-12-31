@@ -2,7 +2,7 @@
 
 Things that turn, and a few that fly. Most of them work without electricity, so for once it can't be the battery.
 
-**Cogs:** [Cogs](#cogs) · [Rod and lever](#rod-and-lever) · [Rack](#rack) · [Crane](#crane) · [Clock spring](#clock-spring) · [A motor for the cogs](#a-motor-for-the-cogs)
+**Cogs:** [Cogs](#cogs) · [Rod and lever](#rod-and-lever) · [Rack](#rack) · [Crane](#crane) · [Lift](#lift) · [Clock spring](#clock-spring) · [A motor for the cogs](#a-motor-for-the-cogs)
 
 **Games:** [Marble run](#marble-run) · [Catapult](#catapult) · [Pegs](#pegs) · [Faces](#faces)
 
@@ -84,6 +84,27 @@ You need plate L with two legs, the [rope drum](../3mf/rope-drum.3mf) with its p
 **To let it down,** crank a tiny bit further, lift the pawl with a finger, and let the crank back slowly.
 
 By my sums the crane falls over sideways with about 150 g in the bucket. For more than that, first put something heavy on the foot of the left leg.
+
+## Lift
+
+![Two lifts carry plate S with a camera on it, and one crank turns both](images/lift.jpg)
+
+It stands in any hole of the plate, and on top it has the same hole again. So everything you'd put on the plate can go up there, and with two lifts even the plate itself.
+
+![Left to right: the pin, the cog on it, the post all the way down, and all the way up](images/lift-apart.jpg)
+
+1. Put the cog on the plate and push the pin through it, its square end up. Turn the pin in until it stops, a PH2 screwdriver does the last bit. The cog still turns.
+2. Put the post on the square pin and turn the cog to the left. It takes the post and winds it all the way down.
+3. Turn the cog to the right (clockwise), and the post goes up: 4 mm for every turn, so three teeth are 1 mm.
+4. Now screw something on top.
+
+There are two sizes, one from 22 to 30 mm high and one from 30 to 46 mm. If you go on turning, the post comes off its square a few millimetres further up and turns along with the cog. Nothing breaks, that's just its way of saying no.
+
+**With a crank:** the lift has 12 teeth, and it sits as far from the other cogs as [the table](#cogs) says. Crank to the left on the cog beside it, and the lift goes up. To go down, turn the cogs with your fingers, because to the right the crank handle comes undone.
+
+**Two lifts below one plate** need a cog between them. Without it one would go up while the other goes down, like two people on a seesaw. In the picture everything is in row 5 of plate M: a cog with 20 teeth and the crank in hole 3, the lifts in holes 7 and 15, and another cog with 20 teeth in hole 11. Turn both lifts to the same height first and put in the cog between them last. One tooth is a third of a millimetre, so they end up level to about 0.2 mm. This pair can't say no: the plate keeps the posts from turning, so they'd climb until they come out of their cogs. Stop at 46 mm.
+
+By my sums one lift takes about 2 kg up if you turn it with two fingers, 1.4 kg with the crank, and half a kilo with the yellow motor. The post has a little play in its thread, so with nothing on it the top can wobble by up to half a millimetre to each side.
 
 ## Clock spring
 

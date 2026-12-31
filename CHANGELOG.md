@@ -2,6 +2,15 @@
 
 What changed, and whether the things you already printed still fit. The newest version is on top.
 
+## 0.7 – 1 January 2027
+
+**What still fits:** everything. No old part has changed, and the old vise is still here too.
+
+### Added
+- **[Lift](docs/cogs-and-games.md#lift):** it screws into any hole and takes whatever is on it up, 4 mm for every turn, by hand, with the crank or with a motor. Two of them lift a whole plate.
+- **[Vise to go](docs/using-it.md#vise-to-go):** a vise in one piece. It stands in the middle of the plate if you like, and comes off with your work still in it. The [flat one](docs/using-it.md#vise) opens a lot wider, so keep it.
+- **[Rest](docs/using-it.md#rest):** an L on the head of a screw, for things that are slanted and shouldn't be. The somebody with a laser from version 0.5 came up with it.
+
 ## 0.6 – 31 December 2026
 
 **What still fits:** everything. No old part has changed, there are only new ones. They're fresh, so if something jams or wobbles, [tell me](https://github.com/madequate/screwboard/issues).

@@ -280,6 +280,19 @@
       ]
     },
     {
+      "id": "vise-to-go", "name": "Vise to go", "type": "board",
+      "line": "Stands anywhere, and leaves with your work still in it",
+      "text": "Two screws hold it in the middle of the plate, or wherever you like. If the glue has to dry and you need the plate back, undo them and take the whole vise away, with everything still between its jaws. Without those two screws it also works on a bare table. For anything wider than 30 mm, and for very low jaws, the other vise is still the right one.",
+      "facts": { "Size": "48 × 63 mm, 18 mm high", "Opens to": "30 mm, 3 mm for every turn", "Weight": "28 g with its screws", "Screws": "2, 4 holes apart, and a thick one of its own", "Boards": "1.0 to 1.7 mm thick, longer than the jaws if you like" },
+      "print": "vise-to-go", "scad": "vise-to-go.scad", "scene": "vise-to-go", "guide": "vise-to-go",
+      "words": "vice clamp jaw bench hold holder workpiece grip third hand soldering solder pcb any board tube round portable remove middle centre center glue",
+      "variants": [
+        { "name": "Body", "stl": "vise-to-go-body" },
+        { "name": "Jaw", "stl": "vise-to-go-jaw" },
+        { "name": "Thick screw", "type": "screw", "stl": "vise-to-go-screw", "turn": [-90, 0, 0, 0, 0, 8.5] }
+      ]
+    },
+    {
       "id": "fence", "name": "Fence", "type": "board",
       "line": "A straight edge. Cows are on their own",
       "text": "The plate has a hole every 8 mm, but this edge moves in steps of 1 mm: pick a number and put both screws into the holes with that number. Two fences make a corner, and then every piece lies where the last one was. Somebody with a laser asked for it, and it's just as good for gluing, cutting paper and drawing straight lines.",
@@ -295,6 +308,18 @@
           "facts": { "Size": "200 × 27 mm, 7.6 mm high", "Weight": "23 g", "Screws": "2 with a full thread, 18 holes apart (17 on an 8.33 mm plate)", "Plate": "L" } },
         { "name": "250 mm", "print": "fence-250mm", "stl": "fence-250mm", "scene": "fence-250mm",
           "facts": { "Size": "250 × 27 mm, 7.6 mm high", "Weight": "28 g", "Screws": "2 with a full thread, 25 holes apart (24 on an 8.33 mm plate)", "Plate": "L, where it sticks out a little, or your own" } }
+      ]
+    },
+    {
+      "id": "rest", "name": "Rest", "type": "board",
+      "line": "Holds up one edge, at the height you turn it to",
+      "text": "An L that sits on the head of a screw and turns freely. The screw goes into a standoff, and every turn lifts the L by 1.5 mm. When the height is right, a nut stops everything from moving. It's for things that are slanted and shouldn't be, like a sign that has to lie level under a laser.",
+      "facts": { "Height": "about 3 mm of travel on every standoff, from 25 to 66 mm in all", "Needs": "a standoff and a full-thread screw", "Weight": "1.3 g, the nut 0.6 g" },
+      "print": "rests", "scad": "rest.scad", "scene": "rests", "guide": "rest",
+      "words": "l bracket support stop jack height level levelling leveling adjust adjustable slanted slope angled laser engraver engraving workpiece edge nut hex standoff",
+      "variants": [
+        { "name": "Rest", "stl": "rest" },
+        { "name": "Nut", "type": "screw", "stl": "nut" }
       ]
     },
     {
@@ -649,6 +674,39 @@
           "facts": { "For": "the rope drum", "Its axle": "a long one, 4 holes to the right of the drum's and 3 up", "Weight": "2.6 g" } },
         { "name": "Tall", "system": "8.33", "print": "pawls-8.33", "stl": "pawl-tall-8.33", "scene": "crane-8.33", "picture": "pawl-8.33",
           "facts": { "For": "the rope drum", "Its axle": "a long one, 4 holes to the right of the drum's and 3 up", "Weight": "2.7 g" } }
+      ]
+    },
+    {
+      "id": "lift", "name": "Lift", "type": "cog",
+      "line": "Going up. There are no buttons, so nobody can press all of them",
+      "text": "It screws into any hole of the plate, and on top it has the same hole again. So whatever you'd put on the plate can go up there. Turn it with your fingers, a crank or a motor: to the right it goes up. One lift stops by itself at the top. Two of them carry a whole plate, and then you have to look and stop yourself.",
+      "scad": "lift.scad", "guide": "cogs-and-games.md#lift",
+      "words": "elevator jack raise height up down table stage platform adjustable level z axis column spindle leadscrew camera microscope cog gear",
+      "variants": [
+        { "name": "Cog, 30 mm", "system": "8", "print": "lift-30mm", "stl": "lift-cog-30mm", "scene": "lift",
+          "facts": { "Height": "30 to 46 mm", "One turn": "4 mm, so three teeth are 1 mm", "Distance to 28 / 20 / 12 teeth": "5 / 4 / 3 holes", "Weight": "5.6 g, all three pieces 11.0 g" } },
+        { "name": "Cog, 30 mm", "system": "8.33", "print": "lift-30mm-8.33", "stl": "lift-cog-30mm-8.33", "scene": "lift-8.33", "picture": "lift-8.33",
+          "facts": { "Height": "30 to 46 mm", "One turn": "4 mm, so three teeth are 1 mm", "Distance to 28 / 20 / 12 teeth": "5 / 4 / 3 holes", "Weight": "5.8 g, all three pieces 11.2 g" } },
+        { "name": "Post, 30 mm", "type": "standoff", "system": "8", "print": "lift-30mm", "stl": "lift-post-30mm", "scene": "lift", "turn": [180, 0, 0, 0, 0, 30],
+          "facts": { "Height": "30 to 46 mm", "One turn": "4 mm, so three teeth are 1 mm", "Weight": "3.7 g, all three pieces 11.0 g" } },
+        { "name": "Post, 30 mm", "type": "standoff", "system": "8.33", "print": "lift-30mm-8.33", "stl": "lift-post-30mm", "scene": "lift-8.33", "picture": "lift-8.33", "turn": [180, 0, 0, 0, 0, 30],
+          "facts": { "Height": "30 to 46 mm", "One turn": "4 mm, so three teeth are 1 mm", "Weight": "3.7 g, all three pieces 11.2 g" } },
+        { "name": "Pin, 30 mm", "type": "screw", "system": "8", "print": "lift-30mm", "stl": "lift-pin-30mm", "scene": "lift", "turn": [180, 0, 0, 0, 0, 23.2],
+          "facts": { "Height": "30 to 46 mm", "One turn": "4 mm, so three teeth are 1 mm", "Weight": "1.7 g, all three pieces 11.0 g" } },
+        { "name": "Pin, 30 mm", "type": "screw", "system": "8.33", "print": "lift-30mm-8.33", "stl": "lift-pin-30mm", "scene": "lift-8.33", "picture": "lift-8.33", "turn": [180, 0, 0, 0, 0, 23.2],
+          "facts": { "Height": "30 to 46 mm", "One turn": "4 mm, so three teeth are 1 mm", "Weight": "1.7 g, all three pieces 11.2 g" } },
+        { "name": "Cog, 22 mm", "system": "8", "print": "lift-22mm", "stl": "lift-cog-22mm", "scene": "lift",
+          "facts": { "Height": "22 to 30 mm", "One turn": "4 mm, so three teeth are 1 mm", "Distance to 28 / 20 / 12 teeth": "5 / 4 / 3 holes", "Weight": "4.3 g, all three pieces 8.2 g" } },
+        { "name": "Cog, 22 mm", "system": "8.33", "print": "lift-22mm-8.33", "stl": "lift-cog-22mm-8.33", "scene": "lift-8.33", "picture": "lift-8.33",
+          "facts": { "Height": "22 to 30 mm", "One turn": "4 mm, so three teeth are 1 mm", "Distance to 28 / 20 / 12 teeth": "5 / 4 / 3 holes", "Weight": "4.5 g, all three pieces 8.4 g" } },
+        { "name": "Post, 22 mm", "type": "standoff", "system": "8", "print": "lift-22mm", "stl": "lift-post-22mm", "scene": "lift", "turn": [180, 0, 0, 0, 0, 22],
+          "facts": { "Height": "22 to 30 mm", "One turn": "4 mm, so three teeth are 1 mm", "Weight": "2.7 g, all three pieces 8.2 g" } },
+        { "name": "Post, 22 mm", "type": "standoff", "system": "8.33", "print": "lift-22mm-8.33", "stl": "lift-post-22mm", "scene": "lift-8.33", "picture": "lift-8.33", "turn": [180, 0, 0, 0, 0, 22],
+          "facts": { "Height": "22 to 30 mm", "One turn": "4 mm, so three teeth are 1 mm", "Weight": "2.7 g, all three pieces 8.4 g" } },
+        { "name": "Pin, 22 mm", "type": "screw", "system": "8", "print": "lift-22mm", "stl": "lift-pin-22mm", "scene": "lift", "turn": [180, 0, 0, 0, 0, 15.2],
+          "facts": { "Height": "22 to 30 mm", "One turn": "4 mm, so three teeth are 1 mm", "Weight": "1.1 g, all three pieces 8.2 g" } },
+        { "name": "Pin, 22 mm", "type": "screw", "system": "8.33", "print": "lift-22mm-8.33", "stl": "lift-pin-22mm", "scene": "lift-8.33", "picture": "lift-8.33", "turn": [180, 0, 0, 0, 0, 15.2],
+          "facts": { "Height": "22 to 30 mm", "One turn": "4 mm, so three teeth are 1 mm", "Weight": "1.1 g, all three pieces 8.4 g" } }
       ]
     },
     {

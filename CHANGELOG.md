@@ -2,6 +2,23 @@
 
 What changed, and whether the things you already printed still fit. The newest version is on top.
 
+## 0.6 – 31 December 2026
+
+**What still fits:** everything. No old part has changed, there are only new ones. They're fresh, so if something jams or wobbles, [tell me](https://github.com/madequate/screwboard/issues).
+
+### Added
+- **[Cogs](docs/cogs-and-games.md#cogs)** with 28, 20 and 12 teeth, with axles and a crank handle. You don't have to measure how far apart they sit, you count the holes.
+- **[Rod and lever](docs/cogs-and-games.md#rod-and-lever), [rack](docs/cogs-and-games.md#rack), [crane](docs/cogs-and-games.md#crane):** what cogs do when round and round gets boring. The crane comes with a bucket. It's a small one.
+- **[Clock spring](docs/cogs-and-games.md#clock-spring):** you wind it up, and it turns the cogs without a battery. It lets go fast enough to hurt, so read the warning before you lift the pawl.
+- **[Drives](docs/cogs-and-games.md#a-motor-for-the-cogs)** for the yellow motor and for 9 g servos, in case your arm wants a break.
+- **[Trays for boards with pins below](docs/using-it.md#boards-with-pins-below):** for an ESP32 with 30 or 38 pins and for the Raspberry Pi Pico. I kept saying they're next on the list. This time I meant it.
+- **[Tray for the L298N](docs/using-it.md#trays)**, the red motor driver.
+- **For robots:** a [wheel for servos](docs/using-it.md#servo-wheel), a [foot with a marble in it](docs/using-it.md#marble-foot) and a [claw](docs/using-it.md#claw).
+- **For plates:** a [leg](docs/using-it.md#a-plate-on-legs), so a plate stands up like a painting on an easel, and a [soft foot](docs/using-it.md#feet-and-levels) that doesn't slide.
+- **Small helpers:** a [fit test](docs/using-it.md#the-screw) that costs 8 g and can save you a whole plate, a key for everyone who can't find the screwdriver, and a screw for paper and cardboard.
+- **[Marble run](docs/cogs-and-games.md#marble-run), [catapult](docs/cogs-and-games.md#catapult), [pegs](docs/cogs-and-games.md#pegs) and [faces](docs/cogs-and-games.md#faces).** They're for children, officially.
+- **[Catalogue page](https://madequate.github.io/screwboard/):** say once which plate you have, 8 or 8.33 mm. The page remembers it and only shows you the cogs that fit. The wrong ones look just like the right ones, and I'd rather you didn't find out by printing them.
+
 ## 0.5.1 – 31 December 2026
 
 **What still fits:** everything you've printed. Print the bed pins again anyway, all four of them weigh 3 g.

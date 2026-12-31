@@ -54,6 +54,21 @@ A part that a 9 g servo turns is one line, with [`scad/lib/on-servo.scad`](../sc
 - A head of a short screw needs room with a radius of 5.8.
 - [`turntable.scad`](../scad/turntable.scad) is the shortest example.
 
+## Things that turn
+
+[`scad/lib/turning.scad`](../scad/lib/turning.scad) has the sizes for everything that turns on an [axle](../scad/axle.scad), and [`scad/lib/teeth.scad`](../scad/lib/teeth.scad) draws the teeth.
+
+| | |
+|---|---|
+| Thickness of a part that turns | 6.0, `TURN_T` |
+| Its hole | radius 4.45, `bore()`. The axle has 4.2, and it's 0.5 longer than the part is thick |
+| Distance of two axles | the teeth of both cogs divided by eight, in holes |
+| Kind of plate | `spacing`, 8 or 25/3. The size of a tooth follows from it, so a cog only fits its own kind. Write the number on it |
+
+- `spacing` is only for parts with teeth. A lever or a rope wheel turns on one axle, so it fits both plates and needs no number.
+- Threaded holes in a cog are two steps from its middle. The crank handle goes there.
+- Fingers hold the crank handle still while the cog turns below it. To the left that tightens its thread, to the right it opens it. So plan your machine to run to the left.
+
 ## The edge of a board
 
 - The board lies 3.2 above the plate (`BOARD_Z`). That is room for pins and solder joints.

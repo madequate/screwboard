@@ -1,0 +1,192 @@
+# Cogs and games
+
+Things that turn, and a few that fly. Most of them work without electricity, so for once it can't be the battery.
+
+**Cogs:** [Cogs](#cogs) · [Rod and lever](#rod-and-lever) · [Rack](#rack) · [Crane](#crane) · [Clock spring](#clock-spring) · [A motor for the cogs](#a-motor-for-the-cogs)
+
+**Games:** [Marble run](#marble-run) · [Catapult](#catapult) · [Pegs](#pegs) · [Faces](#faces)
+
+Everything with teeth exists twice, once for each [kind of plate](../README.md#two-kinds-of-plates). The number is on it, 8 or 8.33, and it has to be the number on your plate, or the teeth never meet. The files for the 8.33 mm plate end in `-8.33`. All the other parts fit both.
+
+Most of this stands upright, [on two legs](using-it.md#a-plate-on-legs). Then I count the rows from below, and the holes from the left as always.
+
+> [!WARNING]
+> Axles, pegs, screws and marbles are small enough to choke on. Keep them away from children under three.
+
+## Cogs
+
+![Six cogs on plate M, one of them with a crank handle](images/cogs.jpg)
+
+1. Push an axle through the cog and turn it into the plate until it stops. It stops before it touches the cog, so the cog still turns.
+2. Put the next cog beside it, as far away as the table says. Turn it a little until its teeth drop between the others, then put in its axle.
+3. Turn the crank handle into one of the small holes of a cog with 20 or 28 teeth, and crank to the left. To the right the handle comes undone.
+
+This is how many holes apart two cogs sit:
+
+| Teeth | 12 | 20 | 28 | 36 |
+|---|:-:|:-:|:-:|:-:|
+| **12** | 3 | 4 | 5 | 6 |
+| **20** | 4 | 5 | 6 | 7 |
+| **28** | 5 | 6 | 7 | 8 |
+
+I didn't measure that, it's just the teeth of both added up and divided by eight. (36 is the big wheel of the [clock spring](#clock-spring).) The two cogs don't have to sit in one row: three holes across and four up count as five. Somewhere a maths teacher is smiling.
+
+**The six in the picture** lie on plate M. The large ones are in row 4, holes 1 and 8, the middle ones in hole 14 of rows 4 and 9, and the small ones in row 8, hole 4 and in row 9, hole 8. The first one hangs over the edge, so leave it some room on the table.
+
+**The axles** come in three kinds. The short one carries one cog. The long one is for the rope drum and the tall pawl of the [crane](#crane). The one with the wide head belongs to the clock spring.
+
+## Rod and lever
+
+![A cog with a crank moves a lever](images/rod-and-lever.jpg)
+
+They turn round and round into to and fro, for everything that should wave or bite.
+
+1. Stand plate M on its legs, their screws in row 6, holes 3 and 14.
+2. Push an axle through the middle of the lever and turn it into row 8, hole 5.
+3. A cog with 28 teeth goes on an axle into row 5, hole 13.
+4. Turn the crank handle through one eye of the rod into a small hole of the cog.
+5. Push the third axle through the other eye and turn it into the lower half of the lever, into the middle one of its three holes.
+6. Crank to the left.
+
+The lever now swings by about 60 degrees. With the rod in the hole nearer to its middle it's about 85, in the outer one about 50. The upper half has the same three holes, and whatever you screw to them comes along. Cardboard holds there with [paper screws](using-it.md#the-screw).
+
+## Rack
+
+![A rack lies on a cog, two axles carry it](images/rack.jpg)
+
+This is a cog that somebody rolled out flat. The round one turns on the spot, and the flat one runs to and fro.
+
+1. Stand plate M on its legs, their screws in row 6, holes 3 and 14.
+2. A cog with 28 teeth goes on an axle into row 5, hole 13.
+3. Lay the rack along row 10, its teeth down and its arm to the left. Two axles go through its slot into holes 9 and 15. If the teeth don't meet, turn the cog a little.
+4. Turn the crank handle into a small hole of the cog. Crank to the left, and the arm goes left.
+
+It has nine holes to go, that's 72 mm (75 on an 8.33 mm plate). Then an axle stops it. The two holes in its arm are for whatever should peek out and hide again.
+
+Other cogs work too: the rack lies three rows above the row of a cog with 12 teeth, four with 20 and six with 36. Turn it over, and the arm is on the right.
+
+## Crane
+
+![A crane with a crank, a string and a bucket](images/crane.jpg)
+
+Let go of the crank, and the bucket stays where it is. The clicking is the reason: the pawl drops between the teeth and won't let them back.
+
+You need plate L with two legs, the [rope drum](../3mf/rope-drum.3mf) with its pawl and its axles, a [lever](../3mf/rod-and-lever.3mf), a [rope wheel](../3mf/rope-wheels.3mf), the [bucket](../3mf/bucket.3mf), two more screws, and 60 cm of string up to 2 mm thick.
+
+1. Stand the plate on its short side, the screws of its legs in row 6, holes 3 and 14.
+2. Push one end of the string from the side with the drum through the small hole in the big wheel, and make a knot in front.
+3. Push a long axle through the wheel and turn it into row 8, hole 7, the drum towards the plate. The string comes out behind the wheel.
+4. The tall pawl goes on the other long axle into row 11, hole 11. Its tooth has to fall between the teeth of the wheel by itself.
+5. Two screws hold the lever, in row 25, holes 12 and 14, so that it looks out over the edge. The rope wheel turns on a short axle, in the first small hole to the right of the lever's middle.
+6. Lead the string over the rope wheel and tie it to the two holes of the bucket.
+7. Turn the crank handle into a small hole of the wheel. To the left the bucket goes up, by about 55 mm for every turn.
+
+**To let it down,** crank a tiny bit further, lift the pawl with a finger, and let the crank back slowly.
+
+By my sums the crane falls over sideways with about 150 g in the bucket. For more than that, first put something heavy on the foot of the left leg.
+
+## Clock spring
+
+![The clock spring on its big wheel, a cog beside it and its pawl](images/clock-spring.jpg)
+
+You put the turns in one click at a time, and they all come out at once.
+
+> [!WARNING]
+> When the pawl lets go, nothing slows the cogs down. By my sums the crank handle would go round up to 45 times a second, and that hurts. So take it out before you lift the pawl, and keep fingers, hair and faces away until everything stands still.
+
+Print the spring in PETG. PLA cracks when it stays bent.
+
+1. Stand plate M on its legs, their screws in row 6, holes 1 and 16, right at the ends. The big wheel needs the room between them.
+2. Lay the spring on the big wheel, so that the sloping teeth of both face each other. Push the axle with the wide head through the two and turn it into row 4, hole 5, with the spring towards you.
+3. The foot of the spring is at the top. Two screws from behind hold it, through holes 4 and 6 of row 10.
+4. A cog with 28 teeth goes on an axle into row 4, hole 13, its teeth between those of the big wheel.
+5. The flat pawl goes on an axle into row 8, hole 16. Its tooth has to fall between the teeth of the cog by itself.
+6. Turn the crank handle into a small hole of the cog, crank to the left and count the clicks. After about seventy the spring is wound up, that's two turns of the big wheel. You can't wind it too far: when all its coils lie on each other, it stops.
+7. Take the crank handle out. The pawl holds the cog while you do it.
+8. Lift the pawl.
+
+Let the spring run down before you put it away. If it stays wound up, it gets weak.
+
+It turns every cog that you put beside it. The distances are [in the table](#cogs), in the column with 36 teeth.
+
+## A motor for the cogs
+
+| Yellow TT motor | 9 g servo |
+|:-:|:-:|
+| ![The yellow motor stands beside the plate and turns the cogs](images/motor-drive.jpg) | ![A small servo in the same place](images/servo-drive.jpg) |
+
+At some point every arm gets tired. Then one of these two takes over the crank.
+
+Both stand beside the plate, and their shaft is three holes outside the last hole of its row. So count as if the plate went on there, with the same distances [as for all cogs](#cogs). In the pictures the shaft is in row 5 and turns the 28 teeth in hole 13. The motor has a cog with 20 teeth, so that's six holes.
+
+> [!WARNING]
+> A motor doesn't notice a finger between the teeth. Switch it off before you touch anything there.
+
+**Yellow TT motor**
+1. Hold the holder beside the plate and turn in two screws from behind, through the last hole of two rows: one row above the shaft and three rows above it. In the picture that's rows 6 and 8.
+2. Let the motor down into it from above, its yellow end first, the small round peg towards you.
+3. The third screw goes in from the side and presses the motor tight.
+4. Push the cog on the shaft, its teeth between those of its neighbour.
+5. Connect the motor to a box with two AA batteries and a switch. If everything turns the wrong way round, swap the two wires. A crank handle only stays tight if its cog turns to the left.
+
+**9 g servo**
+
+A servo stops where your program says. One that turns round and round, like the FS90R, is simply a small motor.
+
+1. The cog sits [on the bare shaft or on the horn](using-it.md#shaft-or-horn), and there's a holder for each of the two. For the horn, lay it into the groove of the cog and turn in two short screws beside it, their heads on its arms.
+2. Hold the holder beside the plate and turn in two screws from behind, through the last hole of two rows: one row above the shaft and two rows below it. In the picture that's rows 6 and 3.
+3. Let the servo down into it from the front, its cable first, its shaft at the top. Two short screws hold its ears.
+4. Let the servo turn to the place where your program starts, and turn the other cogs to where the movement should begin.
+5. Press the cog on the shaft, its teeth between those of its neighbour, and turn in the small screw from the servo's bag.
+
+A normal servo turns by about 180 degrees. If that isn't enough, put 28 teeth on it and 12 beside it, and the small cog goes round more than once.
+
+## Marble run
+
+![Six ramps on an upright plate L, with marbles](images/marble-run.jpg)
+
+The engine in this one is gravity. It costs nothing and has never had a day off.
+
+1. Stand plate L on its short side, the screws of its legs in row 6, holes 3 and 14.
+2. Turn in six standoffs of 12 mm: in hole 7 of rows 21, 13 and 5, and in hole 10 of rows 17, 9 and 1.
+3. Three ramps run down to the right. Their screws go into hole 1 of rows 22, 14 and 6. Each ramp lies on the standoff below it.
+4. The other three run down to the left, their screws in hole 16 of rows 18, 10 and 2.
+5. A seventh standoff in row 1, hole 3 stops the marbles at the end.
+6. Drop a marble of 16 mm into the tall end of the top ramp.
+
+A ramp needs one screw, and one standoff six holes further along and one row lower. So you can hang it anywhere, as long as the next one is four rows away. Take out the last standoff, and the marbles drop off the end. A cup is the sensible thing to put there. A pot lid is louder.
+
+## Catapult
+
+![The catapult has just thrown a paper ball](images/catapult.jpg)
+
+It throws paper balls across the room. You could do that by hand, but then you'd have no reason to build a catapult.
+
+> [!WARNING]
+> Only throw paper, and only when nobody stands in front of it. Anything harder can hurt an eye.
+
+1. Stand plate L on its short side, the screws of its legs in row 6, holes 3 and 14.
+2. Turn a standoff of 20 mm into row 20, hole 5, and wind a rubber band round it as often as it goes. The arm hits it with every shot, and without this cushion it breaks much sooner.
+3. Turn another one into row 23, hole 13, with a short screw on top, so the next rubber band stays on it.
+4. Push an axle through the arm and turn it into row 12, hole 11. The arm has to swing by itself, the open side of its cup looking up.
+5. Hang a rubber band over the post on the arm and over the second standoff, once round. While the arm leans on the first standoff, the band should be just tight. If it hangs, move the second standoff one or two rows up.
+6. Crumple half a sheet of paper, put it into the cup and pull the arm down. Aim, and let go.
+
+Move the first standoff one hole to the left and the ball flies higher, one to the right and it flies flatter. With an ordinary rubber band my sums say one to three metres. Sums don't have to pick up the paper afterwards, so please measure.
+
+## Pegs
+
+![Noughts and crosses with pegs on plate S](images/pegs.jpg)
+
+They drop into any hole and stand there, side by side if you like. Three by three holes are noughts and crosses. Seven by six holes on plate M are four in a row, once you've printed 21 pegs of two shapes. Nobody has to tell red from green, because the shapes tell the players apart.
+
+When the game is over, turn the plate upside down and they all fall out. Do that over a box. Otherwise the next game is called Under the Sofa.
+
+## Faces
+
+![The same sensor four times, with four different faces](images/faces.jpg)
+
+1. Put the HC-SR04 into its [small tray](using-it.md#small-boards-and-screens), on two tilting feet or on an upright plate.
+2. Slip the face over its two eyes. Small ribs hold it there, no screw needed.
+
+The eyes stick out by 1 mm, so the sensor sees as well as before. Nose, mouth and whiskers are 0.6 mm deep. A marker fills them in a minute, and a second colour does it if your printer has one: [`face.scad`](../scad/face.scad) draws the filling too.

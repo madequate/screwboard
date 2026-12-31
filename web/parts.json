@@ -6,6 +6,8 @@
     "board": { "name": "Holds a board or a screen", "colour": "#fe6e31", "build": true },
     "servo": { "name": "Servo and camera", "colour": "#e6eaed", "build": true },
     "motor": { "name": "Holds a motor", "colour": "#0682ac", "build": true },
+    "cog": { "name": "Cogs and ropes", "colour": "#d03036" },
+    "toy": { "name": "For play", "colour": "#e58fb4" },
     "wire": { "name": "Wires and power", "colour": "#70a640", "build": true }
   },
   "groups": [
@@ -13,6 +15,8 @@
     { "name": "Boards", "types": ["board"] },
     { "name": "Servos", "types": ["servo"] },
     { "name": "Motors", "types": ["motor"] },
+    { "name": "Cogs", "types": ["cog"] },
+    { "name": "Play", "types": ["toy"] },
     { "name": "Wires", "types": ["wire"] }
   ],
   "parts": [
@@ -23,11 +27,19 @@
       "guide": "corner-piece-and-wedges",
       "words": "start begin first kit esp32 devkit relay module",
       "variants": [
-        { "name": "8 mm", "print": "starter-set", "scene": "starter-set",
+        { "system": "8", "print": "starter-set", "scene": "starter-set",
           "facts": { "Plate": "S, 88 × 56 mm, a hole every 8 mm", "Weight": "37 g", "Board": "up to 65 × 33 mm" } },
-        { "name": "8.33 mm", "print": "starter-set-8.33", "scene": "starter-set-8.33", "words": "25 mm laser",
+        { "system": "8.33", "print": "starter-set-8.33", "scene": "starter-set-8.33", "words": "25 mm laser",
           "facts": { "Plate": "S, 91 × 66 mm, a hole every 8.33 mm", "Weight": "41 g", "Board": "up to 68 × 43 mm" } }
       ]
+    },
+    {
+      "id": "fit-test", "name": "Fit test", "type": "plate",
+      "line": "Eight grams that can save you a whole plate",
+      "text": "Print it first, together with two screws. The holes with one dot are tight, two dots are what every part here has, three dots are loose. If a screw goes through two dots with your fingers, your printer is ready. The studs on the other half are for toy bricks: three sizes, and one of them clicks best.",
+      "facts": { "Holes": "3 × 4, with 0.2, 0.3 and 0.4 mm of play", "Studs": "3 × 4, 4.8, 4.9 and 5.0 mm", "Weight": "7.8 g" },
+      "print": "fit-test", "stl": "fit-test", "scad": "fit-test.scad", "guide": "the-screw",
+      "words": "calibration tolerance test print first tile lego duplo brick stud thread"
     },
     {
       "id": "your-plate", "name": "Your own plate", "type": "plate", "own": true,
@@ -43,17 +55,17 @@
       "more": "#your-plate?holes=20x12", "guide": "the-screw", "scad": "plate.scad", "scene": "overview",
       "words": "base board baseplate grid spacing pitch",
       "variants": [
-        { "name": "S", "print": "plate-S", "stl": "plate-S", "plate": { "shape": "rectangle", "spacing": 8, "columns": 10, "rows": 6 }, "words": "8 mm lego technic liftarm bitbeam gobilda rev duo makeblock tetrix ikea skadis cupboard system 32",
+        { "name": "S", "system": "8", "print": "plate-S", "stl": "plate-S", "plate": { "shape": "rectangle", "spacing": 8, "columns": 10, "rows": 6 }, "words": "8 mm lego technic liftarm bitbeam gobilda rev duo makeblock tetrix ikea skadis cupboard system 32",
           "facts": { "Size": "88 × 56 mm", "Holes": "10 × 6, one every 8 mm", "Weight": "17 g", "Boards": "up to 65 × 33 mm with corner and wedges" } },
-        { "name": "M", "print": "plate-M", "plate": { "shape": "rectangle", "spacing": 8, "columns": 16, "rows": 10 },
+        { "name": "M", "system": "8", "print": "plate-M", "plate": { "shape": "rectangle", "spacing": 8, "columns": 16, "rows": 10 },
           "facts": { "Size": "136 × 88 mm", "Holes": "16 × 10, one every 8 mm", "Weight": "42 g", "Boards": "up to 113 × 65 mm with corner and wedges" } },
-        { "name": "L", "print": "plate-L", "plate": { "shape": "rectangle", "spacing": 8, "columns": 26, "rows": 16 },
+        { "name": "L", "system": "8", "print": "plate-L", "plate": { "shape": "rectangle", "spacing": 8, "columns": 26, "rows": 16 },
           "facts": { "Size": "216 × 136 mm", "Holes": "26 × 16, one every 8 mm", "Weight": "102 g", "Boards": "up to 193 × 113 mm with corner and wedges" } },
-        { "name": "S 8.33 mm", "print": "plate-S-8.33", "stl": "plate-S-8.33", "plate": { "shape": "rectangle", "spacing": 8.33, "columns": 10, "rows": 7 }, "scene": "starter-set-8.33", "words": "25 mm laser engraver bed galvo fiber uv fixture optical table bench m6 multiboard multibuild pegboard stemfie",
+        { "name": "S", "system": "8.33", "print": "plate-S-8.33", "stl": "plate-S-8.33", "plate": { "shape": "rectangle", "spacing": 8.33, "columns": 10, "rows": 7 }, "scene": "starter-set-8.33", "words": "25 mm laser engraver bed galvo fiber uv fixture optical table bench m6 multiboard multibuild pegboard stemfie",
           "facts": { "Size": "91 × 66 mm", "Holes": "10 × 7, one every 8.33 mm", "Weight": "21 g", "Boards": "up to 68 × 43 mm with corner and wedges" } },
-        { "name": "M 8.33 mm", "print": "plate-M-8.33", "plate": { "shape": "rectangle", "spacing": 8.33, "columns": 16, "rows": 10 }, "scene": null, "words": "25 mm vesa monitor fdmi",
+        { "name": "M", "system": "8.33", "print": "plate-M-8.33", "plate": { "shape": "rectangle", "spacing": 8.33, "columns": 16, "rows": 10 }, "scene": null, "words": "25 mm vesa monitor fdmi",
           "facts": { "Size": "141 × 91 mm", "Holes": "16 × 10, one every 8.33 mm", "Weight": "45 g", "Boards": "up to 118 × 68 mm with corner and wedges" } },
-        { "name": "L 8.33 mm", "print": "plate-L-8.33", "plate": { "shape": "rectangle", "spacing": 8.33, "columns": 25, "rows": 16 }, "scene": null, "words": "25 mm",
+        { "name": "L", "system": "8.33", "print": "plate-L-8.33", "plate": { "shape": "rectangle", "spacing": 8.33, "columns": 25, "rows": 16 }, "scene": null, "words": "25 mm",
           "facts": { "Size": "216 × 141 mm", "Holes": "25 × 16, one every 8.33 mm", "Weight": "106 g", "Boards": "up to 193 × 118 mm with corner and wedges" } }
       ]
     },
@@ -65,9 +77,9 @@
       "more": "#your-plate?shape=round&across=120&wheels=32x7", "scad": "round-plate.scad", "guide": "round-plate", "build": true,
       "words": "round circle disc robot base chassis rover car turntable",
       "variants": [
-        { "name": "8 mm", "print": "round-plate", "plate": { "shape": "round", "spacing": 8, "across": 144, "wheels": true, "wheel": 32, "tyre": 7 }, "scene": "round-plate",
+        { "system": "8", "print": "round-plate", "plate": { "shape": "round", "spacing": 8, "across": 144, "wheels": true, "wheel": 32, "tyre": 7 }, "scene": "round-plate",
           "facts": { "Size": "144 mm across, 6 mm thick", "Holes": "180, one every 8 mm", "Weight": "54 g" } },
-        { "name": "8.33 mm", "print": "round-plate-8.33", "plate": { "shape": "round", "spacing": 8.33, "across": 146, "wheels": true, "wheel": 32, "tyre": 7 }, "words": "25 mm",
+        { "system": "8.33", "print": "round-plate-8.33", "plate": { "shape": "round", "spacing": 8.33, "across": 146, "wheels": true, "wheel": 32, "tyre": 7 }, "words": "25 mm",
           "facts": { "Size": "146 mm across, 6 mm thick", "Holes": "172, one every 8.33 mm", "Weight": "55 g" } }
       ]
     },
@@ -94,6 +106,22 @@
       "facts": { "Head": "9 mm wide, 7 mm tall", "Thread": "12 mm long, all the way up", "Weight": "0.8 g" },
       "print": "full-thread-screws", "stl": "full-thread-screw", "scad": "full-thread-screw.scad", "scene": "fence-100mm", "guide": "the-screw",
       "turn": [180, 0, 0, 0, 0, 7], "words": "bolt precise exact accurate play slop wobble rattle neck fence ruler bar"
+    },
+    {
+      "id": "paper-screw", "name": "Paper screw", "type": "screw",
+      "line": "A drawing pin with a career",
+      "text": "A short screw that ends inside the plate, so nothing sticks out on the other side. It holds paper and cardboard: make a hole with a pencil, put it through, two turns, and your drawing is part of the machine.",
+      "facts": { "Length": "5.6 mm below the head", "Head": "11 mm wide, 2.4 mm high", "Weight": "0.37 g" },
+      "print": "paper-screws", "stl": "paper-screw", "scad": "short-screw.scad", "scene": "paper-screw", "guide": "the-screw", "turn": [180, 0, 0, 0, 0, 8],
+      "words": "drawing pin thumbtack card cardboard paper note label"
+    },
+    {
+      "id": "key", "name": "Key", "type": "screw",
+      "line": "For everyone who can never find the screwdriver",
+      "text": "One end takes the head of a screw, the other end a standoff. It's only as big as a small hand needs. With a longer handle a grown-up would twist the head off, and they'd say it was like that before.",
+      "facts": { "Size": "25 mm across, 25 mm high", "Fits": "the screw, the full-thread screw and every standoff", "Weight": "5.0 g" },
+      "print": "key", "stl": "key", "scad": "key.scad", "scene": "key", "guide": "the-screw",
+      "words": "tool wrench spanner driver knob kids hand screw standoff"
     },
     {
       "id": "standoff", "name": "Standoff", "type": "standoff",
@@ -177,6 +205,36 @@
         { "name": "Round", "stl": "bed-pin", "facts": { "Tail": "4.8 mm thick, 6 mm long", "Weight": "0.75 g" } },
         { "name": "Flat", "stl": "bed-pin-flat", "facts": { "Tail": "4.8 × 1.8 mm, 6 mm long", "Weight": "0.65 g" } }
       ]
+    },
+    {
+      "id": "leg", "name": "Leg", "type": "standoff",
+      "line": "Two of them, and a plate stands on its own",
+      "text": "One screw each, from behind, and the plate leans back by 20 degrees like a painting on an easel. Everything with cogs, ropes or marbles belongs up there, and it's easier to admire from the sofa.",
+      "facts": { "Screws": "1 each, in the sixth row from below", "Plate": "M or L", "You need": "2 for each plate", "Weight": "14 g" },
+      "print": "legs", "stl": "leg", "scad": "leg.scad", "scene": "leg", "guide": "a-plate-on-legs",
+      "words": "easel stand upright tilt support vertical"
+    },
+    {
+      "id": "marble-foot", "name": "Marble foot", "type": "standoff",
+      "line": "A third wheel, and for once that's a compliment",
+      "text": "A robot with two driven wheels needs a third point to stand on. This one is a glass marble, so it rolls in every direction and never asks for oil. The plate is its lid, or it gets one of its own and hangs lower.",
+      "facts": { "Marble": "16 mm, everything from 15.2 to 16.6 works" },
+      "print": "marble-foot", "scad": "marble-foot.scad", "guide": "marble-foot",
+      "words": "caster castor ball roller robot third wheel glass marble",
+      "variants": [
+        { "name": "Foot", "stl": "marble-foot", "scene": "marble-foot-flat",
+          "facts": { "Under the plate": "16 mm to the floor", "Screws": "2, 5 holes apart", "Weight": "2.9 g" } },
+        { "name": "Lid", "stl": "marble-foot-lid", "scene": "marble-foot",
+          "facts": { "With it": "on 2 standoffs of 15 or 25 mm", "Screws": "the same 2", "Weight": "1.2 g" } }
+      ]
+    },
+    {
+      "id": "soft-foot", "name": "Soft foot", "type": "standoff",
+      "line": "Quiet shoes for loud projects",
+      "text": "It's made of TPU, so nothing slides across the desk any more. It screws into the open end of a standoff, or into the plate from below. There's no cross in it for a screwdriver, two fingers are enough.",
+      "facts": { "Material": "TPU", "Sole": "14 mm across, 3 mm high", "You need": "4 for each plate", "Weight": "0.72 g" },
+      "print": "soft-feet", "stl": "soft-foot", "scad": "soft-foot.scad", "scene": "soft-feet", "guide": "feet-and-levels",
+      "words": "rubber tpu flexible flex anti slip silent bumper"
     },
     {
       "id": "corner", "name": "Corner piece", "type": "board",
@@ -272,6 +330,14 @@
       "turn": [0, 0, 180, 0, 0, 0], "words": "2560 r3 shield holder mount case"
     },
     {
+      "id": "tray-l298n", "name": "Tray for the L298N motor driver", "type": "board",
+      "line": "It does the heavy lifting between Arduino and motor",
+      "text": "For the red board with the black heat sink. It drives two motors, gets warm while it does that, and now it can't slide against the battery any more. Two pegs go into its holes, two screws hold the rest.",
+      "facts": { "Board": "43 × 43 mm", "Screws": "2, 40 mm apart both ways", "Plate": "S", "Weight": "3.0 g" },
+      "print": "l298n-tray", "stl": "tray-l298n", "scad": "tray.scad", "scene": "tray-l298n", "guide": "trays", "turn": [0, 0, 180, 0, 0, 0],
+      "words": "l298n h-bridge motor driver dc robot red module heat sink"
+    },
+    {
       "id": "bar", "name": "Bar", "type": "board",
       "line": "A fixed edge for two boards",
       "text": "Put it between two boards, or use it instead of the corner piece when a board is long. It just stands there, the wedges on the other sides do the pressing. Two short bars also join two plates side by side, for when L wasn't large enough.",
@@ -318,6 +384,27 @@
         { "name": "LCD 1602", "stl": "tray-lcd-1602", "print": "lcd-1602-tray", "scene": "tray-lcd-1602", "words": "16x2 screen hd44780 character",
           "facts": { "Board": "80 × 36 mm, with or without the I2C board", "Weight": "4.6 g", "Screws": "2, 72 mm apart", "Place": "on tilting feet or standoffs, its pins are behind it" } }
       ]
+    },
+    {
+      "id": "tray-esp32", "name": "Tray for ESP32 with pins below", "type": "board",
+      "line": "The pins were already soldered, weren't they",
+      "text": "With long pins on its underside a board can't lie flat on anything. So this tray stands on two tilting feet, and behind it there's room for every plug. Count the pins of yours before you print.",
+      "guide": "boards-with-pins-below",
+      "words": "esp32 devkit devkitc wroom nodemcu wifi pins header soldered bottom underside below jumper",
+      "variants": [
+        { "name": "30 pins", "stl": "tray-esp32-30-pins", "print": "esp32-30-pins-tray", "scad": "small-tray.scad", "scene": "tray-esp32-30-pins", "words": "devkit v1 doit",
+          "facts": { "Board": "51.8 × 28.2 mm, 15 pins on each side", "Screws": "2, 56 mm apart", "You need": "2 tilting feet", "Weight": "2.4 g" } },
+        { "name": "38 pins", "stl": "tray-esp32-38-pins", "print": "esp32-38-pins-tray", "scad": "pin-tray.scad", "scene": "tray-esp32-38-pins", "words": "devkitc v4",
+          "facts": { "Board": "DevKitC, 48.3 × 27.9 mm, 19 pins on each side", "Screws": "2, 40 mm apart, and a short one", "You need": "2 tilting feet", "Weight": "3.4 g" } }
+      ]
+    },
+    {
+      "id": "tray-pi-pico", "name": "Tray for Raspberry Pi Pico with pins below", "type": "board",
+      "line": "It has forty legs and can't stand",
+      "text": "The tray holds it on two tilting feet, leaning back a little, and leaves every pin free for a plug. No pins soldered yet? Then a corner piece and two wedges do the job too.",
+      "facts": { "Board": "Pico, Pico W and Pico 2, 51 × 21 mm", "Screws": "2, 40 mm apart, and a short one", "You need": "2 tilting feet", "Weight": "2.9 g" },
+      "print": "pi-pico-tray", "stl": "tray-pi-pico", "scad": "pin-tray.scad", "scene": "tray-pi-pico", "guide": "boards-with-pins-below",
+      "words": "raspberry pi pico rp2040 rp2350 pins header soldered bottom underside below jumper microcontroller"
     },
     {
       "id": "tilting-foot", "name": "Tilting foot", "type": "standoff",
@@ -407,11 +494,35 @@
       ]
     },
     {
+      "id": "servo-wheel", "name": "Servo wheel", "type": "servo",
+      "line": "Round and round, if your servo is that kind",
+      "text": "For 9 g servos that never stop turning, like the FS90R. With a normal one your robot goes forward half a turn and then thinks better of it. The horn with two arms lies in the groove, and two rubber bands are the tyre.",
+      "facts": { "Across": "55 mm, with its rubber bands", "Rubber bands": "2, 2 mm wide and 6 to 7 cm long", "Screws": "2 short ones, and the servo's own", "Weight": "9.0 g" },
+      "print": "servo-wheels", "stl": "servo-wheel", "scad": "servo-wheel.scad", "scene": "servo-robot-m", "guide": "servo-wheel",
+      "words": "fs90r continuous rotation wheel robot tyre tire rubber band"
+    },
+    {
+      "id": "claw", "name": "Claw", "type": "servo",
+      "line": "It holds a table tennis ball and your attention",
+      "text": "One 9 g servo turns the first finger, and the teeth at its root take the second one along. It sits on the bare shaft, so the horn can stay in the bag.",
+      "facts": { "Opens": "92 mm at the tips, at 45 degrees", "Servo": "9 g: SG90, MG90S" },
+      "print": "claw", "scad": "claw.scad", "scene": "claw", "guide": "claw",
+      "words": "gripper grabber hand finger robot arm grab pick servo sg90 mg90s",
+      "variants": [
+        { "name": "Stand", "stl": "claw-stand",
+          "facts": { "Screws": "2, and 2 short ones for the servo", "Weight": "12 g" } },
+        { "name": "First finger", "stl": "claw-driven-finger",
+          "facts": { "Screws": "the servo's own small one", "Weight": "8.6 g" } },
+        { "name": "Second finger", "stl": "claw-second-finger",
+          "facts": { "Screws": "1 short axle", "Weight": "8.9 g" } }
+      ]
+    },
+    {
       "id": "motor-clamp", "name": "Motor clamp", "type": "motor",
       "line": "Sits on a motor until it behaves",
       "text": "Put it over the motor and turn in the two screws, a little on each side in turn. It's slightly lower than the motor, so it really presses.",
       "facts": { "Metal screws": "none" },
-      "scad": "motor-clamp.scad", "guide": "motors", "words": "gearmotor gear motor dc bracket mount wheel robot pololu",
+      "scad": "motor-clamp.scad", "guide": "motors", "words": "gearmotor motor dc bracket mount wheel robot pololu",
       "variants": [
         { "name": "Micro", "stl": "motor-clamp-micro", "print": "motor-micro", "scene": "motor-clamp-micro", "turn": [90, 0, 180, 0, -7.9, 0], "words": "n20 micro metal gearmotor",
           "facts": { "Motor": "micro metal gearmotor (N20)", "Weight": "2.7 g", "Screws": "2, 24 mm apart" } },
@@ -427,7 +538,7 @@
       "id": "motor-bracket", "name": "Motor bracket", "type": "motor",
       "line": "For people who believe in metal",
       "text": "Fits the same holes in the plate as the clamp, but holds the motor by its own metal screws. First the motor goes on the bracket, then the bracket goes on the plate.",
-      "scad": "motor-bracket.scad", "guide": "motors", "words": "gearmotor gear motor dc mount wheel robot pololu",
+      "scad": "motor-bracket.scad", "guide": "motors", "words": "gearmotor motor dc mount wheel robot pololu",
       "variants": [
         { "name": "Micro", "stl": "motor-bracket-micro", "print": "motor-micro", "scene": "motor-bracket-micro", "turn": [90, 0, 180, 0, -7.9, 0], "words": "n20 micro metal gearmotor",
           "facts": { "Motor": "micro metal gearmotor (N20)", "Weight": "2.0 g", "Screws": "2, 24 mm apart", "Metal screws": "2 × M1.6 × 4" } },
@@ -451,6 +562,255 @@
           "facts": { "Motor": "28BYJ-48, the small one with the blue cable box", "Weight": "4.8 g", "Screws": "2, 40 mm apart" } },
         { "name": "NEMA 17", "stl": "stepper-clamp-nema17", "print": "stepper-nema17", "scene": "stepper-nema17", "turn": [90, 0, 180, 0, -7.9, 0], "words": "nema17 42mm 17hs",
           "facts": { "Motor": "NEMA 17, 42 mm wide, any length", "Weight": "9.8 g", "Screws": "2, 56 mm apart", "Also needed": "a wedge behind it" } }
+      ]
+    },
+    {
+      "id": "cog", "name": "Cog", "type": "cog",
+      "line": "12, 20 or 28 teeth, and they all get along",
+      "text": "Add up the teeth of two cogs and divide by eight: that's how many holes apart they sit. The number on a cog has to be the same as on your plate, or the teeth never meet. The print file has six cogs, six axles and a crank.",
+      "scad": "cog.scad", "guide": "cogs-and-games.md#cogs",
+      "words": "gear gearwheel wheel tooth teeth transmission ratio mechanism machine",
+      "variants": [
+        { "name": "28 teeth", "system": "8", "print": "cogs", "stl": "cog-28", "scene": "cogs",
+          "facts": { "Across": "60 mm", "Distance to 28 / 20 / 12 teeth": "7 / 6 / 5 holes", "Turns on": "a short axle", "Weight": "9.3 g" } },
+        { "name": "28 teeth", "system": "8.33", "print": "cogs-8.33", "stl": "cog-28-8.33", "scene": "cogs-8.33", "picture": "cog-8.33",
+          "facts": { "Across": "62 mm", "Distance to 28 / 20 / 12 teeth": "7 / 6 / 5 holes", "Turns on": "a short axle", "Weight": "10 g" } },
+        { "name": "20 teeth", "system": "8", "print": "cogs", "stl": "cog-20", "scene": "cogs",
+          "facts": { "Across": "44 mm", "Distance to 28 / 20 / 12 teeth": "6 / 5 / 4 holes", "Turns on": "a short axle", "Weight": "5.5 g" } },
+        { "name": "20 teeth", "system": "8.33", "print": "cogs-8.33", "stl": "cog-20-8.33", "scene": "cogs-8.33", "picture": "cog-8.33",
+          "facts": { "Across": "46 mm", "Distance to 28 / 20 / 12 teeth": "6 / 5 / 4 holes", "Turns on": "a short axle", "Weight": "6.0 g" } },
+        { "name": "12 teeth", "system": "8", "print": "cogs", "stl": "cog-12", "scene": "cogs",
+          "facts": { "Across": "28 mm", "Distance to 28 / 20 / 12 teeth": "5 / 4 / 3 holes", "Turns on": "a short axle", "Weight": "2.1 g" } },
+        { "name": "12 teeth", "system": "8.33", "print": "cogs-8.33", "stl": "cog-12-8.33", "scene": "cogs-8.33", "picture": "cog-8.33",
+          "facts": { "Across": "29 mm", "Distance to 28 / 20 / 12 teeth": "5 / 4 / 3 holes", "Turns on": "a short axle", "Weight": "2.3 g" } }
+      ]
+    },
+    {
+      "id": "axle", "name": "Axle", "type": "cog",
+      "line": "Everything that turns, turns on this",
+      "text": "Put the cog on it and screw it into any hole until it stops. It stops before the cog does, so the cog stays loose even when the axle is tight. The long one is for the rope drum and the tall pawl, the one with the wide head keeps the clock spring where it belongs.",
+      "print": "axles", "scad": "axle.scad", "scene": "cogs", "guide": "cogs-and-games.md#cogs",
+      "words": "shaft pin pivot bearing screw cog gear wheel",
+      "variants": [
+        { "name": "Short", "stl": "axle", "turn": [180, 0, 0, 0, 0, 14.7],
+          "facts": { "Holds": "6 mm, so one cog", "Weight": "0.81 g" } },
+        { "name": "Long", "stl": "axle-long", "turn": [180, 0, 0, 0, 0, 24.7],
+          "facts": { "Holds": "16 mm", "Weight": "1.5 g" } },
+        { "name": "Wide head", "stl": "axle-wide-head", "turn": [180, 0, 0, 0, 0, 27.4],
+          "facts": { "Holds": "18.7 mm, the wheel of the clock spring", "Weight": "2.1 g" } }
+      ]
+    },
+    {
+      "id": "crank-handle", "name": "Crank handle", "type": "cog",
+      "line": "An engine that runs on breakfast",
+      "text": "It screws into one of the small holes of a big cog, and your fingers do the rest. Crank to the left. To the right it comes undone, and then you're holding a handle and nothing else.",
+      "facts": { "Grip": "16 mm long", "Fits": "the cogs with 20 and 28 teeth, and the rope drum", "Weight": "2.7 g" },
+      "print": "crank-handles", "stl": "crank-handle", "scad": "crank-handle.scad", "scene": "rod-and-lever", "guide": "cogs-and-games.md#cogs", "turn": [180, 0, 0, 0, 0, 30.7],
+      "words": "grip turn hand cog gear"
+    },
+    {
+      "id": "rod-and-lever", "name": "Rod and lever", "type": "cog",
+      "line": "They turn round and round into to and fro",
+      "text": "The rod goes from the crank to the lever, and whatever you screw to the other end of the lever snaps or waves. There are three holes on each side. The nearer to the middle the rod pulls, the wider the lever swings.",
+      "print": "rod-and-lever", "scene": "rod-and-lever", "guide": "cogs-and-games.md#rod-and-lever",
+      "words": "linkage arm swing jaw crank connecting mechanism cog gear",
+      "variants": [
+        { "name": "Rod", "stl": "rod", "scad": "rod.scad",
+          "facts": { "Length": "81 mm, eight holes from eye to eye", "Turns on": "the crank handle and a short axle", "Weight": "2.9 g" } },
+        { "name": "Lever", "stl": "lever", "scad": "lever.scad",
+          "facts": { "Length": "92 mm", "Swings": "about 85, 60 or 50 degrees", "Turns on": "a short axle", "Weight": "4.8 g" } }
+      ]
+    },
+    {
+      "id": "rack", "name": "Rack", "type": "cog",
+      "line": "A cog that somebody rolled out flat",
+      "text": "The cog turns on the spot, the rack runs to and fro, and at the end of its way it stops by itself. Screw something to its arm, a shy dragon for example. Two axles carry it, six holes apart in one row, and the cog stands between them.",
+      "scad": "rack.scad", "guide": "cogs-and-games.md#rack",
+      "words": "linear slide pinion rail straight to and fro cog gear",
+      "variants": [
+        { "system": "8", "print": "rack", "stl": "rack", "scene": "rack",
+          "facts": { "Length": "175 mm", "Runs": "72 mm, nine holes", "Distance to 28 / 20 / 12 teeth": "5 / 4 / 3 rows", "Weight": "11 g" } },
+        { "system": "8.33", "print": "rack-8.33", "stl": "rack-8.33", "scene": "rack-8.33", "picture": "rack-8.33",
+          "facts": { "Length": "181 mm", "Runs": "75 mm, nine holes", "Distance to 28 / 20 / 12 teeth": "5 / 4 / 3 rows", "Weight": "12 g" } }
+      ]
+    },
+    {
+      "id": "pawl", "name": "Pawl", "type": "cog",
+      "line": "A small tooth that says no",
+      "text": "It drops between the teeth of a cog, and then the cog only turns one way. So the bucket stays up while you rest your arm. It works by its own weight, which means the plate has to stand up. To turn back, crank a tiny bit further, lift the pawl with a finger and let the crank back slowly.",
+      "scad": "pawl.scad", "guide": "cogs-and-games.md#crane",
+      "words": "ratchet click lock stop hold cog gear",
+      "variants": [
+        { "name": "Flat", "system": "8", "print": "pawls", "stl": "pawl", "scene": "clock-spring",
+          "facts": { "For": "cogs that lie on the plate", "Its axle": "a short one, 4 holes to the right of the cog's and 3 up", "Weight": "1.6 g" } },
+        { "name": "Flat", "system": "8.33", "print": "pawls-8.33", "stl": "pawl-8.33", "scene": "clock-spring-8.33", "picture": "pawl-8.33",
+          "facts": { "For": "cogs that lie on the plate", "Its axle": "a short one, 4 holes to the right of the cog's and 3 up", "Weight": "1.6 g" } },
+        { "name": "Tall", "system": "8", "print": "pawls", "stl": "pawl-tall", "scene": "crane",
+          "facts": { "For": "the rope drum", "Its axle": "a long one, 4 holes to the right of the drum's and 3 up", "Weight": "2.6 g" } },
+        { "name": "Tall", "system": "8.33", "print": "pawls-8.33", "stl": "pawl-tall-8.33", "scene": "crane-8.33", "picture": "pawl-8.33",
+          "facts": { "For": "the rope drum", "Its axle": "a long one, 4 holes to the right of the drum's and 3 up", "Weight": "2.7 g" } }
+      ]
+    },
+    {
+      "id": "rope-drum", "name": "Rope drum", "type": "cog",
+      "line": "28 teeth, and a belly full of string",
+      "text": "The string winds up behind the teeth, where the crank handle can't catch it. Put a rope wheel up high and you have a crane, or a very slow lift for the plastic people. They won't mind, they've got nowhere to be.",
+      "scad": "rope-drum.scad", "guide": "cogs-and-games.md#crane",
+      "words": "winch hoist string rope crane lift pulley cog gear",
+      "variants": [
+        { "system": "8", "print": "rope-drum", "stl": "rope-drum", "scene": "crane",
+          "facts": { "Across": "60 mm", "One turn": "about 55 mm of string", "Distance to 28 / 20 / 12 teeth": "7 / 6 / 5 holes", "Turns on": "a long axle", "Weight": "12 g" } },
+        { "system": "8.33", "print": "rope-drum-8.33", "stl": "rope-drum-8.33", "scene": "crane-8.33", "picture": "rope-drum-8.33",
+          "facts": { "Across": "62 mm", "One turn": "about 55 mm of string", "Distance to 28 / 20 / 12 teeth": "7 / 6 / 5 holes", "Turns on": "a long axle", "Weight": "13 g" } }
+      ]
+    },
+    {
+      "id": "rope-wheel", "name": "Rope wheel", "type": "cog",
+      "line": "For strings that have to go round a corner",
+      "text": "A small wheel with a groove. Screw it up high, lay the string over it, and when you pull here, something goes up over there. It turns in the plate, or at the end of a lever that sticks out over the edge.",
+      "facts": { "Across": "28 mm", "String": "up to 2 mm thick", "Turns on": "a short axle", "Weight": "2.5 g" },
+      "print": "rope-wheels", "stl": "rope-wheel", "scad": "rope-wheel.scad", "scene": "crane", "guide": "cogs-and-games.md#crane",
+      "words": "pulley string rope crane block"
+    },
+    {
+      "id": "bucket", "name": "Bucket", "type": "cog",
+      "line": "For cargo that won't take the stairs",
+      "text": "Pull a string through its two holes and make a knot at each end. It carries screws, small animals made of rubber, and secret messages from the floor to the desk.",
+      "facts": { "Size": "32 mm across, 26 mm high", "Weight": "4.1 g" },
+      "print": "bucket", "stl": "bucket", "scad": "bucket.scad", "scene": "crane", "guide": "cogs-and-games.md#crane",
+      "words": "cargo crane basket load"
+    },
+    {
+      "id": "clock-spring", "name": "Clock spring", "type": "cog",
+      "line": "It keeps working after you've stopped",
+      "text": "Wind it up by two turns, lift the pawl, and it drives the cogs until it's empty. You can't wind it too far, it stops by itself. Print it in PETG, because PLA cracks when it stays bent. Take the crank handle out before you lift the pawl, and keep fingers, hair and faces away from the cogs: they spin fast enough to hurt.",
+      "scad": "clock-spring.scad", "guide": "cogs-and-games.md#clock-spring",
+      "words": "wind up watch windup motor energy clockwork cog gear",
+      "variants": [
+        { "name": "Spring", "system": "8", "print": "clock-spring", "stl": "clock-spring", "scene": "clock-spring",
+          "facts": { "Strip": "76 cm, rolled up", "Its foot": "2 screws from behind, 6 holes above the wheel", "Material": "PETG", "Weight": "17 g" } },
+        { "name": "Spring", "system": "8.33", "print": "clock-spring-8.33", "stl": "clock-spring-8.33", "scene": "clock-spring-8.33", "picture": "clock-spring-8.33",
+          "facts": { "Strip": "76 cm, rolled up", "Its foot": "2 screws from behind, 6 holes above the wheel", "Material": "PETG", "Weight": "17 g" } },
+        { "name": "Its wheel", "system": "8", "print": "clock-spring", "stl": "clock-spring-wheel", "scene": "clock-spring",
+          "facts": { "Across": "36 teeth, 76 mm", "Distance to 28 / 20 / 12 teeth": "8 / 7 / 6 holes", "Turns on": "the axle with the wide head", "Weight": "13 g" } },
+        { "name": "Its wheel", "system": "8.33", "print": "clock-spring-8.33", "stl": "clock-spring-wheel-8.33", "scene": "clock-spring-8.33", "picture": "clock-spring-8.33",
+          "facts": { "Across": "36 teeth, 79 mm", "Distance to 28 / 20 / 12 teeth": "8 / 7 / 6 holes", "Turns on": "the axle with the wide head", "Weight": "14 g" } }
+      ]
+    },
+    {
+      "id": "motor-drive", "name": "Drive for the yellow motor", "type": "cog",
+      "line": "For when your arm has had enough",
+      "text": "The holder goes beside the plate, the yellow motor slides in, and its cog stands level with all the others. Take the crank off and let two AA batteries do it. The shaft stands three holes outside the last row, so you go on counting as if it were just another cog.",
+      "scad": "motor-drive.scad", "guide": "cogs-and-games.md#a-motor-for-the-cogs", "build": true,
+      "words": "yellow tt motor dc gearmotor battery cog gear",
+      "variants": [
+        { "name": "Holder", "system": "8", "print": "motor-drive", "stl": "motor-drive-holder", "scene": "motor-drive",
+          "facts": { "Fits": "the yellow TT motor", "Screws": "3", "Place": "left or right of the plate", "Weight": "8.4 g" } },
+        { "name": "Holder", "system": "8.33", "print": "motor-drive-8.33", "stl": "motor-drive-holder-8.33", "scene": "motor-drive-8.33", "picture": "motor-drive-8.33",
+          "facts": { "Fits": "the yellow TT motor", "Screws": "3", "Place": "left or right of the plate", "Weight": "8.7 g" } },
+        { "name": "20 teeth", "system": "8", "print": "motor-drive", "stl": "motor-drive-cog-20", "scene": "motor-drive",
+          "facts": { "Across": "44 mm", "Distance to 28 / 20 / 12 teeth": "6 / 5 / 4 holes", "Sits on": "the motor's shaft", "Weight": "5.4 g" } },
+        { "name": "20 teeth", "system": "8.33", "print": "motor-drive-8.33", "stl": "motor-drive-cog-20-8.33", "scene": "motor-drive-8.33", "picture": "motor-drive-8.33",
+          "facts": { "Across": "46 mm", "Distance to 28 / 20 / 12 teeth": "6 / 5 / 4 holes", "Sits on": "the motor's shaft", "Weight": "5.8 g" } },
+        { "name": "12 teeth", "system": "8", "print": "motor-drive", "stl": "motor-drive-cog-12", "scene": "motor-drive",
+          "facts": { "Across": "28 mm", "Distance to 28 / 20 / 12 teeth": "5 / 4 / 3 holes", "Sits on": "the motor's shaft", "Weight": "2.2 g" } },
+        { "name": "12 teeth", "system": "8.33", "print": "motor-drive-8.33", "stl": "motor-drive-cog-12-8.33", "scene": "motor-drive-8.33", "picture": "motor-drive-8.33",
+          "facts": { "Across": "29 mm", "Distance to 28 / 20 / 12 teeth": "5 / 4 / 3 holes", "Sits on": "the motor's shaft", "Weight": "2.4 g" } }
+      ]
+    },
+    {
+      "id": "servo-drive", "name": "Drive for a small servo", "type": "cog",
+      "line": "It turns exactly as far as you tell it",
+      "text": "The same place as the yellow motor and the same cogs, only now a program decides. A normal servo turns half way round and comes back, one like the FS90R goes on and on. The cog sits on the horn from the servo's bag, or straight on the shaft if the bag is long gone.",
+      "scad": "servo-drive.scad", "guide": "cogs-and-games.md#a-motor-for-the-cogs", "build": true,
+      "words": "9g sg90 mg90s fs90r micro servo arduino horn cog gear",
+      "variants": [
+        { "name": "Holder, horn", "system": "8", "print": "servo-drive-horn", "stl": "servo-drive-holder-horn", "scene": "servo-drive", "turn": [90, 0, 0, 0, 24.7, 0],
+          "facts": { "Fits": "9 g: SG90, MG90S, FS90R", "Screws": "2, and 2 short ones", "Place": "left or right of the plate", "Weight": "8.0 g" } },
+        { "name": "Holder, horn", "system": "8.33", "print": "servo-drive-horn-8.33", "stl": "servo-drive-holder-horn-8.33", "scene": "servo-drive-8.33", "picture": "servo-drive-8.33", "turn": [90, 0, 0, 0, 24.7, 0],
+          "facts": { "Fits": "9 g: SG90, MG90S, FS90R", "Screws": "2, and 2 short ones", "Place": "left or right of the plate", "Weight": "8.2 g" } },
+        { "name": "20 teeth, horn", "system": "8", "print": "servo-drive-horn", "stl": "servo-drive-cog-20-horn", "scene": "servo-drive", "turn": [180, 0, 0, 0, 0, 6],
+          "facts": { "Across": "44 mm", "Distance to 28 / 20 / 12 teeth": "6 / 5 / 4 holes", "Sits on": "the horn, with 2 short screws", "Weight": "5.5 g" } },
+        { "name": "20 teeth, horn", "system": "8.33", "print": "servo-drive-horn-8.33", "stl": "servo-drive-cog-20-horn-8.33", "scene": "servo-drive-8.33", "picture": "servo-drive-8.33", "turn": [180, 0, 0, 0, 0, 6],
+          "facts": { "Across": "46 mm", "Distance to 28 / 20 / 12 teeth": "6 / 5 / 4 holes", "Sits on": "the horn, with 2 short screws", "Weight": "5.9 g" } },
+        { "name": "28 teeth, horn", "system": "8", "print": "servo-drive-horn", "stl": "servo-drive-cog-28-horn", "scene": "servo-drive", "turn": [180, 0, 0, 0, 0, 6],
+          "facts": { "Across": "60 mm", "Distance to 28 / 20 / 12 teeth": "7 / 6 / 5 holes", "Sits on": "the horn, with 2 short screws", "Weight": "9.8 g" } },
+        { "name": "28 teeth, horn", "system": "8.33", "print": "servo-drive-horn-8.33", "stl": "servo-drive-cog-28-horn-8.33", "scene": "servo-drive-8.33", "picture": "servo-drive-8.33", "turn": [180, 0, 0, 0, 0, 6],
+          "facts": { "Across": "62 mm", "Distance to 28 / 20 / 12 teeth": "7 / 6 / 5 holes", "Sits on": "the horn, with 2 short screws", "Weight": "11 g" } },
+        { "name": "Holder, shaft", "system": "8", "print": "servo-drive", "stl": "servo-drive-holder", "scene": "servo-drive-shaft",
+          "facts": { "Fits": "9 g: SG90, MG90S, FS90R", "Screws": "2, and 2 short ones", "Place": "left or right of the plate", "Weight": "6.2 g" } },
+        { "name": "Holder, shaft", "system": "8.33", "print": "servo-drive-8.33", "stl": "servo-drive-holder-8.33", "scene": "servo-drive-shaft-8.33", "picture": "servo-drive-8.33",
+          "facts": { "Fits": "9 g: SG90, MG90S, FS90R", "Screws": "2, and 2 short ones", "Place": "left or right of the plate", "Weight": "6.4 g" } },
+        { "name": "20 teeth, shaft", "system": "8", "print": "servo-drive", "stl": "servo-drive-cog-20", "scene": "servo-drive-shaft", "turn": [180, 0, 0, 0, 0, 6],
+          "facts": { "Across": "44 mm", "Distance to 28 / 20 / 12 teeth": "6 / 5 / 4 holes", "Sits on": "the bare shaft", "Weight": "5.3 g" } },
+        { "name": "20 teeth, shaft", "system": "8.33", "print": "servo-drive-8.33", "stl": "servo-drive-cog-20-8.33", "scene": "servo-drive-shaft-8.33", "picture": "servo-drive-8.33", "turn": [180, 0, 0, 0, 0, 6],
+          "facts": { "Across": "46 mm", "Distance to 28 / 20 / 12 teeth": "6 / 5 / 4 holes", "Sits on": "the bare shaft", "Weight": "5.8 g" } },
+        { "name": "28 teeth, shaft", "system": "8", "print": "servo-drive", "stl": "servo-drive-cog-28", "scene": "servo-drive-shaft", "turn": [180, 0, 0, 0, 0, 6],
+          "facts": { "Across": "60 mm", "Distance to 28 / 20 / 12 teeth": "7 / 6 / 5 holes", "Sits on": "the bare shaft", "Weight": "9.7 g" } },
+        { "name": "28 teeth, shaft", "system": "8.33", "print": "servo-drive-8.33", "stl": "servo-drive-cog-28-8.33", "scene": "servo-drive-shaft-8.33", "picture": "servo-drive-8.33", "turn": [180, 0, 0, 0, 0, 6],
+          "facts": { "Across": "62 mm", "Distance to 28 / 20 / 12 teeth": "7 / 6 / 5 holes", "Sits on": "the bare shaft", "Weight": "10 g" } }
+      ]
+    },
+    {
+      "id": "face", "name": "Face", "type": "toy",
+      "line": "Your distance sensor was staring anyway",
+      "text": "The HC-SR04 already has two big round eyes, so all it needs is the rest. The face slips over them and holds without a screw, and it ends behind the front of the eyes, so the sensor sees as well as before.",
+      "facts": { "Fits": "the HC-SR04 in its small tray" },
+      "print": "faces", "scad": "face.scad", "guide": "cogs-and-games.md#faces", "turn": [90, 0, 180, 0, 0, 0],
+      "words": "mask animal cat dog monster robot hc-sr04 hcsr04 ultrasonic distance sensor eyes kids",
+      "variants": [
+        { "name": "Cat", "stl": "face-cat", "scene": "face-cat",
+          "facts": { "Weight": "4.2 g" } },
+        { "name": "Dog", "stl": "face-dog", "scene": "face-dog",
+          "facts": { "Weight": "5.1 g" } },
+        { "name": "Monster", "stl": "face-monster", "scene": "face-monster",
+          "facts": { "Weight": "4.4 g" } },
+        { "name": "Robot", "stl": "face-robot", "scene": "face-robot",
+          "facts": { "Weight": "4.6 g" } }
+      ]
+    },
+    {
+      "id": "ramp", "name": "Marble ramp", "type": "toy",
+      "line": "It only goes downhill from here",
+      "text": "A ramp hangs on one screw and lies on a 12 mm standoff, six holes further and one row lower. Put one to the right, the next one to the left four rows below it, and go on until you run out of plate. Marbles are small enough to choke on, so keep them away from children under three.",
+      "facts": { "Marbles": "16 mm", "Length": "92 mm, 6 degrees downhill", "You need": "1 screw and 1 standoff of 12 mm" },
+      "print": "ramps", "scad": "ramp.scad", "scene": "marble-run", "guide": "cogs-and-games.md#marble-run", "build": true,
+      "words": "marble run track ball slope toy game kids",
+      "variants": [
+        { "name": "To the right", "stl": "ramp-right",
+          "facts": { "Weight": "8.1 g" } },
+        { "name": "To the left", "stl": "ramp-left",
+          "facts": { "Weight": "8.1 g" } }
+      ]
+    },
+    {
+      "id": "catapult-arm", "name": "Catapult arm", "type": "toy",
+      "line": "Paper balls only. I mean it",
+      "text": "It turns on a short axle, a rubber band pulls it up, and a standoff stops it before it takes off. The plate stands on two legs. Paper balls can't hurt anybody. Everything harder can, so leave it in the drawer.",
+      "facts": { "Balls": "paper, up to 35 mm", "Length": "139 mm", "You need": "1 short axle, 2 standoffs of 20 mm, 1 short screw", "Weight": "8.5 g" },
+      "print": "catapult-arm", "stl": "catapult-arm", "scad": "catapult-arm.scad", "scene": "catapult", "guide": "cogs-and-games.md#catapult",
+      "words": "throw launcher trebuchet rubber band paper ball toy kids"
+    },
+    {
+      "id": "peg", "name": "Peg", "type": "toy",
+      "line": "Little people for a plate full of holes",
+      "text": "They drop into any hole, and then a plate is a board for noughts and crosses, or for a game that you make up and always win. The shapes tell the players apart, so one colour is enough. They're small enough to choke on, so keep them away from children under three.",
+      "facts": { "Height": "8 mm above the plate", "Holes": "any, side by side too" },
+      "print": "pegs", "scad": "peg.scad", "scene": "pegs", "guide": "cogs-and-games.md#pegs",
+      "words": "game board figure token noughts crosses tic tac toe connect four pin kids",
+      "variants": [
+        { "name": "Round", "stl": "peg-round", "turn": [180, 0, 0, 0, 0, 13.6],
+          "facts": { "Weight": "0.48 g" } },
+        { "name": "Cross", "stl": "peg-cross", "turn": [180, 0, 0, 0, 0, 13.6],
+          "facts": { "Weight": "0.41 g" } },
+        { "name": "Square", "stl": "peg-square", "turn": [180, 0, 0, 0, 0, 13.6],
+          "facts": { "Weight": "0.38 g" } },
+        { "name": "Triangle", "stl": "peg-triangle", "turn": [180, 0, 0, 0, 0, 13.6],
+          "facts": { "Weight": "0.31 g" } },
+        { "name": "Star", "stl": "peg-star", "turn": [180, 0, 0, 0, 0, 13.6],
+          "facts": { "Weight": "0.32 g" } },
+        { "name": "Heart", "stl": "peg-heart", "turn": [180, 0, 0, 0, 0, 13.6],
+          "facts": { "Weight": "0.37 g" } }
       ]
     },
     {

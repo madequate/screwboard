@@ -8,6 +8,7 @@ import { stl, threeMF } from "./save.js";
 
 const START = { shape: "rectangle", spacing: 8, columns: 12, rows: 8, arm: 3, across: 144, wheels: false, wheel: 32, tyre: 7, text: "" };
 const MOST = 40;                                       // holes in a row at most
+const { system } = window;                             // which plate the visitor has
 const FREE = 4, CLEAR = 8;                             // what stays free on each side of the printer's bed, and beside a corner that the printer needs
 const range = (v, low, top) => Math.min(Math.max(low, top), Math.max(low, v));
 const clean = text => known(text).replace(/ +/g, " ").trim().slice(0, 60);
@@ -15,7 +16,7 @@ const clean = text => known(text).replace(/ +/g, " ").trim().slice(0, 60);
 // stage: { viewer, files(list of buttons), numbers(text), note(text) } of catalogue.js
 export function createMaker(form, stage) {
   const field = form.elements;
-  let plate = { ...START }, plan, idle = 0, strange = "";      // strange: signs that somebody typed and that don't exist here
+  let plate = { ...START, spacing: Number(system.value) }, plan, idle = 0, strange = "";      // strange: signs that somebody typed and that don't exist here
 
   // ---------------------------------------------------------------- what is possible
 
@@ -108,9 +109,17 @@ export function createMaker(form, stage) {
     strange = name === "text" ? missing(value) : "";
     if (name === "text") plate.text = clean(value);
     else if (name !== "bed") plate[name] = type === "checkbox" ? checked : name === "shape" ? value : Number(value);
+    if (name === "spacing") system.set(value);         // the whole page follows
     show(false);
     clearTimeout(idle);
     idle = setTimeout(settle, 350);
+  });
+  system.onChange(value => {                           // and the other way round
+    if (plate.spacing === Number(value)) return;
+    plate.spacing = Number(value);
+    if (form.hidden) return;
+    show(true);
+    settle();
   });
   function settle() {
     if (form.hidden || !location.hash.startsWith("#your-plate")) return;      // meanwhile another part is on the stage
@@ -154,6 +163,7 @@ export function createMaker(form, stage) {
   return {
     open(said) {                                       // without settings: the plate from last time
       if (said) plate = read(said);
+      if (said) system.suggest(String(plate.spacing));
       field.text.value = plate.text;
       strange = "";
       stage.files(buttons);

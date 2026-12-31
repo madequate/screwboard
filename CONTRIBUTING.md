@@ -14,11 +14,12 @@ Show it. A photo of a real build helps everybody. Don't tidy up first, nobody wo
 
 ### Wanted
 
-- Something for boards with pins below: Arduino Nano, Raspberry Pi Pico, ESP32 boards, D1 mini. This is the big one.
+- Trays for more boards with pins below: Arduino Nano, D1 mini, and the ESP32 boards that aren't 28 mm wide. The Pico and the two most common ESP32 boards [have theirs](docs/using-it.md#boards-with-pins-below), and [`scad/pin-tray.scad`](scad/pin-tray.scad) is a good start.
 - Trays for other boards ([how to add one](docs/design-rules.md#a-tray-for-another-board)). For a small board three numbers in [`scad/small-tray.scad`](scad/small-tray.scad) are often enough. Tell me which board and which numbers.
 - Holders for push buttons, switches and potentiometers.
 - Holders for the 20 mm gearmotor and for brushless motors.
-- A ball caster, for robots with two wheels and no sense of balance.
+- Wheels for the yellow motor and for micro motors, with a rubber band as the tyre. The [servo wheel](scad/servo-wheel.scad) shows how.
+- More things with teeth. A pair of bevel gears would be nice, so a machine can go round a corner.
 
 Something else is fine too. If it's a large part, open an issue first. Otherwise two people draw the same thing and then have to be polite about it.
 

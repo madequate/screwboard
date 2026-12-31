@@ -2,13 +2,15 @@
 
 Everything you'd otherwise find out the hard way.
 
-**Boards:** [The screw](#the-screw) · [Corner piece and wedges](#corner-piece-and-wedges) · [Side screw](#side-screw) · [Vise](#vise) · [Fence](#fence) · [Trays](#trays) · [Bars](#bars) · [Breadboards](#breadboards) · [Small boards and screens](#small-boards-and-screens) · [Tilting feet](#tilting-feet)
+**Boards:** [The screw](#the-screw) · [Corner piece and wedges](#corner-piece-and-wedges) · [Side screw](#side-screw) · [Vise](#vise) · [Fence](#fence) · [Trays](#trays) · [Bars](#bars) · [Breadboards](#breadboards) · [Small boards and screens](#small-boards-and-screens) · [Tilting feet](#tilting-feet) · [Boards with pins below](#boards-with-pins-below)
 
-**Plates:** [Feet and levels](#feet-and-levels) · [Hinges](#hinges) · [An upright plate](#an-upright-plate) · [Two plates side by side](#two-plates-side-by-side) · [On a laser bed](#on-a-laser-bed)
+**Plates:** [Feet and levels](#feet-and-levels) · [Hinges](#hinges) · [An upright plate](#an-upright-plate) · [A plate on legs](#a-plate-on-legs) · [Two plates side by side](#two-plates-side-by-side) · [On a laser bed](#on-a-laser-bed)
 
-**Motors:** [Servo stand](#servo-stand) · [Shaft or horn](#shaft-or-horn) · [Camera gimbal](#camera-gimbal) · [Sensor arm](#sensor-arm) · [Turntable](#turntable) · [Standard servo](#standard-servo) · [A servo on its side](#a-servo-on-its-side) · [Motors](#motors) · [Steppers](#steppers) · [Round plate](#round-plate)
+**Motors:** [Servo stand](#servo-stand) · [Shaft or horn](#shaft-or-horn) · [Camera gimbal](#camera-gimbal) · [Sensor arm](#sensor-arm) · [Turntable](#turntable) · [Standard servo](#standard-servo) · [A servo on its side](#a-servo-on-its-side) · [Servo wheel](#servo-wheel) · [Marble foot](#marble-foot) · [Claw](#claw) · [Motors](#motors) · [Steppers](#steppers) · [Round plate](#round-plate)
 
 **Wires and power:** [Lever connectors](#lever-connectors) · [Jumper wires](#jumper-wires) · [Cables](#cables) · [Battery box](#battery-box)
+
+**Everything that turns, rolls or flies** has [a page of its own](cogs-and-games.md).
 
 Holes are named by row and hole: rows from the front, holes from the left. Both start at 1, like normal people count. The small dots in the plate mark every fifth one, so you don't have to start over when somebody talks to you.
 
@@ -28,6 +30,12 @@ The holes of such a part are a little long, because it fits both kinds of plates
 
 **The full-thread screw** has no neck at all. In a plain hole the neck of the normal screw leaves nearly 1 mm of air, this one leaves 0.15 mm. Take it where nothing may shift: for the [fence](#fence), and if you like for bars and motor holders. Don't use it in a part that has a thread itself. It would sit in both threads at once, and the part would hang a little above the plate, however hard you turn.
 
+**The paper screw** is a short screw whose thread ends inside the plate, so nothing sticks out behind it. It holds paper and cardboard: make a hole with a pencil, put the screw through and give it two turns.
+
+**The key** is for everyone who can't find the screwdriver, or is too small for it. One end takes the head of a screw, the other end a standoff. It has no long handle, because with one you'd twist the head off.
+
+**The fit test** is a small print that saves you a large one. Its holes come in three widths. One dot is tight, two dots are the same as in every part here, three dots are loose. If a screw goes through two dots with your fingers, print a plate. If it only goes through three, your printer makes holes a little too small, so try 2 % less flow first. The studs on the other half are for toy bricks. There are three sizes, and one of them clicks best.
+
 ## Corner piece and wedges
 
 This holds nearly every board, with or without holes. The corner piece takes one corner, and the wedges press on the two sides it doesn't touch.
@@ -46,7 +54,7 @@ Then unplug it, hold it over a cushion and turn it upside down. If the board fal
 
 **To take the board out,** loosen one wedge by one turn and pull it back. It stays on its screw.
 
-The edge must be free for about 26 mm where the wedge presses, 2 mm wide on both faces of the board. The board can be 1.0 to 1.7 mm thick, and it has 3 mm of room for solder joints below it. A board with long pins on its underside doesn't fit yet: put it into a [breadboard](#breadboards).
+The edge must be free for about 26 mm where the wedge presses, 2 mm wide on both faces of the board. The board can be 1.0 to 1.7 mm thick, and it has 3 mm of room for solder joints below it. A board with long pins on its underside needs [another tray](#boards-with-pins-below) or a [breadboard](#breadboards).
 
 | Board | Plate | Corner piece | Wedges |
 |---|:-:|---|---|
@@ -129,6 +137,7 @@ A tray is made for one kind of board. Two screws hold the tray and the board, an
 | Raspberry Pi Zero, Zero W and Zero 2 W | S | 8 and 4 holes |
 | Arduino Uno R3 and R4 | M | 7 and 7 holes |
 | Arduino Mega 2560 | M | 11 and 7 holes |
+| L298N motor driver, 43 × 43 mm | S | 5 and 5 holes |
 
 ![A Raspberry Pi 5 in its tray on plate M](images/tray-raspberry-pi.jpg)
 
@@ -225,6 +234,31 @@ If the click is too firm or too soft for you, change `finger` in [`tilting-foot.
 
 ![The two screens from behind](images/small-screens-behind.jpg)
 
+## Boards with pins below
+
+| From the front | From behind |
+|:-:|:-:|
+| ![An ESP32 with 30 pins in its tray, on two tilting feet](images/pins-below.jpg) | ![A Raspberry Pi Pico from behind, its pins are free](images/pins-below-behind.jpg) |
+
+Somebody has soldered long pins to the underside of your board, and now it can't lie down any more. So it stands: its tray sits on two [tilting feet](#tilting-feet), and behind it every pin has room for a plug.
+
+| Tray | For a board of | From screw to screw | Screws |
+|---|---|---|---|
+| ESP32 with 30 pins | 51.8 × 28.2 mm, 15 pins on each side | 7 holes, 56 mm | 2 |
+| ESP32 with 38 pins (DevKitC) | 48.3 × 27.9 mm, 19 pins on each side | 5 holes, 40 mm | 2, and a short one |
+| Raspberry Pi Pico, Pico W, Pico 2 | 51 × 21 mm | 5 holes, 40 mm | 2, and a short one |
+
+**Count the pins and measure your board first.** Half a millimetre more or less is fine. ESP32 boards come in about as many sizes as there are shops.
+
+1. Screw two tilting feet to the plate, as far apart as the table says, and lay the tray on their arms.
+2. **30 pins:** put the upper edge of the board under the two lips and lay its lower edge down. The two screws at the lower corners hold the board, the tray and the feet.
+3. **38 pins, and the Pico:** push the end with the USB socket under the two lips and lay the other end down. The two screws hold the tray on its feet. The short one goes into the third hole, and its head presses on the last pin.
+4. Push the board until it clicks. All four angles work, with a plug on every pin.
+
+**To take the board out,** remove the two screws below it, or with 38 pins and the Pico only the short one.
+
+A Pico without pins doesn't need any of this: a [corner piece and two wedges](#corner-piece-and-wedges) hold it. For an Arduino Nano or a D1 mini there's no tray yet, they still have to sit in a [breadboard](#breadboards).
+
 ## Feet and levels
 
 ![Two plates on standoffs](images/two-levels.jpg)
@@ -233,6 +267,7 @@ Standoffs are 12, 15, 20, 25, 30, 40 or 50 mm high. Measure the tallest thing th
 
 - **Feet:** turn four standoffs into the plate from below. The low ones will do, unless a motor lives down there.
 - **Second level:** turn standoffs into the plate from above, put the next plate on them, one screw in each. Two standoffs on each other work too, their heights add up.
+- **Quiet feet:** the soft foot is printed in TPU, so nothing slides across the desk. It goes into the open end of a standoff, or straight into the plate from below. Two fingers are enough, there's no cross in it.
 - **Third level and more:** turn a long standoff through the upper plate until it hangs free in it, like a screw. Then turn it into the standoff below. It holds the plate, and the next level stands on it.
 
 One hole takes a foot or a pillar, but not both, so put the feet one hole further along. Or build it upside down, which sounds silly and looks better: short standoffs into the underside of the upper plate, then long ones through the lower plate into them. Now the long ones are the feet, in the same holes, and the top stays free of screws.
@@ -268,6 +303,15 @@ Two hinges take the place of the two standoffs at the back. They come in 20, 40 
 2. Hold the second plate against the edge of the lower one, its front towards you. The two screws go into its third row from below.
 
 Both plates end at the same height below, so everything stands flat on the table.
+
+## A plate on legs
+
+![Plate M on two legs, seen from behind](images/plate-on-legs.jpg)
+
+Two legs hold a plate up, leaning back by 20 degrees like a painting on an easel. It's the right place for [cogs, ropes and marbles](cogs-and-games.md), and for a dashboard you want to see from the sofa.
+
+1. Stand the plate on the ledges of the two legs: plate M on its long side, plate L on its short side.
+2. Turn a screw into each leg from behind, in the sixth row from below. Holes 3 and 14 are a good place on both.
 
 ## Two plates side by side
 
@@ -389,6 +433,41 @@ For wheels, legs and arms. Wheels need a servo that turns round and round, like 
 For two wheels on one line turn one of the two servos over. It works below the plate too.
 
 ![A 9 g servo under its clamp](images/lying-servo.jpg)
+
+## Servo wheel
+
+![A robot with two servo wheels and a marble foot](images/servo-wheels.jpg)
+
+A wheel of 55 mm for 9 g servos that turn round and round, like the FS90R.
+
+1. Lay the horn with two arms into the groove of the wheel. Turn in two short screws beside it, so that their heads hold its arms.
+2. Two rubber bands are the tyre, 2 mm wide and 6 to 7 cm long. Put them round the wheel, beside each other.
+3. Put the wheel on the servo and turn in the small screw from the servo's bag.
+
+The servo lies [on its side](#a-servo-on-its-side), on top of the plate or below it.
+
+## Marble foot
+
+![The same robot from below, with its marble](images/marble-foot.jpg)
+
+The third wheel for a robot with two. It's a glass marble of 16 mm, so it rolls in every direction. Everything from 15.2 to 16.6 mm works.
+
+- **Motors on top of the plate:** drop the marble into the foot and screw it right under the plate with two screws, 5 holes apart. The plate is its lid, and the floor is 16 mm away.
+- **Motors below the plate:** the foot hangs on two standoffs, with its own lid on top. Standoffs of 15 mm go with wheels of 55 mm, like the [servo wheel](#servo-wheel). Standoffs of 25 mm go with wheels of 65 mm, like the ones that come with yellow motors.
+
+Marbles are small enough to choke on. Keep them away from children under three.
+
+## Claw
+
+![The claw with its servo on plate M](images/claw.jpg)
+
+One 9 g servo turns the first finger, and the teeth at its root take the second one along.
+
+1. Screw the stand to the plate with two screws. The servo goes in from above and gets two short screws, like in the [servo stand](#servo-stand).
+2. Put the second finger on its post and turn a short [axle](cogs-and-games.md#cogs) through it. The finger still has to turn.
+3. Let the servo turn to where the claw should be shut. Press the first finger on the bare shaft, so that both fingers are shut and their teeth meet. Then turn in the small screw from the servo's bag.
+
+It opens by up to 55 degrees, and after that a finger runs into the stand, so tell your program to stop before. At 45 degrees the tips are 92 mm apart. By my sums they press with about 1 N, the weight of a bar of chocolate. That's plenty for a table tennis ball.
 
 ## Motors
 

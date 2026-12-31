@@ -1,5 +1,6 @@
 // catalogue.js : the list, the search and the stage (the 3D view with the details) of the catalogue page.
 // The parts and all texts about them are in parts.json, the builds in scenes.json.
+// A version with "system": "8" or "8.33" exists once for each kind of plate, and only the one for the visitor's plate is shown (system.js).
 
 import { assemble, readModel } from "./mesh.js";
 import { design, draw, places } from "./plate.js";
@@ -7,6 +8,7 @@ import { createViewer } from "./viewer.js";
 
 const GITHUB = "https://github.com/madequate/screwboard";
 const $ = id => document.getElementById(id);
+const { system } = window;
 const STAMP = new URL(import.meta.url).search;         // index.html gives it to every file, see there
 const json = file => fetch(file + STAMP).then(answer => answer.json());
 const make = (tag, values, ...inside) => {
@@ -23,10 +25,13 @@ const dot = type => {
 const [{ types, groups, parts }, scenes] = await Promise.all([json("web/parts.json"), json("web/scenes.json")]);
 
 // A part, or one of its variants, with everything that is known about it
-const versions = part => (part.variants ?? [{}]).map(v => ({
+const every = part => (part.variants ?? [{}]).map(v => ({
   ...part, ...v, name: part.name, variant: v.name,
   facts: { ...v.facts, ...part.facts }, words: `${part.words ?? ""} ${v.words ?? ""} ${v.name ?? ""}`
 }));
+const versions = part => every(part).filter(v => !v.system || v.system === system.value);
+const twice = part => every(part).some(v => v.system);           // one for each kind of plate
+const photo = version => `docs/images/parts/${version.picture ?? version.id}.jpg`;
 
 // ---------------------------------------------------------------- search
 
@@ -61,9 +66,9 @@ function score(version, wanted) {
 // ---------------------------------------------------------------- the list
 
 const cards = new Map(parts.map(part => {
-  const picture = make("img", { src: `docs/images/parts/${part.id}.jpg`, alt: "", loading: "lazy", width: 600, height: 450 });
-  const name = make("strong", {}, dot(part.type), part.name);
-  return [part.id, make("a", { className: "card", href: "#" + part.id }, picture, name, make("span", {}, part.line))];
+  const picture = make("img", { src: photo(versions(part)[0]), alt: "", loading: "lazy", width: 600, height: 450 });
+  const name = make("strong", {}, dot(part.type), part.name), mine = twice(part) || part.own;
+  return [part.id, make("a", { className: mine ? "card mine" : "card", href: "#" + part.id }, picture, name, make("span", {}, part.line))];
 }));
 let group = null;                                      // null: all
 
@@ -71,7 +76,7 @@ function list() {
   const wanted = split($("search").value);
   const found = parts
     .filter(part => !group || group.types.includes(part.type))
-    .map(part => [part, Math.max(...versions(part).map(v => score(v, wanted)))])
+    .map(part => [part, Math.max(...every(part).map(v => score(v, wanted)))])
     .filter(([, points]) => points > 0)
     .sort((a, b) => b[1] - a[1])
     .map(([part]) => cards.get(part.id));
@@ -118,7 +123,7 @@ $("stage").classList.toggle("flat", !viewer);          // without 3D there is st
 // Every printed part by the name of its STL file: where it is, its colour, and how to turn it from the way it prints to the way it is used.
 // Plates have no file here, the page draws them itself: with a thread in every hole a file has up to 62 MB
 const printed = {};
-for (const { plate, print, stl, type, turn } of parts.flatMap(versions)) {
+for (const { plate, print, stl, type, turn } of parts.flatMap(every)) {
   const colour = types[type].colour;
   if (plate) printed[print] = { file: print, plate, colour };
   else if (stl) printed[stl] = { file: `stl/${stl}.stl`, colour, turn };
@@ -202,18 +207,20 @@ function show(version, lone = false) {                 // lone: don't show it in
   $("type").replaceChildren(dot(type), types[type].name);
   $("name").textContent = name;
   $("text").textContent = text;
-  $("photo").src = `docs/images/parts/${id}.jpg`;
+  $("photo").src = photo(version);
   $("facts").replaceChildren(...Object.entries(facts).map(([label, value]) => make("div", {}, make("dt", {}, label), make("dd", {}, value))));
   $("note").textContent = "";
   $("maker").hidden = $("settings").hidden = !own;
   $("stage").classList.toggle("own", own);
+  $("yours").hidden = own || !version.system;
+  $("any").hidden = own || Boolean(version.system);
 
   const all = versions(parts.find(part => part.id === id));
   $("variants").replaceChildren(...(all.length > 1 ? all : []).map(v => {
     const button = make("button", { type: "button", onclick: () => show(v, v.scene === scene) }, v.variant);      // in the same build you wouldn't see any difference
     button.setAttribute("aria-pressed", v.variant === version.variant);
     return button;
-  }), ...(more ? [make("a", { href: more }, "Your own size")] : []));
+  }), ...(more ? [make("a", { href: more + (system.value === "8" ? "" : "&spacing=8.33") }, "Your own size")] : []));
 
   const file = (href, label, kind, main) => {
     const link = make("a", { href, className: main ? "button main" : "button" }, label, make("small", {}, kind));
@@ -224,7 +231,7 @@ function show(version, lone = false) {                 // lone: don't show it in
     ...(print ? [file(`3mf/${print}.3mf`, "Print file", "3MF", true)] : []),
     ...(stl ? [file(`stl/${stl}.stl`, "Single part", "STL", !print)] : []),
     ...(scad ? [file(`${GITHUB}/blob/main/scad/${scad}`, "Source", "OpenSCAD")] : []));
-  $("guide").href = `${GITHUB}/blob/main/docs/using-it.md${guide ? "#" + guide : ""}`;
+  $("guide").href = `${GITHUB}/blob/main/docs/${guide?.includes(".md") ? guide : "using-it.md" + (guide ? "#" + guide : "")}`;
 
   $("both").hidden = !(alone && scene);
   if (own) return openMaker();
@@ -263,6 +270,15 @@ $("close").onclick = () => {
   history.replaceState(null, "", location.pathname + location.search);
   route();
 };
+
+// The other kind of plate: the same size of the same part
+system.onChange(() => {
+  for (const part of parts.filter(twice)) cards.get(part.id).querySelector("img").src = photo(versions(part)[0]);
+  list();
+  const all = now && versions(parts.find(part => part.id === now.id));
+  if (now?.system) show(all.find(v => v.variant === now.variant) ?? all[0]);
+  else if (now?.more) show(now);
+});
 
 list();
 route();

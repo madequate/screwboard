@@ -7,6 +7,11 @@
   --soft: #5d5c57;
   --field: #f1f0ed;
   --yellow: #efd006;
+  --card: #f6f5f2;
+  --blue: #d9eaf9;                 /* made for a plate with a hole every 8 mm ... */
+  --blue-strong: #a9cff2;
+  --orange: #fde6cd;               /* ... and every 8.33 mm */
+  --orange-strong: #f9c48f;
   --paper: radial-gradient(110% 100% at 50% 35%, #ebe9e5, #cdcac4);
   --dim: 1;
 }
@@ -16,10 +21,19 @@
     --ink: #f0f0ec;
     --soft: #b0afa9;
     --field: #2b2b29;
+    --card: #232321;
+    --blue: #1c3148;
+    --blue-strong: #7db4e6;
+    --orange: #45301b;
+    --orange-strong: #f0ad6b;
     --paper: radial-gradient(110% 100% at 50% 35%, #cfcdc9, #a5a29c);
     --dim: .88;
   }
 }
+
+[data-system="8"] { --mine: var(--blue); --mine-strong: var(--blue-strong); }
+[data-system="8.33"] { --mine: var(--orange); --mine-strong: var(--orange-strong); }
+[data-system="8"] .on833, [data-system="8.33"] .on8 { display: none; }
 
 * { box-sizing: border-box; min-width: 0; }
 html { scroll-padding-top: 20px; scrollbar-gutter: stable; }
@@ -49,10 +63,19 @@ nav { display: flex; gap: 20px; }
 .version { display: inline-block; margin-right: 6px; padding: 3px 10px; border: 2px solid var(--yellow); border-radius: 6px; background: var(--yellow); color: #1b1b1a; font-weight: 600; white-space: nowrap; }
 .version + .version { background: none; color: inherit; }
 
+/* which plate the visitor has */
+.plates { display: flex; align-items: center; gap: 8px 16px; }
+.plates > div { flex: none; display: flex; padding: 3px; border-radius: 22px; background: var(--field); }
+.plates button { min-height: 40px; padding: 0 16px; border-radius: 19px; background: none; font-weight: 600; white-space: nowrap; }
+.plates button[aria-pressed=true] { background: var(--mine-strong); color: #1b1b1a; }
+#mine { justify-content: space-between; margin-top: 24px; padding: 14px 18px; border-radius: 16px; background: var(--card); }
+#which { max-width: 62ch; font-size: 15px; line-height: 1.4; }
+#which b { display: block; font-size: 16px; }
+
 #search {
   width: 100%;
   height: 54px;
-  margin: 24px 0 14px;
+  margin: 14px 0;
   padding: 0 18px;
   border: 2px solid var(--ink);
   border-radius: 12px;
@@ -77,15 +100,19 @@ nav { display: flex; gap: 20px; }
 #groups button[aria-pressed=true], #variants button[aria-pressed=true] { background: var(--ink); color: var(--ground); }
 #variants a { border: 2px solid var(--field); background: none; }
 .dot { flex: none; display: inline-block; width: 11px; height: 11px; margin-right: 5px; border-radius: 50%; box-shadow: inset 0 0 0 1px #0003; }
-#count { margin: 18px 0 12px; color: var(--soft); }
+.beside { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 24px; margin: 18px 0 12px; color: var(--soft); }
+#key { font-size: 14.5px; }
+#key i { display: inline-block; width: 26px; height: 17px; margin-right: 8px; border-radius: 6px; background: var(--mine); box-shadow: inset 0 0 0 1.5px var(--mine-strong); vertical-align: -3px; }
+#key b { color: var(--ink); }
 
-#list { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(45%, 190px), 1fr)); gap: 26px 16px; }
-.card { display: block; text-decoration: none; }
-.card img { height: auto; aspect-ratio: 4 / 3; margin-bottom: 9px; border-radius: 12px; object-fit: cover; background: var(--paper); }
-.card:hover img { box-shadow: 0 0 0 3px var(--soft); }
-.card[aria-current] img { box-shadow: 0 0 0 5px var(--yellow); }
-.card strong { display: block; line-height: 1.25; }
-.card span { display: block; margin-top: 3px; color: var(--soft); font-size: 14.5px; line-height: 1.35; }
+#list { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(46%, 190px), 1fr)); gap: 14px; }
+.card { display: block; padding: 7px 7px 13px; border-radius: 17px; background: var(--card); text-decoration: none; }
+.card.mine { background: var(--mine); }
+.card img { height: auto; aspect-ratio: 4 / 3; margin-bottom: 9px; border-radius: 11px; object-fit: cover; background: var(--paper); }
+.card:hover { box-shadow: 0 0 0 2px var(--soft); }
+.card[aria-current] { box-shadow: 0 0 0 4px var(--yellow); }
+.card strong { display: block; margin-inline: 4px; line-height: 1.25; }
+.card span { display: block; margin: 3px 4px 0; color: var(--soft); font-size: 14.5px; line-height: 1.35; }
 
 footer { display: grid; gap: 12px; max-width: 68ch; margin-top: 48px; padding-top: 22px; border-top: 2px solid var(--ink); }
 
@@ -115,8 +142,12 @@ footer { display: grid; gap: 12px; max-width: 68ch; margin-top: 48px; padding-to
 #view svg { width: 22px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
 
 #details { display: grid; gap: 14px; padding: 22px clamp(18px, 2.4vw, 36px) 26px; }
-#type { color: var(--soft); font-size: 14.5px; }
-h2 { margin-top: -12px; font-size: clamp(26px, 2.6vw, 36px); font-weight: 800; line-height: 1.1; letter-spacing: -.01em; text-wrap: balance; }
+.top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 16px; color: var(--soft); font-size: 14.5px; }
+#any { padding: 3px 12px; border-radius: 14px; background: var(--card); }
+#yours { gap: 10px; }
+#yours button { min-height: 36px; padding: 0 13px; color: var(--ink); }
+#yours button[aria-pressed=true] { color: #1b1b1a; }
+h2 { margin-top: -8px; font-size: clamp(26px, 2.6vw, 36px); font-weight: 800; line-height: 1.1; letter-spacing: -.01em; text-wrap: balance; }
 #text { max-width: 62ch; }
 /* the form of "Your own plate" */
 #maker { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px 24px; }
@@ -165,6 +196,10 @@ dd { font-weight: 600; line-height: 1.35; }
   .open #stage { visibility: visible; }
   .open .ready #photo { visibility: hidden; }
   .all .card:first-child { grid-column: 1 / -1; }      /* the starter set, large */
+}
+@media (max-width: 560px) {
+  #mine { flex-wrap: wrap; padding: 12px 14px; }
+  .plates button { min-height: 44px; }
 }
 @media (max-width: 480px) {
   nav { grid-column: 1 / -1; order: 1; }

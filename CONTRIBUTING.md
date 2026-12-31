@@ -43,3 +43,5 @@ Something else is fine too. If it's a large part, open an issue first. Otherwise
 ## Licence
 
 Everything here is under [CC BY-NC-SA 4.0](LICENSE), and so is what you add: others may use it and change it, with your name on it, but not sell it.
+
+One exception, and it's me: by sending a part you also allow me to include it when I give somebody a licence to sell prints. If you don't want that, say so in the pull request and yours stays out.

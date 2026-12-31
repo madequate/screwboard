@@ -2,6 +2,16 @@
 
 What changed, and whether the things you already printed still fit. The newest version is on top.
 
+## 0.5.1 – 31 December 2026
+
+**What still fits:** everything you've printed. Print the bed pins again anyway, all four of them weigh 3 g.
+
+### Changed
+- **[Bed pins](docs/using-it.md#on-a-laser-bed):** turn an old one a little too hard, and its head comes off. It was a thin one, and the cross for the screwdriver went right through it into the neck. Now the pins have the head of the normal screw, where the cross stops long before the neck. Why they ever had their own is a good question. The thread and the tail are the same as before, so the pins fit just as well.
+
+### Fixed
+- **Guide:** it told you to turn the flat pin until its head is straight, even when it was tight already. That's how you get a head without a pin. Now you turn it back.
+
 ## 0.5 – 31 December 2026
 
 **What still fits:** everything you've printed. Only the camera gimbal is picky: its U and its camera holder are both new, and an old one doesn't fit a new one. Print both or neither.

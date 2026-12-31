@@ -286,11 +286,14 @@ Two pins keep the plate in one place on a bed with an M6 hole every 25 mm, like 
 
 1. Lay the plate on the bed, without feet, so that two holes of the same long row are above two holes of the bed. On an 8.33 mm plate that's every third one. On an 8 mm plate it only happens every 200 mm, so you need plate L (holes 1 and 26 of a row) or a longer one of [your own](https://madequate.github.io/screwboard/#your-plate).
 2. Turn the round pin into one of them from above, and the flat pin into the other one. The further apart they are, the better.
-3. Tighten both, gently. The head of the flat pin has two straight sides, and now they should lie along the row. If they don't, turn it a little until they do. Your eyes are exact enough for that.
+3. Tighten both with two fingers. That's enough, because nothing pulls on them. With a screwdriver it's easy to turn too hard, and then the head comes off.
+4. Look at the head of the flat pin: its two straight sides should lie along the row now. If they're more than 30 degrees off, turn it back a little. Don't turn it further in: the head already sits tight on the plate.
 
 From now on the pins stay in the plate, and you only have to find the two holes.
 
 **Why one is flat:** a printed plate comes out a little shorter than it was drawn, plate L by about half a millimetre. With two round pins the second one wouldn't get into its hole. So the round one decides where the plate is, and the flat one only stops it from turning. Factories do it the same way, and they've had more practice than me.
+
+**If the second pin still misses its hole,** the plate shrank more than the pin can forgive. On an 8.33 mm plate, take two holes that are closer together. On an 8 mm plate, scale it up by 0.2 % in your slicer and print it again.
 
 **How exact:** an M6 thread is 4.9 to 5.15 mm wide inside and the tails are 4.8 mm thick, so the plate can still move a little: up to 0.2 mm in each direction beside the pins, and up to 0.4 mm at the far end of the plate. If that's too much, push it the same way every time before you start. Then the gap is always on the same side.
 

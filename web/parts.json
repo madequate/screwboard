@@ -171,11 +171,11 @@
       "text": "They go through the plate from above and into two holes of a laser bed or an optical table. Take the plate off, put it back next week, and everything on it lies where it was. One pin has a flat tail, because a printed plate is never exactly as long as it should be, and with two round pins the second one wouldn't fit. If you have a laser, keep the beam off the plate: it's plastic, so it melts and can burn.",
       "facts": { "Bed": "M6 holes, 25 mm apart", "Plate": "8.33 mm: any size. 8 mm: L, or your own if it's long enough", "You need": "1 round and 1 flat for each plate" },
       "print": "bed-pins", "scad": "bed-pin.scad", "scene": "laser-bed", "guide": "on-a-laser-bed",
-      "turn": [180, 0, 0, 0, 0, 2.4],
+      "turn": [180, 0, 0, 0, 0, 7],
       "words": "laser engraver engraving bed optical table breadboard m6 align alignment dowel register registration repeat position locate locating galvo fiber uv 25 mm fixture",
       "variants": [
-        { "name": "Round", "stl": "bed-pin", "facts": { "Tail": "4.8 mm thick, 6 mm long", "Weight": "0.55 g" } },
-        { "name": "Flat", "stl": "bed-pin-flat", "facts": { "Tail": "4.8 × 1.8 mm, 6 mm long", "Weight": "0.45 g" } }
+        { "name": "Round", "stl": "bed-pin", "facts": { "Tail": "4.8 mm thick, 6 mm long", "Weight": "0.75 g" } },
+        { "name": "Flat", "stl": "bed-pin-flat", "facts": { "Tail": "4.8 × 1.8 mm, 6 mm long", "Weight": "0.65 g" } }
       ]
     },
     {

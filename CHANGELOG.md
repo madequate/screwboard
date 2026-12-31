@@ -2,6 +2,13 @@
 
 What changed, and whether the things you already printed still fit. The newest version is on top.
 
+## 0.8 – 1 January 2027
+
+**What still fits:** everything. No old part has changed. Lifts are like buses: there's none for ages, and then two come on the same day.
+
+### Added
+- **[Scissor lift](docs/cogs-and-games.md#scissor-lift):** it stands between two plates M, and one handle takes the upper plate straight up, with everything on it. There's room for 30 to 96 mm between them, and it fits both kinds of plates.
+
 ## 0.7 – 1 January 2027
 
 **What still fits:** everything. No old part has changed, and the old vise is still here too.

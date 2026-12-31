@@ -2,7 +2,7 @@
 
 Things that turn, and a few that fly. Most of them work without electricity, so for once it can't be the battery.
 
-**Cogs:** [Cogs](#cogs) · [Rod and lever](#rod-and-lever) · [Rack](#rack) · [Crane](#crane) · [Lift](#lift) · [Clock spring](#clock-spring) · [A motor for the cogs](#a-motor-for-the-cogs)
+**Cogs:** [Cogs](#cogs) · [Rod and lever](#rod-and-lever) · [Rack](#rack) · [Crane](#crane) · [Lift](#lift) · [Scissor lift](#scissor-lift) · [Clock spring](#clock-spring) · [A motor for the cogs](#a-motor-for-the-cogs)
 
 **Games:** [Marble run](#marble-run) · [Catapult](#catapult) · [Pegs](#pegs) · [Faces](#faces)
 
@@ -105,6 +105,35 @@ There are two sizes, one from 22 to 30 mm high and one from 30 to 46 mm. If you 
 **Two lifts below one plate** need a cog between them. Without it one would go up while the other goes down, like two people on a seesaw. In the picture everything is in row 5 of plate M: a cog with 20 teeth and the crank in hole 3, the lifts in holes 7 and 15, and another cog with 20 teeth in hole 11. Turn both lifts to the same height first and put in the cog between them last. One tooth is a third of a millimetre, so they end up level to about 0.2 mm. This pair can't say no: the plate keeps the posts from turning, so they'd climb until they come out of their cogs. Stop at 46 mm.
 
 By my sums one lift takes about 2 kg up if you turn it with two fingers, 1.4 kg with the crank, and half a kilo with the yellow motor. The post has a little play in its thread, so with nothing on it the top can wobble by up to half a millimetre to each side.
+
+## Scissor lift
+
+![The same lift twice: up on the left, down on the right](images/scissor-lift.jpg)
+
+Two plates M with a pair of scissors between them. Turn the handle, and the upper plate goes straight up with everything on it and stays level on the way. Between the plates there's room for 30 to 96 mm, and it stays where you stop. (Sorry, cogs. You're not needed here.)
+
+![The pieces: two frames, the strip and the long screw, and on the right the block, the slider and four normal screws](images/scissor-lift-pieces.jpg)
+
+![Left: the upper half on its back, after step 4. Right: the lower plate with the block, after step 5](images/scissor-lift-halves.jpg)
+
+1. Hold both frames with the bar up. The small pin in the middle of one points towards you, that of the other one away from you. Cross them like an X and push them into each other from the side, until each pin sits in the hole of the other frame.
+2. Lay one plate on the table upside down, a short edge on your left, and stand the X on it with both bars down. Push the strip through between the arms and over the bars, its slanted end to the left. Its two screws go into the fifth row from the front: one into the fourth hole from the left, the other into the last hole. Now the left bar stays where it is, and the right one can slide.
+3. Push the slider onto the two pins of the frame whose bar is on the left: open side first, straight from the end of the arms, because the pins are flat and only go in that way. Then fold it level, its flat side on top. If it doesn't fit between the arms, turn it round.
+4. Turn the long screw into the slider from the left, about ten turns.
+5. Put the block on the other plate, in the middle of a short edge, its wall with the narrow slot on the outside. Its two screws go into the third hole from each side, right at the edge.
+6. Turn the upper half over. Take the frame that has nothing on its pins yet, hold its arms upright above the block and push both pins in. Then fold everything down. The long screw stays above the block for now.
+7. Hold the handle upright and move the upper plate up or down until the thin part of the long screw is above the narrow slot. Let it drop in.
+
+Now turn the handle to the right (clockwise), and the plate goes up. 15 and a half turns are the whole way. To take the lift apart, hold the handle upright again and pull the long screw out of its slot.
+
+> [!WARNING]
+> When the plate goes down, the arms close like scissors, and they pinch. Keep fingers out from between them while somebody turns the handle.
+
+**How much it lifts:** by my sums 1 kg from the very bottom with two fingers, and 2 kg once it's 38 mm up. The first turn is the hardest and lifts the plate by about 12 mm, the last one by less than 2 mm. Put heavy things on the half with the handle: when the lift is up, both supports are below that half. By the same sums the plate can wobble by up to a millimetre to each side at the very top.
+
+The handle misses the table by half a millimetre, so it works without feet. With four [standoffs](using-it.md#feet-and-levels) below the lower plate your fingers have more room.
+
+All pieces fit both kinds of plates. With 8.33 mm the upper plate ends up about 3 mm closer to the handle than the lower one, and that's normal.
 
 ## Clock spring
 

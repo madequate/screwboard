@@ -710,6 +710,21 @@
       ]
     },
     {
+      "id": "scissor-lift", "name": "Scissor lift", "type": "cog",
+      "line": "The bluntest scissors you'll ever own, and they pick up a whole plate",
+      "text": "It stands between two plates M. Turn the handle to the right, and the upper plate goes straight up with everything you've screwed to it, and stays level on the way. Let go, and it stays where it is. The first turn lifts by more than a centimetre and needs some muscle, the last one by less than 2 mm, and one finger will do.",
+      "facts": { "Between the plates": "30 to 96 mm", "All the way up": "15 and a half turns", "Lifts": "1 kg from the very bottom, 2 kg once it's 38 mm up, by my sums", "Needs": "2 plates M", "Weight": "69 g with its screws", "Screws": "4, and a long one of its own" },
+      "print": "scissor-lift", "scad": "scissor-lift.scad", "scene": "scissor-lift", "guide": "cogs-and-games.md#scissor-lift",
+      "words": "scissors lab jack elevator raise height up down table platform stage level plate pantograph x-lift crank handle monitor stand adjustable",
+      "variants": [
+        { "name": "Frame, 2 of them", "type": "standoff", "stl": "scissor-lift-frame", "turn": [180, 0, 0, 0, 0, 4.5] },
+        { "name": "Block", "type": "board", "stl": "scissor-lift-block" },
+        { "name": "Slider", "type": "board", "stl": "scissor-lift-slider" },
+        { "name": "Strip", "type": "board", "stl": "scissor-lift-strip", "turn": [-90, 0, 0, 0, -11.7, 0] },
+        { "name": "Long screw", "type": "screw", "stl": "scissor-lift-screw" }
+      ]
+    },
+    {
       "id": "rope-drum", "name": "Rope drum", "type": "cog",
       "line": "28 teeth, and a belly full of string",
       "text": "The string winds up behind the teeth, where the crank handle can't catch it. Put a rope wheel up high and you have a crane, or a very slow lift for the plastic people. They won't mind, they've got nowhere to be.",

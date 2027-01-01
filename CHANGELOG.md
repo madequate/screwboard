@@ -2,6 +2,13 @@
 
 What changed, and whether the things you already printed still fit. The newest version is on top.
 
+## 0.9.2 – 1 January 2027
+
+**What still fits:** everything. The motor's two cogs are the same as before. If your plate lies flat, the new holder wants standoffs of 40 mm below it.
+
+### Fixed
+- **[Holder for the yellow motor](docs/cogs-and-games.md#a-motor-for-the-cogs):** the motor didn't go in. It has a strap with two small hooks, and the motor I drew it around had none. My motor fitted beautifully. The new holder is 4.5 mm deeper, the peg on the motor locks it, and all three screws go in from behind. If you have the old one, please print the holder again. The cogs can stay.
+
 ## 0.9.1 – 1 January 2027
 
 **What still fits:** everything. New short screws go wherever the old ones went, and old and new can sit side by side.

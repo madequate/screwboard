@@ -247,11 +247,14 @@ Both stand beside the plate, and their shaft is three holes outside the last hol
 > A motor doesn't notice a finger between the teeth. Switch it off before you touch anything there.
 
 **Yellow TT motor**
-1. Hold the holder beside the plate and turn in two screws from behind, through the last hole of two rows: one row above the shaft and three rows above it. In the picture that's rows 6 and 8.
-2. Let the motor down into it from above, its yellow end first, the small round peg towards you.
-3. The third screw goes in from the side and presses the motor tight.
-4. Push the cog on the shaft, its teeth between those of its neighbour.
-5. Connect the motor to a box with two AA batteries and a switch. If everything turns the wrong way round, swap the two wires. A crank handle only stays tight if its cog turns to the left.
+1. Push the motor into the holder while it's still on the table: wires first, leaning back a little, and its shaft on the side with the number.
+2. Move it forwards. Its small round peg drops into a hole, and now it can't slide out.
+3. Turn in a screw from behind, in the thick corner. It presses the motor tight.
+4. Hold the holder beside the plate and turn in two screws from behind, through the last hole of two rows: one row above the shaft and three rows above it. In the picture that's rows 6 and 8.
+5. Push the cog on the shaft, its teeth between those of its neighbour.
+6. Connect the motor to a box with two AA batteries and a switch. If everything turns the wrong way round, swap the two wires. A crank handle only stays tight if its cog turns to the left.
+
+The screw behind the motor reaches 34 mm below the plate. Does your plate lie flat? Then it needs standoffs of 40 mm.
 
 **9 g servo**
 

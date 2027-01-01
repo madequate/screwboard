@@ -14,11 +14,11 @@ Show it. A photo of a real build helps everybody. Don't tidy up first, nobody wo
 
 ### Wanted
 
-- Trays for more boards with pins below: Arduino Nano, D1 mini, and the ESP32 boards that aren't 28 mm wide. The Pico and the two most common ESP32 boards [have theirs](docs/using-it.md#boards-with-pins-below), and [`scad/pin-tray.scad`](scad/pin-tray.scad) is a good start.
-- Trays for other boards ([how to add one](docs/design-rules.md#a-tray-for-another-board)). For a small board three numbers in [`scad/small-tray.scad`](scad/small-tray.scad) are often enough. Tell me which board and which numbers.
+- Trays for more boards with pins below: Arduino Nano, D1 mini, and the ESP32 boards that aren't 28 mm wide. The Pico and the two most common ESP32 boards [have theirs](docs/using-it.md#boards-with-pins-below).
+- Trays for other boards ([how to draw one](docs/design-rules.md#a-tray-for-another-board)). For a small board its width, height and thickness are often enough. Tell me which board and which numbers.
 - Holders for push buttons, switches and potentiometers.
 - Holders for the 20 mm gearmotor and for brushless motors.
-- Wheels for the yellow motor and for micro motors, with a rubber band as the tyre. The [servo wheel](scad/servo-wheel.scad) shows how.
+- Wheels for the yellow motor and for micro motors, with a rubber band as the tyre. The [servo wheel](docs/using-it.md#servo-wheel) shows how.
 - More things with teeth. A pair of bevel gears would be nice, so a machine can go round a corner.
 
 Something else is fine too. If it's a large part, open an issue first. Otherwise two people draw the same thing and then have to be polite about it.
@@ -33,13 +33,11 @@ Something else is fine too. If it's a large part, open an issue first. Otherwise
 
 ### Steps
 
-1. Fork the repository and copy [`scad/template.scad`](scad/template.scad) to a file with the name of your part, for example `scad/tray-d1-mini.scad`. For a tray only add an entry to [`scad/tray.scad`](scad/tray.scad).
-2. Write in the first lines what the part is for, how it prints, and your name if you like. Sizes go to the top of the file, with names that say what they are, and in millimetres.
-3. Add a line to `PARTS` in [`scad/export.py`](scad/export.py) and run `python3 scad/export.py your-part`. It needs OpenSCAD 2024 or newer.
-4. Add a row to the table in [README.md](README.md).
-5. Put a picture of 600 × 450 pixels into `docs/images/parts/`, with the name of your part, and say in the pull request which way up it's used. The boring bit, its entry in the [catalogue](https://screwboard.org/), is mine.
-6. Open a pull request with a photo of the printed part.
-7. If you publish it on Printables or elsewhere too, put "for Screwboard" into its name and add the tag `screwboard`. Then people find it.
+1. Fork the repository and put the STL file of your part into `stl/`, lying the way it should print. Name it like the others, for example `tray-d1-mini.stl`.
+2. Add a row to the table in [README.md](README.md).
+3. Put a picture of 600 × 450 pixels into `docs/images/parts/`, with the name of your part. The boring bit, its entry in the [catalogue](https://screwboard.org/), is mine.
+4. Open a pull request with a photo of the printed part. Say what it's for, how it prints, which way up it's used, and your name if you like.
+5. If you publish it on Printables or elsewhere too, put "for Screwboard" into its name and add the tag `screwboard`. Then people find it.
 
 ## Licence
 

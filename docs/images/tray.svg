@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-30 -42 118 52" width="1100" height="485" role="img" aria-label="The tray for the Raspberry Pi Zero from above, with the names used in tray.scad">
-<title>The tray for the Raspberry Pi Zero from above, with the names used in tray.scad</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-30 -42 118 52" width="1100" height="485" role="img" aria-label="The tray for the Raspberry Pi Zero from above, with the names of its parts">
+<title>The tray for the Raspberry Pi Zero from above, with the names of its parts</title>
 <style>text{font:1.32px Helvetica,Arial,sans-serif;fill:#1c1c1a}.d,.a,.i,.e,.l{fill:none;stroke:#1c1c1a;stroke-width:.09}.e{stroke:#77776f;stroke-width:.06}.l{stroke-width:.07}.a{marker-start:url(#m);marker-end:url(#m)}.i{marker-end:url(#m)}</style>
 <defs><marker id="m" viewBox="-8 -4 8 8" markerWidth="11" markerHeight="11" refX="0" refY="0" orient="auto-start-reverse"><path d="M0 0L-7 -2.4L-7 2.4z" fill="#1c1c1a"/></marker></defs>
 <rect x="-30" y="-42" width="118" height="52" fill="#fff"/>

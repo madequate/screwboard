@@ -316,4 +316,4 @@ When the game is over, turn the plate upside down and they all fall out. Do that
 1. Put the HC-SR04 into its [small tray](using-it.md#small-boards-and-screens), on two tilting feet or on an upright plate.
 2. Slip the face over its two eyes. Small ribs hold it there, no screw needed.
 
-The eyes stick out by 1 mm, so the sensor sees as well as before. Nose, mouth and whiskers are 0.6 mm deep. A marker fills them in a minute, and a second colour does it if your printer has one: [`face.scad`](../scad/face.scad) draws the filling too.
+The eyes stick out by 1 mm, so the sensor sees as well as before. Nose, mouth and whiskers are 0.6 mm deep. A marker fills them in a minute. If your printer has a second colour, paint them in your slicer.

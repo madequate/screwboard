@@ -222,7 +222,7 @@ A bar is a straight, fixed edge with the groove on both sides. Put it between tw
 | 80 mm | 9 holes | up to 5 |
 | 96 mm | 11 holes | up to 6 |
 
-Its holes are plain and a little long. So before you tighten the screws you can still push the bar against the board. `length` in [`bar.scad`](../scad/bar.scad) makes longer ones.
+Its holes are plain and a little long. So before you tighten the screws you can still push the bar against the board. If you need a longer one, [tell me](https://github.com/madequate/screwboard/issues/new/choose).
 
 ## Breadboards
 
@@ -257,7 +257,7 @@ From then on the feet live on the breadboard, and two screws take it off and put
 
 "No" means that the pins stick out at the back, so the tray goes on two [tilting feet](#tilting-feet) or on two standoffs.
 
-**Measure your board first.** 0.3 mm larger or 0.5 mm smaller is fine, and 1.0 to 1.8 mm thick. The 0.96 inch OLED comes in at least four sizes. The shops know this and say nothing. For any other small board choose `my own` in [`small-tray.scad`](../scad/small-tray.scad) and type in its width, height and thickness.
+**Measure your board first.** 0.3 mm larger or 0.5 mm smaller is fine, and 1.0 to 1.8 mm thick. The 0.96 inch OLED comes in at least four sizes. The shops know this and say nothing. For any other small board, [tell me](https://github.com/madequate/screwboard/issues/new/choose) its width, height and thickness.
 
 1. Put the upper edge of the board under the two lips. On the OLEDs and the LCD that is the edge with the pins, on the HC-SR04 the edge without pins, on Qwiic and STEMMA QT boards the edge without the row of small gold holes.
 2. Lay the lower edge down.
@@ -278,7 +278,7 @@ From then on the feet live on the breadboard, and two screws take it off and put
 
 **To lock it,** choose the angle and turn one more screw into the second hole of a foot: its head stands behind the springy finger, so the finger can't give way. One foot of the two is enough. On an 8.33 mm plate screw both feet down at the front end of their long holes, or the lock screw finds no hole below it.
 
-If the click is too firm or too soft for you, change `finger` in [`tilting-foot.scad`](../scad/tilting-foot.scad). That's the thickness of the springy part. And use two feet from the same version: since 0.3 they're 4 mm taller.
+If the click is too firm or too soft for you, [tell me](https://github.com/madequate/screwboard/issues/new/choose), and which filament it was. And use two feet from the same version: since 0.3 they're 4 mm taller.
 
 ![The two screens from behind](images/small-screens-behind.jpg)
 
@@ -341,7 +341,7 @@ Two hinges take the place of the two standoffs at the back. They come in 20, 40 
 |:-:|:-:|
 | ![Hinges for 20, 40 and 60 mm](images/hinge-heights.jpg) | ![An Arduino Uno below the open plate](images/hinge-40mm.jpg) |
 
-`height` in [`hinge.scad`](../scad/hinge.scad) makes any other height up to 80 mm.
+Any other height up to 80 mm works too. [Tell me](https://github.com/madequate/screwboard/issues/new/choose) which one.
 
 ## An upright plate
 
@@ -566,7 +566,7 @@ Print these clamps in PETG. Steppers get hot, even when they stand still, and PL
 2. Two micro motors go below it, their wheels into the slots. The screws of each clamp go into the last column before the slot, into the second row in front of the middle and the second row behind it.
 3. Two standoffs are the skids: one in the first and one in the last row, in the middle.
 
-For another size, other wheels, or no slots at all, [make your own](https://screwboard.org/#your-plate?shape=round&across=144&wheels=32x7). The three steps stay the same. ([`round-plate.scad`](../scad/round-plate.scad) does it too, for people who'd rather type.)
+For another size, other wheels, or no slots at all, [make your own](https://screwboard.org/#your-plate?shape=round&across=144&wheels=32x7). The three steps stay the same.
 
 ## Lever connectors
 
@@ -602,7 +602,7 @@ It takes cables of 3 to 6.5 mm. For a thinner one pull a cable tie through two h
 
 ![A battery holder between two clamps](images/battery-box.jpg)
 
-**Measure your box first.** The print file is for a holder of 78 × 41 × 21.5 mm (length, width, height) with two 18650 cells, and 0.3 mm more or less is fine. Every maker has their own opinion about that size. For another one type your three numbers into [`box-clamp.scad`](../scad/box-clamp.scad).
+**Measure your box first.** The print file is for a holder of 78 × 41 × 21.5 mm (length, width, height) with two 18650 cells, and 0.3 mm more or less is fine. Every maker has their own opinion about that size. For another one, [send me](https://github.com/madequate/screwboard/issues/new/choose) your three numbers.
 
 1. Put the box on the plate and one clamp over each end, the rims outside.
 2. Turn in the four screws, a little on each in turn. They are 7 holes apart across the box and 9 along it. A small gap below the feet is right.

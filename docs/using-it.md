@@ -376,7 +376,7 @@ Two pins keep the plate in one place on a bed with an M6 hole every 25 mm, like 
 > [!WARNING]
 > The plate is plastic. The beam melts it, and it can burn. Keep the beam on the thing you're engraving, and stay with the machine while it runs.
 
-1. Lay the plate on the bed, without feet, so that two holes of the same long row are above two holes of the bed. On an 8.33 mm plate that's every third one. On an 8 mm plate it only happens every 200 mm, so you need plate L (holes 1 and 26 of a row) or a longer one of [your own](https://madequate.github.io/screwboard/#your-plate).
+1. Lay the plate on the bed, without feet, so that two holes of the same long row are above two holes of the bed. On an 8.33 mm plate that's every third one. On an 8 mm plate it only happens every 200 mm, so you need plate L (holes 1 and 26 of a row) or a longer one of [your own](https://screwboard.org/#your-plate).
 2. Turn the round pin into one of them from above, and the flat pin into the other one. The further apart they are, the better.
 3. Tighten both with two fingers. That's enough, because nothing pulls on them. With a screwdriver it's easy to turn too hard, and then the head comes off.
 4. Look at the head of the flat pin: its two straight sides should lie along the row now. If they're more than 30 degrees off, turn it back a little. Don't turn it further in: the head already sits tight on the plate.
@@ -566,7 +566,7 @@ Print these clamps in PETG. Steppers get hot, even when they stand still, and PL
 2. Two micro motors go below it, their wheels into the slots. The screws of each clamp go into the last column before the slot, into the second row in front of the middle and the second row behind it.
 3. Two standoffs are the skids: one in the first and one in the last row, in the middle.
 
-For another size, other wheels, or no slots at all, [make your own](https://madequate.github.io/screwboard/#your-plate?shape=round&across=144&wheels=32x7). The three steps stay the same. ([`round-plate.scad`](../scad/round-plate.scad) does it too, for people who'd rather type.)
+For another size, other wheels, or no slots at all, [make your own](https://screwboard.org/#your-plate?shape=round&across=144&wheels=32x7). The three steps stay the same. ([`round-plate.scad`](../scad/round-plate.scad) does it too, for people who'd rather type.)
 
 ## Lever connectors
 

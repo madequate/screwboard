@@ -7,7 +7,7 @@
 
 <p align="center"><b>Breadboard for the wires. Screwboard for everything else.</b></p>
 
-<p align="center"><a href="https://madequate.github.io/screwboard/"><b>Look up your board and spin the parts around in 3D</b></a></p>
+<p align="center"><a href="https://screwboard.org/"><b>Look up your board and spin the parts around in 3D</b></a></p>
 
 > [!IMPORTANT]
 > **Version 0.8.** There's a full plate on my desk, and most of it works very well. Not every device has been tested, because I don't own all of them (yet). If yours doesn't fit, [tell me](https://github.com/madequate/screwboard/issues). The pictures are renders, my desk isn't that tidy. What's new is in the [change log](CHANGELOG.md).
@@ -50,7 +50,7 @@ There are plates with a hole every 8 mm and plates with a hole every 8.33 mm. Th
 | Parts from version 0.1 | yes | only those with one screw |
 | [Cogs](docs/cogs-and-games.md) and everything else with teeth | the ones that say 8 | the ones that say 8.33 |
 
-If you don't know which one you need, it's 8 mm. The other kind is for people who own something with a hole every 25 mm, like the bed of a laser engraver, because there every third hole meets one. Tell the [catalogue page](https://madequate.github.io/screwboard/) once which kind you have, and it only shows you what fits.
+If you don't know which one you need, it's 8 mm. The other kind is for people who own something with a hole every 25 mm, like the bed of a laser engraver, because there every third hole meets one. Tell the [catalogue page](https://screwboard.org/) once which kind you have, and it only shows you what fits.
 
 ![One row of each kind of plate beside a laser bed. With 8 mm every third hole is one more millimetre off, with 8.33 mm every third hole fits](docs/images/two-kinds.svg)
 
@@ -103,7 +103,7 @@ The colours in the pictures are a system: plates grey, screws yellow, standoffs,
 |:-:|---|---|
 | <img src="docs/images/parts/plate.jpg" width="160" alt=""> | **Plates S, M, L**<br>Like T-shirts, except that these fit each other: the long side of one is as long as the short side of the next. 6 mm thick, with a hole every 8 mm or [every 8.33 mm](#two-kinds-of-plates).<br>88 × 56, 136 × 88, 216 × 136 mm. 17, 42, 102&nbsp;g | 3MF: [S](3mf/plate-S.3mf), [M](3mf/plate-M.3mf), [L](3mf/plate-L.3mf)<br>3MF, 8.33 mm: [S](3mf/plate-S-8.33.3mf), [M](3mf/plate-M-8.33.3mf), [L](3mf/plate-L-8.33.3mf)<br>STL: [S](stl/plate-S.stl), [S 8.33 mm](stl/plate-S-8.33.stl) (the others are too big)<br>[SCAD](scad/plate.scad) |
 | <img src="docs/images/parts/round-plate.jpg" width="160" alt=""> | **Round plate**<br>For robots that turn on the spot. It has two slots for 32 mm wheels, and no corners to get stuck on a chair leg. 144 mm across, 180 holes, 54&nbsp;g | 3MF: [8 mm](3mf/round-plate.3mf), [8.33 mm](3mf/round-plate-8.33.3mf)<br>(too big as STL)<br>[SCAD](scad/round-plate.scad) |
-| <img src="docs/images/parts/your-plate.jpg" width="160" alt=""> | **Your own plate**<br>S, M and L don't fit everybody. Choose a shape (rectangle, L, U, frame or round) and a size, put a few words on the front edge if you like, and your browser draws the plate with all its threads. It knows how big your printer is, as long as you tell it. | [Make one](https://madequate.github.io/screwboard/#your-plate) |
+| <img src="docs/images/parts/your-plate.jpg" width="160" alt=""> | **Your own plate**<br>S, M and L don't fit everybody. Choose a shape (rectangle, L, U, frame or round) and a size, put a few words on the front edge if you like, and your browser draws the plate with all its threads. It knows how big your printer is, as long as you tell it. | [Make one](https://screwboard.org/#your-plate) |
 | <img src="docs/images/parts/fit-test.jpg" width="160" alt=""> | **Fit test**<br>Eight grams that can save you a whole plate. It has holes in three widths, and two dots mark the ones that every part here has. If a screw goes through those with your fingers, your printer is ready. The studs on the other half are for toy bricks, in three sizes. 7.8&nbsp;g | [3MF](3mf/fit-test.3mf), with two screws<br>[STL](stl/fit-test.stl)<br>[SCAD](scad/fit-test.scad) |
 | <img src="docs/images/parts/screw.jpg" width="160" alt=""> | **Screw**<br>Holds nearly everything. Head 9 mm wide, 7 mm tall, 0.8&nbsp;g. Print a few extra, you know what happens to screws. | [3MF](3mf/screws-and-standoffs.3mf)<br>[STL](stl/screw.stl)<br>[SCAD](scad/screw.scad) |
 | <img src="docs/images/parts/short-screw.jpg" width="160" alt=""> | **Short screw**<br>For places where the tall one bumps its head: beside a servo, below its horn, in the vise. The thread is the same, the head is 11 mm wide and flat. 0.5&nbsp;g | [3MF](3mf/short-screws.3mf)<br>[STL](stl/short-screw.stl)<br>[SCAD](scad/short-screw.scad) |

@@ -2,6 +2,10 @@
 
 What changed, and whether the things you already printed still fit. The newest version is on top.
 
+## 1 January 2027
+
+**The catalogue has moved out.** Three days old, and it already has a place of its own: [screwboard.org](https://screwboard.org/). Old links still find it. No part has changed.
+
 ## 0.8 – 1 January 2027
 
 **What still fits:** everything. No old part has changed. Lifts are like buses: there's none for ages, and then two come on the same day.
@@ -33,7 +37,7 @@ What changed, and whether the things you already printed still fit. The newest v
 - **For plates:** a [leg](docs/using-it.md#a-plate-on-legs), so a plate stands up like a painting on an easel, and a [soft foot](docs/using-it.md#feet-and-levels) that doesn't slide.
 - **Small helpers:** a [fit test](docs/using-it.md#the-screw) that costs 8 g and can save you a whole plate, a key for everyone who can't find the screwdriver, and a screw for paper and cardboard.
 - **[Marble run](docs/cogs-and-games.md#marble-run), [catapult](docs/cogs-and-games.md#catapult), [pegs](docs/cogs-and-games.md#pegs) and [faces](docs/cogs-and-games.md#faces).** They're for children, officially.
-- **[Catalogue page](https://madequate.github.io/screwboard/):** say once which plate you have, 8 or 8.33 mm. The page remembers it and only shows you the cogs that fit. The wrong ones look just like the right ones, and I'd rather you didn't find out by printing them.
+- **[Catalogue page](https://screwboard.org/):** say once which plate you have, 8 or 8.33 mm. The page remembers it and only shows you the cogs that fit. The wrong ones look just like the right ones, and I'd rather you didn't find out by printing them.
 
 ## 0.5.1 – 31 December 2026
 
@@ -77,7 +81,7 @@ What changed, and whether the things you already printed still fit. The newest v
 **What still fits:** everything. No part changed.
 
 ### Added
-- **[Your own plate](https://madequate.github.io/screwboard/#your-plate)** on the catalogue page: choose a shape and a size, turn it around, and download it as 3MF or STL. The sliders stop where your printer does. You can also put words on the front edge, but check the spelling first, plastic has no undo.
+- **[Your own plate](https://screwboard.org/#your-plate)** on the catalogue page: choose a shape and a size, turn it around, and download it as 3MF or STL. The sliders stop where your printer does. You can also put words on the front edge, but check the spelling first, plastic has no undo.
 
 ### Fixed
 - **Catalogue page:** right after an update, your browser could mix old files with new ones, like socks. Now they stay in pairs.

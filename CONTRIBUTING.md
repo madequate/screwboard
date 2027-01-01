@@ -37,7 +37,7 @@ Something else is fine too. If it's a large part, open an issue first. Otherwise
 2. Write in the first lines what the part is for, how it prints, and your name if you like. Sizes go to the top of the file, with names that say what they are, and in millimetres.
 3. Add a line to `PARTS` in [`scad/export.py`](scad/export.py) and run `python3 scad/export.py your-part`. It needs OpenSCAD 2024 or newer.
 4. Add a row to the table in [README.md](README.md).
-5. The boring one: add it to the [catalogue page](https://madequate.github.io/screwboard/). Copy the entry of a similar part in [`web/parts.json`](web/parts.json) and change it, and put a picture of 600 × 450 pixels into `docs/images/parts/`, with the `id` of the entry as its name. `turn` says how the part is turned (in degrees, round x, y and z) and moved, from the way it prints to the way it is used. `print`, `scene`, `build` and `guide` can be left out. To see the page, run `python3 -m http.server` in the folder of the repository and open http://localhost:8000.
+5. Put a picture of 600 × 450 pixels into `docs/images/parts/`, with the name of your part, and say in the pull request which way up it's used. The boring bit, its entry in the [catalogue](https://screwboard.org/), is mine.
 6. Open a pull request with a photo of the printed part.
 7. If you publish it on Printables or elsewhere too, put "for Screwboard" into its name and add the tag `screwboard`. Then people find it.
 

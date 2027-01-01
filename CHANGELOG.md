@@ -2,6 +2,14 @@
 
 What changed, and whether the things you already printed still fit. The newest version is on top.
 
+## 0.9.1 – 1 January 2027
+
+**What still fits:** everything. New short screws go wherever the old ones went, and old and new can sit side by side.
+
+### Changed
+- **[Short screw and paper screw](docs/using-it.md#the-screw):** the cross for the screwdriver went right through the flat head and hollowed out the thread below it, which is the one place that holds the head. The bed pins had the same fault in 0.5, and it didn't occur to me to look at the rest of the family. Now the cross ends inside the head. By my sums the new ones take about half as much again before the head comes off. Old ones that are in and holding can stay where they are. Print a dozen new ones if you're the kind of person who tightens things until they squeak. They weigh 6 g.
+- Every print file that comes with short screws has the new ones in it.
+
 ## 0.9 – 1 January 2027
 
 **What still fits:** everything except the scissor lift from 0.8. That one was out for half a day, and two things in it are my fault. If you've printed it, print four of its pieces again, as below. Sorry.

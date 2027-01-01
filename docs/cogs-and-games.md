@@ -2,11 +2,11 @@
 
 Things that turn, and a few that fly. Most of them work without electricity, so for once it can't be the battery.
 
-**Cogs:** [Cogs](#cogs) · [Rod and lever](#rod-and-lever) · [Rack](#rack) · [Crane](#crane) · [Lift](#lift) · [Scissor lift](#scissor-lift) · [Clock spring](#clock-spring) · [A motor for the cogs](#a-motor-for-the-cogs)
+**Cogs:** [Cogs](#cogs) · [Rod and lever](#rod-and-lever) · [Rack](#rack) · [Crane](#crane) · [Lift](#lift) · [Scissor lift](#scissor-lift) · [Scissor lift to go](#scissor-lift-to-go) · [One storey more](#one-storey-more) · [A servo for the scissor lifts](#a-servo-for-the-scissor-lifts) · [Clock spring](#clock-spring) · [A motor for the cogs](#a-motor-for-the-cogs)
 
 **Games:** [Marble run](#marble-run) · [Catapult](#catapult) · [Pegs](#pegs) · [Faces](#faces)
 
-Everything with teeth exists twice, once for each [kind of plate](../README.md#two-kinds-of-plates). The number is on it, 8 or 8.33, and it has to be the number on your plate, or the teeth never meet. The files for the 8.33 mm plate end in `-8.33`. All the other parts fit both.
+Everything with teeth exists twice, once for each [kind of plate](../README.md#two-kinds-of-plates). The number is on it, 8 or 8.33, and it has to be the number on your plate, or the teeth never meet. The files for the 8.33 mm plate end in `-8.33`. All the other parts fit both, except for the table of the [small scissor lift](#scissor-lift-to-go), because that has holes of its own.
 
 Most of this stands upright, [on two legs](using-it.md#a-plate-on-legs). Then I count the rows from below, and the holes from the left as always.
 
@@ -112,28 +112,102 @@ By my sums one lift takes about 2 kg up if you turn it with two fingers, 1.4 kg 
 
 Two plates M with a pair of scissors between them. Turn the handle, and the upper plate goes straight up with everything on it and stays level on the way. Between the plates there's room for 30 to 96 mm, and it stays where you stop. (Sorry, cogs. You're not needed here.)
 
-![The pieces: two frames, the strip and the long screw, and on the right the block, the slider and four normal screws](images/scissor-lift-pieces.jpg)
+> [!IMPORTANT]
+> Did you print this lift from version 0.8? Then please print the strip, the block, the slider and the long screw again, and the horseshoe, which is new. The holes in the old strip are mirrored, so no screw goes in, and the old long screw can climb out of its slot while you turn it. My fault, both of them. The two frames are fine.
 
-![Left: the upper half on its back, after step 4. Right: the lower plate with the block, after step 5](images/scissor-lift-halves.jpg)
+![The pieces: two frames, the strip and the long screw, and on the right the block, the slider, the horseshoe and four normal screws](images/scissor-lift-pieces.jpg)
+
+![Left: the upper half on its back, after step 3. Right: the lower plate with the block, after step 4](images/scissor-lift-halves.jpg)
+
+![The horseshoe above its slot in the block, for step 7](images/scissor-lift-horseshoe.jpg)
 
 1. Hold both frames with the bar up. The small pin in the middle of one points towards you, that of the other one away from you. Cross them like an X and push them into each other from the side, until each pin sits in the hole of the other frame.
 2. Lay one plate on the table upside down, a short edge on your left, and stand the X on it with both bars down. Push the strip through between the arms and over the bars, its slanted end to the left. Its two screws go into the fifth row from the front: one into the fourth hole from the left, the other into the last hole. Now the left bar stays where it is, and the right one can slide.
-3. Push the slider onto the two pins of the frame whose bar is on the left: open side first, straight from the end of the arms, because the pins are flat and only go in that way. Then fold it level, its flat side on top. If it doesn't fit between the arms, turn it round.
-4. Turn the long screw into the slider from the left, about ten turns.
-5. Put the block on the other plate, in the middle of a short edge, its wall with the narrow slot on the outside. Its two screws go into the third hole from each side, right at the edge.
-6. Turn the upper half over. Take the frame that has nothing on its pins yet, hold its arms upright above the block and push both pins in. Then fold everything down. The long screw stays above the block for now.
-7. Hold the handle upright and move the upper plate up or down until the thin part of the long screw is above the narrow slot. Let it drop in.
+3. Push the slider onto the two pins of the frame whose bar is on the left: open side first, straight from the end of the arms, because the pins are flat and only go in that way. Then fold it level, its long nose to the left. If it doesn't fit between the arms, turn it round.
+4. Put the block on the other plate, in the middle of a short edge, its slot on the outside. Its two screws go into the third hole from each side, right at the edge.
+5. Turn the upper half over. Take the frame that has nothing on its pins yet, hold its arms upright above the block and push both pins in. Then fold everything down.
+6. Push the long screw through the block from the outside and turn it to the right, into the slider, until its ring touches the block.
+7. Go on turning until the plate is nearly at the top. Push the horseshoe into the slot of the block from above, its open end first, until it clicks onto the long screw.
 
-Now turn the handle to the right (clockwise), and the plate goes up. 15 and a half turns are the whole way. To take the lift apart, hold the handle upright again and pull the long screw out of its slot.
+Don't wind the plate down before the horseshoe is in. It makes the long screw push as well as pull. Without it the plate can get stuck at the top, and then it comes down all at once.
+
+To the right is up, to the left is down, 15 and a half turns are the whole way, and at both ends it simply stops. To take the lift apart, wind it up, put a small screwdriver under the edge of the horseshoe and lift it out.
 
 > [!WARNING]
 > When the plate goes down, the arms close like scissors, and they pinch. Keep fingers out from between them while somebody turns the handle.
 
-**How much it lifts:** by my sums 1 kg from the very bottom with two fingers, and 2 kg once it's 38 mm up. The first turn is the hardest and lifts the plate by about 12 mm, the last one by less than 2 mm. Put heavy things on the half with the handle: when the lift is up, both supports are below that half. By the same sums the plate can wobble by up to a millimetre to each side at the very top.
+**How much it lifts:** by my sums 1 kg from the very bottom with two fingers, and 2 kg once it's 38 mm up. The first turn is the hardest and lifts the plate by about 12 mm, the last one by less than 2 mm. Put heavy things on the half with the handle: when the lift is up, both supports are below that half.
+
+**How much it wobbles:** more than I said in version 0.8. Everything that turns needs a little room, and at the top it adds up. By the same sums an empty plate gives about 6 mm up there when you push it towards the handle, 4 mm at most the other ways, and comes back when you let go. The more it carries, the calmer it stands.
 
 The handle misses the table by half a millimetre, so it works without feet. With four [standoffs](using-it.md#feet-and-levels) below the lower plate your fingers have more room.
 
+**The small handle:** the long screw also comes [with two small wings](../3mf/scissor-lift-small-handle.3mf) and a cross between them, for a screwdriver or for [a servo](#a-servo-for-the-scissor-lifts). It turns above the plate, so on plate L the lift can stand further inside. With two fingers it lifts half a kilo from the very bottom, with a screwdriver as much as the wide one.
+
 All pieces fit both kinds of plates. With 8.33 mm the upper plate ends up about 3 mm closer to the handle than the lower one, and that's normal.
+
+## Scissor lift to go
+
+![The small scissor lift in the middle of plate S: down on the left, up on the right](images/scissor-lift-to-go.jpg)
+
+The same trick for the middle of a plate. It stands on two screws and brings its own table, 72 × 23 mm with two rows of eight holes, and takes it from 32 to 60 mm above the plate.
+
+![Its pieces: two frames and the long screw, and on the right the table, the block, the slider, the horseshoe and two normal screws](images/scissor-lift-to-go-pieces.jpg)
+
+1. Cross the two frames, just as for [the big one](#scissor-lift).
+2. Lay the table upside down. Hold the X nearly shut, both bars down, and put them in: one into the round pocket, the other one into the gap beside it. Open the X, and the second bar slides under the floor of the table.
+3. Push the slider onto the two pins of the frame whose bar is in the round pocket: open side first, straight from the end of the arms. Then fold it level, its long nose towards that pocket.
+4. Push the block onto the pins of the other frame in the same way, its slot on the outside.
+5. Push the long screw through the block from the outside and turn it to the right, into the slider, until its ring touches the block.
+6. Go on turning until the table is nearly at the top. Push the horseshoe into the slot from above, its open end first, until it clicks. Don't wind the table down before that, for the same reason as with the big one.
+7. Two screws hold it on the plate, five holes apart.
+
+Seven and a bit turns are the whole way, and by my sums two fingers lift 1 kg from the very bottom. To take it off, loosen its two screws, and it comes along in one piece with whatever is on it. That's the "to go". The arms pinch here too.
+
+**On the table** there's room for a corner piece, the [vise to go](using-it.md#vise-to-go), a clamp for a servo or a motor, and other small parts. For anything larger screw plate S onto it first. Only turn a screw into the table with a part below its head, or its tip meets the arms.
+
+**Around it** keep 12 × 8 holes free if something stands on every side. On plate S it has the whole plate to itself.
+
+The empty table gives about 5 mm at the top when you push it towards the handle, and half of that the other ways.
+
+The table has holes of its own, so it exists twice, [for 8](../3mf/scissor-lift-to-go.3mf) and [for 8.33 mm](../3mf/scissor-lift-to-go-8.33.3mf). Everything below it fits both kinds of plates.
+
+## One storey more
+
+![Both scissor lifts with a second storey, all the way up](images/scissor-lift-storeys.jpg)
+
+Two more frames on top of the first two, and both lifts go nearly twice as high: [the small one](../3mf/scissor-lift-to-go-storey.3mf) up to 102 mm, [the big one](../3mf/scissor-lift-storey.3mf) up to 179 mm.
+
+1. Cross the first two frames and leave everything else for later. Stand the X up, bars on top, and hold it nearly shut, so its arms are steeper than they'll ever be again.
+2. Each bar has a thin spot. Hook the first of the new frames over one of them there, push it 6 mm to the side, and lean it out of the way.
+3. Hook the other one over the second bar, from the other side.
+4. Stand both up, and push them together until each pin in the middle sits in the hole of the other frame.
+5. Now the rest, as always. Instead of the first two frames, the new ones carry the table or the strip.
+
+Once the lift stands lower than that, the hooks can't come off. Before you screw the small lift onto its plate, or loosen it, wind it half way down: at the top the hooks are in the way of the screwdriver.
+
+It climbs twice as far with every turn and lifts half as much, so half a kilo. It also leans twice as far, by about a centimetre, and comes back. Give it plate M or a larger one, and don't push at the top: with half a kilo up there, a push of 150 g is enough to tip the big one over. All of that by my sums.
+
+Two storeys are enough. Each one lifts less and wobbles more than the one below it.
+
+## A servo for the scissor lifts
+
+![A small servo lies behind the scissor lift to go and turns its long screw](images/lift-drive.jpg)
+
+Now the servo turns the long screw, and you watch. It has to be a 9 g servo that turns round and round, like the FS90R. A normal one stops after half a turn, and so does the lift. The [holder and its coupling](../3mf/lift-drive.3mf) fit both lifts. The small one still fits on plate M with it. The big one needs the long screw with the [small handle](#scissor-lift), and plate L below.
+
+1. Lower the servo into the holder a few millimetres in front of its place, and push it back under the two lips. Its cable leaves through the notch.
+2. Two short screws beside the ears hold it.
+3. Press the coupling on the shaft and turn in the small screw from the servo's bag.
+4. Slide the coupling over the small handle. Turn the handle a little if the two don't match.
+5. Two normal screws hold the holder, six holes behind the two of the small lift or seven behind those of the big one. The first is in the same row as a screw of the lift, the second one row further out.
+
+> [!WARNING]
+> A servo doesn't notice a finger between the arms. Switch it off before you touch anything there.
+
+By my sums it takes 300 g to the top in about 4 seconds on the small lift, and 200 g in about 9 on the big one. With the power off, everything stays where it is.
+
+**It doesn't know how high it is.** This kind of servo only knows left, right and stop. So let your program count the seconds, or put a switch where it should stop. At the ends it stalls and gets hot, so don't leave it there.
 
 ## Clock spring
 

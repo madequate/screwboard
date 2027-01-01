@@ -65,7 +65,7 @@ A part that a 9 g servo turns is one line, with [`scad/lib/on-servo.scad`](../sc
 | Distance of two axles | the teeth of both cogs divided by eight, in holes |
 | Kind of plate | `spacing`, 8 or 25/3. The size of a tooth follows from it, so a cog only fits its own kind. Write the number on it |
 
-- `spacing` is only for parts with teeth. A lever or a rope wheel turns on one axle, so it fits both plates and needs no number.
+- `spacing` is only for parts with teeth, and for the rare part that brings its own rows of holes, like the table of the [small scissor lift](../scad/scissor-lift-to-go.scad). A lever or a rope wheel turns on one axle, so it fits both plates and needs no number.
 - Threaded holes in a cog are two steps from its middle. The crank handle goes there.
 - Fingers hold the crank handle still while the cog turns below it. To the left that tightens its thread, to the right it opens it. So plan your machine to run to the left.
 

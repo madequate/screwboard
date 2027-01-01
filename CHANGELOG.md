@@ -2,6 +2,19 @@
 
 What changed, and whether the things you already printed still fit. The newest version is on top.
 
+## 0.9 – 1 January 2027
+
+**What still fits:** everything except the scissor lift from 0.8. That one was out for half a day, and two things in it are my fault. If you've printed it, print four of its pieces again, as below. Sorry.
+
+### Fixed
+- **[Scissor lift](docs/cogs-and-games.md#scissor-lift):** the two holes in its strip were mirrored, so no screw went in. And its long screw lay in an open slot and could climb out while you turned it. Now it goes through a closed hole, and a small horseshoe keeps it there. New are the strip, the block, the slider, the long screw and the horseshoe. They don't mix with the old ones. The two frames you can keep.
+- **Guide:** it said the upper plate wobbles by up to a millimetre. It's more, and now the real numbers are in there.
+
+### Added
+- **[Scissor lift to go](docs/cogs-and-games.md#scissor-lift-to-go):** a small one with a table of its own, for the middle of a plate. It comes off with whatever is on it.
+- **[One storey more](docs/cogs-and-games.md#one-storey-more):** two more frames, and both lifts go nearly twice as high. The old frames can't carry a second storey.
+- **[A servo for the scissor lifts](docs/cogs-and-games.md#a-servo-for-the-scissor-lifts)**, and a long screw with a small handle for the big one, for the servo or a screwdriver.
+
 ## 1 January 2027
 
 **The catalogue has moved out.** Three days old, and it already has a place of its own: [screwboard.org](https://screwboard.org/). Old links still find it. No part has changed.

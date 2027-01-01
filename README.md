@@ -1,7 +1,7 @@
 <h1 align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/images/logo-dark.png">
-    <img src="docs/images/logo.png" alt="Screwboard" width="480">
+    <img src="docs/images/logo.png" alt="Screwboard.org" width="547">
   </picture>
 </h1>
 

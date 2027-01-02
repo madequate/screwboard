@@ -2,6 +2,14 @@
 
 What changed, and whether the things you already printed still fit. The newest version is on top.
 
+## 0.9.4 – 2 January 2027
+
+**What still fits:** everything. Not one piece has changed, this one is only about screws.
+
+### Fixed
+- **[Motors for the cogs](docs/cogs-and-games.md#a-motor-for-the-cogs), the yellow one and the 9 g servo:** I packed the wrong screws. The normal ones have a thin neck, so the holder can slip towards the plate, and by my sums the teeth of the yellow motor can end up so close that nothing turns. Now both come with [full-thread screws](docs/using-it.md#the-screw), and the holder stays where you put it. Already printed yours? Keep it, and the screws too: loosen the two at the plate, pull the holder away from it as far as it goes, and tighten them again.
+- **[Servo wheels](docs/using-it.md#servo-wheel):** the four short screws for their horns weren't in the print file. Now they are. I hope nobody looked for them under the sofa.
+
 ## 0.9.3 – 2 January 2027
 
 **What still fits:** nearly everything. The new vise to go and the new small scissor lift don't share pieces with the old ones. What you've printed still works, but please read the line about the vise.

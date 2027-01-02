@@ -18,7 +18,7 @@ Most of my parts have a thread too, which looks wrong, since the screw is suppos
 
 A plain hole works too. Motor holders have it, because their holes lie on their side in the print. Bars have it, because they can take more than two screws, and those are easier to start when the holes don't argue.
 
-If a part has to be exact, use the [full-thread screw](using-it.md#the-screw): plain hole with a radius of 3.25, and above it a steep cone, from radius 4.35 at z = 6 to 4.75 at z = 7.6. The head wedges itself into the cone and ends up in the same place every time. A flat cone of 45° sounds better, but in print it's a staircase, and a head on a stair can wander. The [fence](using-it.md#fence) does it this way.
+If a part has to be exact, use the [full-thread screw](using-it.md#the-screw): plain hole with a radius of 3.25, and above it a steep cone, from radius 4.35 at z = 6 to 4.75 at z = 7.6. The head wedges itself into the cone and ends up in the same place every time. A flat cone of 45° sounds better, but in print it's a staircase, and a head on a stair can wander. The [fence](using-it.md#fence) does it this way. A part that carries a cog wants this screw too, but there a plain hole is enough, without the cone.
 
 ## Two screws or more
 

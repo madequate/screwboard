@@ -28,7 +28,7 @@ The holes of such a part are a little long, because it fits both kinds of plates
 
 **The short screw** has the same thread and a wide, flat head. It's for places where the tall head would be in the way: beside the ears of a small servo, over a servo's horn, and in the vise. It has no thin neck, so it can't hang in a part. Keep a few spare ones, they're very good at hiding.
 
-**The full-thread screw** has no neck at all. In a plain hole the neck of the normal screw leaves nearly 1 mm of air, this one leaves 0.15 mm. Take it where nothing may shift: for the [fence](#fence), and if you like for bars and motor holders. Don't use it in a part that has a thread itself. It would sit in both threads at once, and the part would hang a little above the plate, however hard you turn.
+**The full-thread screw** has no neck at all. In a plain hole the neck of the normal screw leaves nearly 1 mm of air, this one leaves 0.15 mm. Take it where nothing may shift: for the [fence](#fence), for [the motors that turn the cogs](cogs-and-games.md#a-motor-for-the-cogs), and if you like for bars and motor holders. Don't use it to screw down a part that has a thread itself. It would sit in both threads at once, and the part would hang a little above the plate, however hard you turn.
 
 **The paper screw** is a short screw whose thread ends inside the plate, so nothing sticks out behind it. It holds paper and cardboard: make a hole with a pencil, put the screw through and give it two turns.
 

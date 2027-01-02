@@ -248,14 +248,16 @@ At some point every arm gets tired. Then one of these two takes over the crank.
 
 Both stand beside the plate, and their shaft is three holes outside the last hole of its row. So count as if the plate went on there, with the same distances [as for all cogs](#cogs). In the pictures the shaft is in row 5 and turns the 28 teeth in hole 13. The motor has a cog with 20 teeth, so that's six holes.
 
+Both want [full-thread screws](using-it.md#the-screw). Normal ones leave the holder a little room. If it slips towards the plate, the teeth stand on each other's toes and nothing turns. Only normal ones in the drawer? Pull the holder away from the plate while you tighten them.
+
 > [!WARNING]
 > A motor doesn't notice a finger between the teeth. Switch it off before you touch anything there.
 
 **Yellow TT motor**
 1. Push the motor into the holder while it's still on the table: wires first, leaning back a little, and its shaft on the side with the number.
 2. Move it forwards. Its small round peg drops into a hole, and now it can't slide out.
-3. Turn in a screw from behind, in the thick corner. It presses the motor tight.
-4. Hold the holder beside the plate and turn in two screws from behind, through the last hole of two rows: one row above the shaft and three rows above it. In the picture that's rows 6 and 8.
+3. Turn in a full-thread screw from behind, in the thick corner. It presses the motor tight.
+4. Hold the holder beside the plate and turn in two more from behind, through the last hole of two rows: one row above the shaft and three rows above it. In the picture that's rows 6 and 8.
 5. Push the cog on the shaft, its teeth between those of its neighbour.
 6. Connect the motor to a box with two AA batteries and a switch. If everything turns the wrong way round, swap the two wires. A crank handle only stays tight if its cog turns to the left.
 
@@ -266,7 +268,7 @@ The screw behind the motor reaches 34 mm below the plate. Does your plate lie fl
 A servo stops where your program says. One that turns round and round, like the FS90R, is simply a small motor.
 
 1. The cog sits [on the bare shaft or on the horn](using-it.md#shaft-or-horn), and there's a holder for each of the two. For the horn, lay it into the groove of the cog and turn in two short screws beside it, their heads on its arms.
-2. Hold the holder beside the plate and turn in two screws from behind, through the last hole of two rows: one row above the shaft and two rows below it. In the picture that's rows 6 and 3.
+2. Hold the holder beside the plate and turn in two full-thread screws from behind, through the last hole of two rows: one row above the shaft and two rows below it. In the picture that's rows 6 and 3.
 3. Let the servo down into it from the front, its cable first, its shaft at the top. Two short screws hold its ears.
 4. Let the servo turn to the place where your program starts, and turn the other cogs to where the movement should begin.
 5. Press the cog on the shaft, its teeth between those of its neighbour, and turn in the small screw from the servo's bag.

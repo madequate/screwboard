@@ -10,7 +10,7 @@
 <p align="center"><a href="https://screwboard.org/"><b>Look up your board and spin the parts around in 3D</b></a></p>
 
 > [!IMPORTANT]
-> **Version 0.9.3.** There's a full plate on my desk, and most of it works very well. Not every device has been tested, because I don't own all of them (yet). If yours doesn't fit, [tell me](https://github.com/madequate/screwboard/issues). The pictures are renders, my desk isn't that tidy. What's new is in the [change log](CHANGELOG.md).
+> **Version 0.9.3.** There's a full plate on my desk, and most of it works very well. Not every device has been tested, because I don't own all of them (yet). If yours doesn't fit, [tell me](https://github.com/madequate/screwboard/issues). What's new is in the [change log](CHANGELOG.md).
 
 All I wanted was a small camera gimbal with a Raspberry Pi. But everything slid off everything, there were cables everywhere, and at some point it looked easier to invent a plate than to keep holding the Pi down with my elbow.
 

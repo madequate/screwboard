@@ -2,6 +2,22 @@
 
 What changed, and whether the things you already printed still fit. The newest version is on top.
 
+## 0.9.3 – 2 January 2027
+
+**What still fits:** nearly everything. The new vise to go and the new small scissor lift don't share pieces with the old ones. What you've printed still works, but please read the line about the vise.
+
+### Fixed
+- **[Vise to go](docs/using-it.md#vise-to-go):** by my sums two strong fingers can break the old one, either at the fixed jaw or at the thin tip of its screw. The new one is thicker in both places, and its screw lies down in the print, so the layers run along it and not across. It clamps a third less for it, which your fingers won't notice and your circuit boards will appreciate. If you have the old one, stop turning once the thing holds, and it'll be fine.
+- **[Both scissor lifts](docs/cogs-and-games.md#scissor-lift) stay together while you build them.** Somebody printed the small one and ran out of hands. Now you cross the two frames like a narrow X, push, open, and they're locked.
+- **Both of them wobble less,** by my sums the big one by a quarter and the small one by a third at the same height.
+
+### Changed
+- **[Scissor lift to go](docs/cogs-and-games.md#scissor-lift-to-go):** it has longer arms. It goes up to 67 mm instead of 60, to 116 with one storey more, and its table has two rows of nine holes. In return two fingers lift 0.9 kg and not 1. Everything is new except the horseshoe.
+- **The big one** keeps its size. New frames go with all old pieces, but only with each other. Block and slider go together, both old or both new.
+
+### Added
+- **The vise to go in two more lengths,** for things up to 38 and 46 mm. It turns out that not everything in life is smaller than 30.
+
 ## 0.9.2 – 1 January 2027
 
 **What still fits:** everything. The motor's two cogs are the same as before. If your plate lies flat, the new holder wants standoffs of 40 mm below it.

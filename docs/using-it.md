@@ -116,9 +116,16 @@ Don't saw, drill or hammer in it. It's plastic, and so is the plate that has to 
 
 This one is a single piece. It stands anywhere on the plate, and when you take it off, everything you've put in it comes along. That's good for glue that has to dry, for jobs that take a week, and for whoever wants the plate back now.
 
+![The three lengths next to each other. Between their jaws: a relay board, a perfboard of 4 × 6 cm and a small wooden box](images/vise-to-go-lengths.jpg)
+
+There are three lengths, and they open to [30](../3mf/vise-to-go.3mf), [38](../3mf/vise-to-go-38mm.3mf) or [46 mm](../3mf/vise-to-go-46mm.3mf). Each one takes up one row of holes more than the one before, and two when it's wide open. The jaw is the same for all of them.
+
+> [!IMPORTANT]
+> Did you print this vise before version 0.9.3? By my sums two strong fingers can break it. So stop turning once the thing holds, and when you open it, stop when the jaw is all the way back. The new one can take both, but none of its three pieces goes with an old one.
+
 ![The jaw above the four notches in the body](images/vise-to-go-apart.jpg)
 
-1. Turn the thick screw into the body until its thin tip has come out on the other side of the block.
+1. Turn the thick screw into the body until a good centimetre of it has come out on the other side of the block.
 2. Lower the jaw into the body from above, close to the block, the side with the groove away from the screw. If it doesn't go all the way down, turn the screw a little until its tip finds the slot in the jaw.
 3. Hold the jaw down and turn the screw. After one turn the jaw has left its notches and can't come out any more.
 4. Put the vise on the plate and turn in two [normal screws](#the-screw), 4 holes apart.
@@ -126,9 +133,11 @@ This one is a single piece. It stands anywhere on the plate, and when you take i
 
 **To take it off,** undo the two screws until they turn freely, and lift. They hang in the vise, so you can't lose them. If the vise should stand on a bare table, take them out, or it wobbles on their tips.
 
-- **Circuit boards** go into the groove that both jaws have, 1.0 to 1.7 mm thick. They can be longer than the jaws.
-- **Round things** stand in the notch of the fixed jaw.
-- **Everything else** goes between the flat faces, up to 30 mm. For more than that, or if the soldering iron needs jaws that are only 10 mm high, take [the other vise](#vise).
+- **Circuit boards** go into the groove that both jaws have, 1.0 to 1.7 mm thick. They can be longer than the jaws, and up to 2 mm wider than the jaws open.
+- **Round things** stand in the notch of the fixed jaw, from 3 mm on.
+- **Everything else** goes between the flat faces, up to 30, 38 or 46 mm. It has to fit between the two sides as well, so it can't be longer than 37 mm. Longer things lie on top of the sides and can slip out.
+
+For anything larger, or if the soldering iron needs jaws that are only 10 mm high, take [the other vise](#vise).
 
 It's as much plastic as the other one, so no saw, no drill and no hammer here either.
 
